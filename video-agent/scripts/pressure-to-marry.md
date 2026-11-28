@@ -8,7 +8,8 @@ The three versions are written to compare approaches:
 |---|---|---|
 | A | Claude alone, no skills, no research | Ready |
 | B | With the studio-script and viral-hooks skills | Ready |
-| C | Both skills plus Instagram research (transcript and comments) | Ready |
+| C | Both skills plus Instagram research (transcript and comments), her side | Ready |
+| D | Both skills plus the same Instagram research, his side | Ready |
 
 ---
 
@@ -136,3 +137,56 @@ Send this to someone who still says "adjust kar lo."
 **Caption:** She isn't against marriage. She's against adjusting alone. #shaadikab #weddingseason #adjustkarlo #divyajain
 
 **Note on sources:** the argument is researched from another creator's reel, not copied. No line of hers is reused word for word; don't use her clip or audio.
+
+---
+
+## Version D: the men's side (skills plus the same Instagram research)
+
+**Research used (Instagram only)**
+- *The transcript:* the mother-in-law's line, "She's taking our son away", and the challenge "Why can't he make a roti or care for his own parents?"
+- *Top comment, 10.4K likes:* "Marriage was designed for male comfort and female adjustment." This version answers it from his side, without arguing against her.
+- *The pushback, 343 likes and 84 replies:* "What if your bhabhi says this?" The fight is really between two families, with the son in the middle.
+
+**Aim:** Concept "What men want in love" (7.6x her typical reel) and "A man's quiet pressure", opened with her best hook shape, "Men don't want X. They want Y." (12.4x). It is the companion to version C: same rishta meeting, his seat at the table. Viewer: men 25 to 35, and the women who will send it to them. Myth it breaks: "The system works for men, so men are fine." It never blames her; the enemy is the system both of them inherited.
+
+**On screen:** Stuck *in the middle*
+**Hook:** Men don't want a wife who adjusts. They want a home where nobody has to.
+
+```script
+Men don't want a wife who adjusts. They want a home where nobody has to.
+Picture the same rishta meeting.
+His mother says, "She's taking our son away."
+Nobody asks the son what he wants.
+He grew up hearing, "Beta, tu rehne de, kitchen mein mat aa."
+Now he's told he can't even make a roti.
+Here's the part nobody says out loud.
+Plenty of men aren't comfortable in this system either.
+He's the one standing between two families he loves.
+Keeping his mother happy. Keeping his wife happy.
+Ask him honestly.
+He'd rather learn to cook than referee his own home.
+So this isn't men versus women.
+It's one son who was never shown a third way.
+Send this to a man who's learning.
+```
+
+**Visual notes**
+- line 1 → board: a home where *nobody* adjusts
+- line 3 → show: the same living-room shot as version C, from his side of the room
+- line 5 → board: "tu rehne de"
+- line 7 → hard cut, tighter frame, no music for one beat
+- line 9 → board: mother · wife · him
+- line 14 → board: a third way
+
+**Ask:** Send this to a man who's learning. (share rate is the lever on her account)
+
+**Other hooks**
+- (Their words, from the 10.4K comment) "\"Marriage was made for male comfort.\" Ask the son stuck in the middle."
+- (POV, viral-hooks Cat 07) "POV: your mother and your wife both need you to pick a side."
+
+**Triggers:** gap 0s, self-recognition 8s ("tu rehne de"), specificity 9s (kitchen, roti), pattern break at the middle ("the part nobody says out loud"), enemy (the system both inherited, never her), loss near the end ("never shown a third way")
+**Score:** hook 9/10 (Fast 1: 14 words, slightly long) · human 9/10 · 125 words · 47 s at 160 wpm · offer 0 · gates ✓
+
+**Caption:** He doesn't want a wife who adjusts. He wants a home where nobody has to. #shaadikab #weddingseason #menfeeltoo #divyajain
+
+**Posting order:** C (her side) first, D (his side) three to five days later, each caption pointing to the other.
