@@ -8,7 +8,7 @@ The three versions are written to compare approaches:
 |---|---|---|
 | A | Claude alone, no skills, no research | Ready |
 | B | With the studio-script and viral-hooks skills | Ready |
-| C | Both skills plus research (transcript, comments, Reddit) | Ready |
+| C | Both skills plus Instagram research (transcript and comments) | Ready |
 
 ---
 
@@ -85,14 +85,14 @@ Comment YES if you've heard "ab tumhari baari" this season.
 
 ---
 
-## Version C: skills plus research
+## Version C: skills plus Instagram research only
 
-**Research used**
-- *Instagram, another creator's reel on marriage (about 40 weeks old):* the transcript argues the woman's side. At the rishta meeting she asks for the same deal the man gets (her salary still goes to her parents, and he helps care for them) and is told she is "taking our son". The fight isn't about doing housework; it's about why he can't make a roti or care for his own parents. "Feminist" just means equality.
-- *Its top comment, 10.4K likes:* "Marriage was designed for male comfort and female adjustment." *The pushback, 343 likes and 84 replies:* "What if your bhabhi says this, will that be normal?"
-- *Reddit (team research):* "Sometimes I can't tell if I actually want marriage, or if I just want the questions to stop." And: "Most people who ask aren't doing it out of concern for your happiness. It's a societal reflex."
+**Research used (Instagram only; the team's Reddit notes are left out on purpose)**
+- *Another creator's reel on marriage (about 40 weeks old), transcript:* at the rishta meeting she asks for the same deal the man gets (her salary still helps her parents, and he helps care for them) and is told she is "taking our son". The fight isn't about doing housework; it's about why he can't make a roti or care for his own parents. She flips it: would any man marry if it meant losing his freedom and his friends and working all the time? "Feminist" just means equality.
+- *Its top comment, 10.4K likes:* "Marriage was designed for male comfort and female adjustment."
+- *The pushback, 343 likes and 84 replies:* "What if your bhabhi says this, will that be normal?" The flip in the middle of the script answers it: put the man in the same seat.
 
-**Aim:** Concept "Women and self-worth" (2.7x her typical reel), opened with a statement about women (3.5x) in her "X isn't the problem, Y is" mold. It pairs with version B: B is his side of the same wedding season, C is hers. Viewer: women 25 to 35, and the men who will be tagged. Myth it breaks: "Women today don't want to get married." The audience's own word, *adjust*, carries it.
+**Aim:** Concept "Women and self-worth" (2.7x her typical reel), opened with a statement about women (3.5x). It pairs with version B: B is his side of wedding season, C is hers. Viewer: women 25 to 35, and the men they will tag. The audience's own word, *adjust*, carries it, and the last line loops back to the first.
 
 **On screen:** Not marriage. *Adjusting alone.*
 **Hook:** Women aren't against marriage. They're against adjusting alone.
@@ -103,15 +103,16 @@ Picture a rishta meeting.
 She says, "My salary will still help my parents."
 "And your son will help care for them too."
 "She's taking our son away."
-Then answer one question. Whose daughter are you taking?
-Here's what nobody hears in that fight.
+Then whose daughter are you taking?
 She isn't refusing to cook in your home.
 She's asking why he can't make a roti in his own.
-Why caring for his parents is her job, not his.
-Call her a feminist if you want.
-All it means is that the adjusting goes both ways.
-If she's in no hurry this wedding season, she isn't scared.
-She's waiting for one where both people adjust.
+Now flip it.
+Would a man marry if it meant leaving his home,
+his friends, his freedom, and doing all the work?
+Ask him honestly.
+That's the deal she's offered every time.
+Call her a feminist. It only means the adjusting goes both ways.
+She isn't against marriage. She's against adjusting alone.
 Send this to someone who still says "adjust kar lo."
 ```
 
@@ -119,17 +120,18 @@ Send this to someone who still says "adjust kar lo."
 - line 1 → board: adjusting *alone*
 - line 2 → show: a living room, two families facing each other (b-roll or a staged still)
 - line 6 → hold on Divya, no music for one beat
-- line 9 → board: roti · his parents · both ways
-- line 15 → board: "adjust kar lo"
+- line 9 → hard cut, tighter frame: the flip
+- line 11 → board: home · friends · freedom
+- line 15 → same frame as line 1, so the loop lands
 
 **Ask:** Send this to someone who still says "adjust kar lo." (share rate is the lever on her account)
 
 **Other hooks**
-- (Their words, from Reddit) "Do you want marriage, or do you just want the questions to stop?"
 - (POV, viral-hooks Cat 07) "POV: the rishta meeting where she asks for the same deal he gets."
+- (Question, viral-hooks Cat 06) "Would you marry if it meant giving up your home and your friends?"
 
-**Triggers:** gap 0s, self-recognition 3s (the rishta meeting), specificity 5s (salary, parents), pattern break 15s ("Whose daughter are you taking?"), enemy 21s (the "adjust kar lo" habit), loss 40s
-**Score:** hook 9/10 (Fast 1: 10 words, but the topic word "marriage" comes 4th) · human 9/10 · 126 words · 47 s at 160 wpm · offer 0 · gates ✓
+**Triggers:** gap 0s, self-recognition 3s (the rishta meeting), specificity 5s (salary, parents, roti), pattern break 22s ("Now flip it."), loss 36s ("the deal she's offered every time"), loop at the end
+**Score:** hook 9/10 (Fast 1: the topic word "marriage" comes 4th) · human 9/10 · 122 words · 46 s at 160 wpm · offer 0 · gates ✓
 
 **Caption:** She isn't against marriage. She's against adjusting alone. #shaadikab #weddingseason #adjustkarlo #divyajain
 
