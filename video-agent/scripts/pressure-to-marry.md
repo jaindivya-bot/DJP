@@ -8,7 +8,7 @@ The three versions are written to compare approaches:
 |---|---|---|
 | A | Claude alone, no skills, no research | Ready |
 | B | With the studio-script and viral-hooks skills | Ready |
-| C | Both skills plus the team's research from the topic map | Waiting for the research |
+| C | Both skills plus research (transcript, comments, Reddit) | Ready |
 
 ---
 
@@ -85,12 +85,53 @@ Comment YES if you've heard "ab tumhari baari" this season.
 
 ---
 
-## Version C: skills plus the team's research
+## Version C: skills plus research
 
-Not written yet. When the team has filled in the "Pressure to marry" research file in the DJP Topic Map, Claude reads it from the page's shared storage (collection `research`, document `pressure-to-marry`) and writes version C with both skills. What it uses:
+**Research used**
+- *Instagram, another creator's reel on marriage (about 40 weeks old):* the transcript argues the woman's side. At the rishta meeting she asks for the same deal the man gets (her salary still goes to her parents, and he helps care for them) and is told she is "taking our son". The fight isn't about doing housework; it's about why he can't make a roti or care for his own parents. "Feminist" just means equality.
+- *Its top comment, 10.4K likes:* "Marriage was designed for male comfort and female adjustment." *The pushback, 343 likes and 84 replies:* "What if your bhabhi says this, will that be normal?"
+- *Reddit (team research):* "Sometimes I can't tell if I actually want marriage, or if I just want the questions to stop." And: "Most people who ask aren't doing it out of concern for your happiness. It's a societal reflex."
 
-- **Audience's own words** → the hook and the relatives' lines, word for word.
-- **Most-liked comments** (Instagram, Reddit) → the scene the body describes.
-- **The disagreement** → the re-hook in the middle.
-- **The question everyone asks** → the last line or the call to comment.
-- **Core emotion** → the tone and the on-screen hook.
+**Aim:** Concept "Women and self-worth" (2.7x her typical reel), opened with a statement about women (3.5x) in her "X isn't the problem, Y is" mold. It pairs with version B: B is his side of the same wedding season, C is hers. Viewer: women 25 to 35, and the men who will be tagged. Myth it breaks: "Women today don't want to get married." The audience's own word, *adjust*, carries it.
+
+**On screen:** Not marriage. *Adjusting alone.*
+**Hook:** Women aren't against marriage. They're against adjusting alone.
+
+```script
+Women aren't against marriage. They're against adjusting alone.
+Picture a rishta meeting.
+She says, "My salary will still help my parents."
+"And your son will help care for them too."
+The room goes quiet.
+"She's taking our son away."
+Then answer one question. Whose daughter are you taking?
+Here's what nobody hears in that fight.
+She isn't refusing to cook in your home.
+She's asking why he can't make a roti in his own.
+Why caring for his parents is her job, not his.
+Call her a feminist if you want.
+All it means is that the adjusting goes both ways.
+So if she's in no hurry this wedding season, she isn't scared of marriage.
+She's waiting for one where both people adjust.
+Send this to someone who still says "adjust kar lo."
+```
+
+**Visual notes**
+- line 1 → board: adjusting *alone*
+- line 2 → show: a living room, two families facing each other (b-roll or a staged still)
+- line 7 → hold on Divya, no music for one beat
+- line 10 → board: roti · his parents · both ways
+- line 16 → board: "adjust kar lo"
+
+**Ask:** Send this to someone who still says "adjust kar lo." (share rate is the lever on her account)
+
+**Other hooks**
+- (Their words, from Reddit) "Do you want marriage, or do you just want the questions to stop?"
+- (POV, viral-hooks Cat 07) "POV: the rishta meeting where she asks for the same deal he gets."
+
+**Triggers:** gap 0s, self-recognition 3s (the rishta meeting), specificity 5s (salary, parents), pattern break 17s ("Whose daughter are you taking?"), enemy 21s (the "adjust kar lo" habit), loss 40s
+**Score:** hook 9/10 (Fast 1: 10 words, but the topic word "marriage" comes 4th) · human 9/10 · 133 words · 50 s at 160 wpm · offer 0 · gates ✓
+
+**Caption:** She isn't against marriage. She's against adjusting alone. #shaadikab #weddingseason #adjustkarlo #divyajain
+
+**Note on sources:** the argument is researched from another creator's reel, not copied. No line of hers is reused word for word; don't use her clip or audio.
