@@ -102,7 +102,6 @@ Women aren't against marriage. They're against adjusting alone.
 Picture a rishta meeting.
 She says, "My salary will still help my parents."
 "And your son will help care for them too."
-The room goes quiet.
 "She's taking our son away."
 Then answer one question. Whose daughter are you taking?
 Here's what nobody hears in that fight.
@@ -111,7 +110,7 @@ She's asking why he can't make a roti in his own.
 Why caring for his parents is her job, not his.
 Call her a feminist if you want.
 All it means is that the adjusting goes both ways.
-So if she's in no hurry this wedding season, she isn't scared of marriage.
+If she's in no hurry this wedding season, she isn't scared.
 She's waiting for one where both people adjust.
 Send this to someone who still says "adjust kar lo."
 ```
@@ -119,9 +118,9 @@ Send this to someone who still says "adjust kar lo."
 **Visual notes**
 - line 1 → board: adjusting *alone*
 - line 2 → show: a living room, two families facing each other (b-roll or a staged still)
-- line 7 → hold on Divya, no music for one beat
-- line 10 → board: roti · his parents · both ways
-- line 16 → board: "adjust kar lo"
+- line 6 → hold on Divya, no music for one beat
+- line 9 → board: roti · his parents · both ways
+- line 15 → board: "adjust kar lo"
 
 **Ask:** Send this to someone who still says "adjust kar lo." (share rate is the lever on her account)
 
@@ -129,8 +128,8 @@ Send this to someone who still says "adjust kar lo."
 - (Their words, from Reddit) "Do you want marriage, or do you just want the questions to stop?"
 - (POV, viral-hooks Cat 07) "POV: the rishta meeting where she asks for the same deal he gets."
 
-**Triggers:** gap 0s, self-recognition 3s (the rishta meeting), specificity 5s (salary, parents), pattern break 17s ("Whose daughter are you taking?"), enemy 21s (the "adjust kar lo" habit), loss 40s
-**Score:** hook 9/10 (Fast 1: 10 words, but the topic word "marriage" comes 4th) · human 9/10 · 133 words · 50 s at 160 wpm · offer 0 · gates ✓
+**Triggers:** gap 0s, self-recognition 3s (the rishta meeting), specificity 5s (salary, parents), pattern break 15s ("Whose daughter are you taking?"), enemy 21s (the "adjust kar lo" habit), loss 40s
+**Score:** hook 9/10 (Fast 1: 10 words, but the topic word "marriage" comes 4th) · human 9/10 · 126 words · 47 s at 160 wpm · offer 0 · gates ✓
 
 **Caption:** She isn't against marriage. She's against adjusting alone. #shaadikab #weddingseason #adjustkarlo #divyajain
 
