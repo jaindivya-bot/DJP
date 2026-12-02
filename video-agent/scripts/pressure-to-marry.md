@@ -1,8 +1,8 @@
-# Pressure to marry: three versions
+# Pressure to marry: four versions
 
 Topic: "Shaadi kab karoge?" (pressure to marry). Next door to Men's life stages (30x her typical reel) and Nice men (54x). Her one reel on it, "Turning 30 soon?", did 153K (4.3x). Wedding season, December to February.
 
-The three versions are written to compare approaches:
+The four versions are written to compare approaches:
 
 | Version | How it was written | Status |
 |---|---|---|
