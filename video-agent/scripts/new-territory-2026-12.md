@@ -1,4 +1,4 @@
-# New territory: 6 scripts on topics she has never tried
+# New territory: 11 scripts on topics she has never tried
 
 Written with the studio-script and viral-hooks skills. Each topic comes from the topic universe (section 6 of the DJP Topic Map): never or barely covered, sitting right next to one of her winning topics, and a strong fit for her audience. Already-scripted gaps (pressure to marry, men's loneliness, men & therapy, men and their mothers, long distance, friends to lovers, situationships) are left out. Pace assumed at 160 wpm.
 
@@ -170,3 +170,154 @@ Send this to the eldest daughter who holds your family together.
 **Other hooks:** (Statement about women) "Every Indian family has a daughter who became a parent at ten." · (Their words) "\"Tu toh samajhdaar hai.\" The heaviest compliment."
 **Ask:** Send this to the eldest daughter who holds your family together.
 **Concept:** The mirror of "The eldest son listens to everyone" (2.7M); statements about women do 3.5x.
+
+---
+
+# The next 5
+
+| # | Topic | Reels so far | Next door to | Angle (chosen so it doesn't repeat an existing script) |
+|---|---|---|---|---|
+| N7 | In-laws & joint family | 0 | What men want in love (7.9x) | The saas was a scared bahu once. Version D already covers the son caught in the middle. |
+| N8 | Money in marriage | 0 | Provider pressure (3.0x) | Talking about money is the romantic part. Replaces the rough Hinglish draft R14. |
+| N9 | Single at 30 (women) | 0 | Women & self-worth (2.7x) | Her life isn't a waiting room. Different from "She stops explaining". |
+| N10 | People pleasing | 2 | Nice men (54x) | One "koi baat nahi" at a time. Calls back her 2.7M "Being nice is not the problem" reel. |
+| N11 | Ghosting | 1 | Signs & mixed signals (3.6x) | Silence is about their courage, not your worth. |
+
+| # | Slug | Type | Hook formula | Length |
+|---|---|---|---|---|
+| N7 | scared-bahu-once | Story | Statement about women | 46 s |
+| N8 | say-the-numbers | Opinion | Superlative claim | 46 s |
+| N9 | not-a-waiting-room | Opinion | Negation | 38 s |
+| N10 | koi-baat-nahi | Opinion | Men don't X. They Y. | 40 s |
+| N11 | their-courage | Opinion | Contrarian claim | 38 s |
+
+---
+
+## N7. scared-bahu-once (In-laws & joint family)
+
+**On screen:** She was a *bahu* once
+**Hook:** Every saas you're scared of was once a scared bahu herself.
+
+```script
+Every saas you're scared of was once a scared bahu herself.
+She came into a new house at twenty.
+New kitchen. New rules. Nobody asked what she liked to eat.
+She cried in the bathroom so nobody would hear.
+And slowly, she became the one who sets the rules.
+Not because she's cruel.
+Because nobody ever showed her another way.
+Here's what nobody says out loud.
+The fight between saas and bahu isn't between two women.
+It's between two women who were both told to adjust.
+So the next time she corrects your dal,
+ask her about her first year in this house.
+You might meet the girl she used to be.
+Send this to someone starting life in a joint family.
+```
+
+**Other hooks:** (Question) "What was your mother-in-law's first year like?" · (Flip) "Saas versus bahu was never the real fight."
+**Ask:** Send this to someone starting life in a joint family.
+**Concept:** Marriage & partnership (3.6x) and the "adjust" language from the pressure-to-marry research.
+
+## N8. say-the-numbers (Money in marriage)
+
+**On screen:** Say the *numbers* out loud
+**Hook:** The most romantic thing a couple can talk about is money.
+
+```script
+The most romantic thing a couple can talk about is money.
+Not the ring. Not the trip. Money.
+How much you earn. How much you owe.
+What you're scared of. What you're saving for.
+Most couples avoid it because it feels unromantic.
+"Pyaar mein paisa beech mein mat lao."
+Here's what nobody tells you.
+Couples don't really fight about money.
+They fight about the things they never said about it.
+The loan one of them hid. The parents one of them supports.
+The dream one of them gave up so the EMI could be paid.
+So before the wedding, or even ten years after,
+sit down and say the numbers out loud.
+Send this to the person you're planning a future with.
+```
+
+**Other hooks:** (Flip) "\"Pyaar mein paisa beech mein mat lao\" is why couples fight." · (Number) "Three money questions to ask before you marry."
+**Ask:** Send this to the person you're planning a future with.
+**Concept:** Provider pressure (3.0x) moved inside a marriage; superlative hooks do 4.5x.
+
+## N9. not-a-waiting-room (Single at 30, women)
+
+**On screen:** Not *on hold*
+**Hook:** She isn't "still single" at 30. She's just not settling.
+
+```script
+She isn't "still single" at 30. She's just not settling.
+Every family function, the same questions.
+"Koi pasand hai?" "Umar nikal rahi hai."
+For years, she had an answer ready.
+The career. The timing. The wrong men.
+Like being single was a mistake she had to defend.
+Here's what changed.
+She stopped treating her life as a waiting room.
+She travels. She saves. She builds.
+She'll still say yes to the right person.
+She just won't say yes to escape the questions.
+That isn't being stubborn. That's knowing her worth.
+Send this to the friend whose life isn't on hold.
+```
+
+**Other hooks:** (Their words) "\"Umar nikal rahi hai.\" Here's what she hears." · (Statement about women) "A woman at 30 isn't late. She's choosy, and she's earned it."
+**Ask:** Send this to the friend whose life isn't on hold.
+**Concept:** Women & self-worth (2.7x) and statements about women (3.5x); wedding season.
+
+## N10. koi-baat-nahi (People pleasing)
+
+**On screen:** One *"koi baat nahi"* at a time
+**Hook:** Nice men don't lose themselves in one day. They lose themselves one "koi baat nahi" at a time.
+
+```script
+Nice men don't lose themselves in one day. They lose themselves one "koi baat nahi" at a time.
+Plans changed last minute? "Koi baat nahi."
+Someone took credit for his work? "Koi baat nahi."
+A friend cancels on him again? "Koi baat nahi."
+He calls it being easy-going.
+Everyone else calls him "such a nice guy."
+Here's what nobody notices.
+Every "koi baat nahi" was something that actually mattered.
+And one day, he can't remember what he wants.
+Being nice isn't the problem.
+Disappearing to keep everyone comfortable is.
+Say one honest "no" this week.
+Watch who stays.
+Send this to the nicest man you know.
+```
+
+**Other hooks:** (Their words) "\"Koi baat nahi.\" The most expensive words a nice man says." · (Number) "Three times a nice man says \"koi baat nahi\" and means the opposite."
+**Ask:** Send this to the nicest man you know.
+**Concept:** Nice men (54x); calls back "Being nice is not the problem" (2.7M). The hook is long (17 words): if it drags, use the first backup.
+
+## N11. their-courage (Ghosting)
+
+**On screen:** Not your *worth*
+**Hook:** People don't ghost because they're busy. They ghost because they can't handle your reaction.
+
+```script
+People don't ghost because they're busy. They ghost because they can't handle your reaction.
+It starts with late replies.
+Then just a reaction to your message.
+Then nothing.
+And you replay every chat, looking for where it went wrong.
+Was it something I said?
+Here's what nobody tells you.
+Ghosting says nothing about your worth.
+It says everything about their courage.
+Someone who couldn't type one honest line
+was never going to handle the hard parts of loving you.
+Their silence is the closure.
+Stop waiting for a better one.
+Send this to the friend still checking their last seen.
+```
+
+**Other hooks:** (Negation) "Ghosting isn't about you." · (Stop / start) "Stop rereading the chat. The silence is the answer."
+**Ask:** Send this to the friend still checking their last seen.
+**Concept:** Next to Signs & mixed signals (3.6x) and Heartbreak & moving on (2.95x).
