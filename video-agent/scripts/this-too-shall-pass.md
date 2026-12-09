@@ -1,4 +1,4 @@
-# This too shall pass: story map and two versions
+# This too shall pass: story map, English and Hinglish versions
 
 Source: a sample reel (screen recording, Google Drive "ScreenRecording_12-09-2026 16-20-58_1.MP4"). It retells the old folk tale of the ring inscribed "This too shall pass", a parable told for centuries in Persian, Jewish and Indian versions, so the story itself is free to retell. No line of the sample's narration is reused.
 
@@ -50,30 +50,30 @@ Send this to someone going through a hard week.
 
 **Visual notes:** line 1 → board: happy → sad · sad → happy · line 2 → show: a ring being engraved (stock b-roll) · line 6 → board: This too shall pass · line 9 → board: appraisal · breakup · line 14 → show: the ring again
 
-## Hindi version
+## Hinglish version
 
-**On screen:** बस *चार* शब्द
-**Hook:** एक राजा ने ऐसी अंगूठी माँगी, जो खुश इंसान को उदास कर दे, और उदास को खुश।
+**On screen:** Bas *chaar* words
+**Hook:** Ek raja ne aisi ring maangi, jo khush insaan ko udaas kar de, aur udaas ko khush.
 
 ```script
-एक राजा ने ऐसी अंगूठी माँगी, जो खुश इंसान को उदास कर दे, और उदास को खुश।
-सुनार ने उसके अंदर सिर्फ़ चार शब्द लिखे।
-दावत में हँसते-हँसते राजा ने उन्हें पढ़ा, और चुप हो गया।
-सालों बाद, वो जंग हार गया।
-शहर जल रहा था, और राजा खाली महल में अकेला बैठा था।
-"ये वक़्त भी गुज़र जाएगा।"
-और हफ़्तों बाद, पहली बार उसने चैन की साँस ली।
-हम हर पल को हमेशा का मान लेते हैं।
-एक ख़राब appraisal, और लगता है career ख़त्म।
-पच्चीस में एक breakup, और लगता है साठ तक अकेले रहेंगे।
-और अच्छे दिन लगते हैं कि कभी ख़त्म नहीं होंगे।
-पर दोनों में से कुछ नहीं टिकता।
-तो जब दर्द हो, थामे रहो।
-जब अच्छा हो, उसे जी भर के जियो।
-और दोनों वक़्त, वो अंगूठी याद रखना।
-ये उसे भेजो, जिसका ये हफ़्ता मुश्किल चल रहा है।
+Ek raja ne aisi ring maangi, jo khush insaan ko udaas kar de, aur udaas ko khush.
+Jeweller ne uske andar bas chaar words likhe.
+Feast mein hanste-hanste raja ne unhe padha, aur chup ho gaya.
+Saalon baad, woh jung haar gaya.
+Shehar jal raha tha, aur raja khaali mehel mein akela baitha tha.
+"Ye waqt bhi guzar jayega."
+Aur hafton baad, pehli baar usne chain ki saans li.
+Hum har moment ko permanent maan lete hain.
+Ek kharab appraisal, aur lagta hai career khatam.
+25 mein ek breakup, aur lagta hai 60 tak akele rahenge.
+Aur achhe din lagte hain ki kabhi khatam nahi honge.
+Par dono mein se kuch nahi tikta.
+Toh jab dard ho, hold on karo.
+Jab sab achha ho, usse poora jiyo.
+Aur dono waqt, woh ring yaad rakhna.
+Ye uss dost ko bhejo, jiska ye hafta mushkil chal raha hai.
 ```
 
-**Visual notes:** same as the English version; line 6 → board: ये वक़्त भी गुज़र जाएगा
+**Visual notes:** same as the English version; line 6 → board: Ye waqt bhi guzar jayega
 
 **Caption (both):** Four words for every good week and every bad one. #thistooshallpass #yewaqtbhiguzarjayega #divyajain
