@@ -22,92 +22,90 @@ Built from her own theory reels (DJP Topic Map, "Named theory" hooks, 10.7x her 
 
 | # | Theory | Topic it lands on | Why now |
 |---|---|---|---|
-| T1 | Bamboo theory | Quiet growth, men in their twenties | Next to Men's life stages (30x) and "Some things take time" (12.6M) |
-| T2 | Crab bucket theory | Family and friends pulling you down | "Log kya kahenge", a strong fit |
+| T1 | Diamond theory | Men under quiet pressure | Next to Men's life stages (30x) |
+| T2 | Lighthouse theory | Nice men who stay | Nice men is her strongest topic (53x) |
 | T3 | Kintsugi theory | Healing after heartbreak | Men's heartbreak (about 10x) |
 | T4 | Red thread theory | Waiting for your person | Wedding season; a fresh take on her 3.9M invisible string |
-| T5 | Broken window theory | Small neglect in relationships | Same shape as boiling frog (1.4M) |
+| T5 | Coconut theory | Men hard outside, soft inside | Next to What men want (7.6x) |
 | T6 | December theory | How the year ends | Post this month; modelled on the August reel (1.37M) |
 
 ---
 
-## T1. Bamboo theory
+## T1. Diamond theory
 
-**On screen:** Growing *roots*
-**Hook:** Kya tumne bamboo theory ke baare mein suna hai?
+**On screen:** Ban raha *hai*
+**Hook:** Kya tumne diamond theory ke baare mein suna hai?
 
 ```script
-Kya tumne bamboo theory ke baare mein suna hai?
-Chinese bamboo lagao, toh saalon tak kuch nahi hota.
-Paani do. Wait karo. Mitti se kuch nahi nikalta.
-Phir ek season, kuch hi hafton mein woh ghar se bhi ooncha ho jaata hai.
-Woh saalon tak khaali nahi baitha tha.
-Woh itni mazboot jadein bana raha tha jo itni oonchaai sambhaal sakein.
-Twenties mein zyaadatar ladke yahi hote hain.
-Late tak kaam. EMI. Instagram pe dikhane ko kuch nahi.
-Sab poochhte hain, "Kya kar raha hai tu?"
-Woh jadein bana raha hai.
-Toh agar abhi tumhari life shaant lag rahi hai, khud ko ukhaado mat.
-Tumhara season aa raha hai.
-Ye uss insaan ko bhejo jiski growth abhi kisi ko dikh nahi rahi.
+Kya tumne diamond theory ke baare mein suna hai?
+Diamond aur pencil ka graphite, dono ek hi cheez se bante hain. Carbon.
+Fark sirf itna hai ki diamond zameen ke bahut neeche, bahut pressure aur garmi mein banta hai.
+Lambe waqt tak. Andhere mein. Kisi ko pata bhi nahi chalta.
+Ghar ke zyaadatar ladke abhi wahi pressure jhel rahe hain.
+Ghar ki EMI. Papa ki dawai. Behen ki shaadi ki tension.
+Aur bahar se bas itna dikhta hai ki woh chup rehta hai.
+Woh toot nahi raha.
+Woh ban raha hai.
+Bas use ye mehsoos mat hone do ki woh akela hai.
+Ek baar pooch lo, "Tum theek ho?"
+Ye uss insaan ko bhejo jo chupchaap sab sambhaal raha hai.
 ```
 
 **English**
 
 ```english
-Have you heard of the bamboo theory?
-Plant Chinese bamboo, and for years nothing happens.
-You water it. You wait. Nothing comes out of the soil.
-Then one season, in just a few weeks, it grows taller than a house.
-It wasn't doing nothing all those years.
-It was growing roots strong enough to hold that height.
-That's most men in their twenties.
-Working late. Paying EMIs. Nothing to show on Instagram.
-Everyone asks, "Kya kar raha hai tu?"
-He's growing roots.
-So if your life looks quiet right now, don't pull yourself up.
-Your season is coming.
-Send this to someone whose growth nobody can see yet.
+Have you heard of the diamond theory?
+A diamond and the graphite in your pencil are made of the same thing. Carbon.
+The only difference is that a diamond forms deep underground, under huge pressure and heat.
+For a very long time. In the dark. Nobody even knows.
+Most men in a family are under that pressure right now.
+The home EMI. Papa's medicines. The tension of a sister's wedding.
+And from outside, all you see is that he's gone quiet.
+He isn't breaking.
+He's being formed.
+Just don't let him feel he's alone in it.
+Ask him once, "Are you okay?"
+Send this to someone who's quietly holding everything together.
 ```
 
-**To verify:** bamboo growth is often exaggerated online; "taller than a house in a few weeks" is safe for moso bamboo, but avoid exact numbers.
+**Note:** lands on Men's life stages (30x) and the quiet-pressure reels; the "Why men don't celebrate wins" comments asked for exactly this.
 
-## T2. Crab bucket theory
+## T2. Lighthouse theory
 
-**On screen:** *Neeche* kheenchne wale
-**Hook:** Kya tumne crab bucket theory ke baare mein suna hai?
+**On screen:** Roshni *kiski* thi
+**Hook:** Kya tumne lighthouse theory ke baare mein suna hai?
 
 ```script
-Kya tumne crab bucket theory ke baare mein suna hai?
-Ek kekda bucket mein daalo, woh bahar nikal jaata hai.
-Dus daalo, toh koi nahi nikalta.
-Kyunki jaise hi koi upar pahunchta hai, baaki use neeche kheench lete hain.
-Ye tum us din dekhoge jis din tum grow karna shuru karoge.
-Woh rishtedaar jo kehte hain, "Itna bada sapna?"
-Woh dost jo tumhari nayi aadaton ka mazaak thoda zyada hi udaate hain.
-Woh bure nahi hain.
-Tumhara upar chadhna unhe yaad dilata hai ki unhone chadhna chhod diya.
-Toh chadhte raho. Pyaar se. Chupchaap.
-Aur jab bahar niklo, toh unka haath pakdo jinhone taali bajayi thi.
-Ye uss insaan ko bhejo jise abhi neeche kheencha ja raha hai.
+Kya tumne lighthouse theory ke baare mein suna hai?
+Lighthouse kabhi boats ke peeche nahi bhaagta.
+Woh samundar mein jaake kisi ko dhoondhta nahi.
+Woh bas wahin khada rehta hai. Har raat. Roshni jalaake.
+Aur jise ghar pahunchna hota hai, woh khud uski taraf aata hai.
+Achhe aadmi ka pyaar bhi aisa hi hota hai.
+Woh tumhe impress karne ke liye drama nahi karega.
+Woh bas har baar wahin hoga. "Pahunch gayi?" wala message. Bina kahe airport pickup.
+Hum aise aadmi ko boring samajh ke chhod dete hain.
+Phir toofan aata hai, aur samajh aata hai ki roshni kiski thi.
+Ye uss insaan ko bhejo jiske paas aisa lighthouse hai.
 ```
 
 **English**
 
 ```english
-Have you heard of the crab bucket theory?
-Put one crab in a bucket, and it climbs out.
-Put ten in, and none of them escape.
-Because every time one gets near the top, the others pull it back down.
-You'll see this the day you start growing.
-The relatives who say, "Itna bada sapna?"
-The friends who joke about your new habits a little too often.
-They're not bad people.
-Your climb just reminds them they stopped climbing.
-So keep climbing. Kindly. Quietly.
-And when you get out, reach back for the ones who cheered.
-Send this to someone who's being pulled back down right now.
+Have you heard of the lighthouse theory?
+A lighthouse never chases boats.
+It doesn't go out to sea looking for anyone.
+It just stands there. Every night. With its light on.
+And the ones who need to get home find their way to it.
+A good man loves the same way.
+He won't put on a show to impress you.
+He'll just be there, every time. The "Reached?" message. The airport pickup you never asked for.
+We call men like that boring and walk away.
+Then the storm comes, and you realise whose light it was.
+Send this to someone who has a lighthouse.
 ```
+
+**Note:** lands on Nice men (53x, her strongest topic) in the named-theory shape.
 
 ## T3. Kintsugi theory
 
@@ -185,44 +183,42 @@ Send this to someone still waiting for their person.
 
 **Note:** close cousin of her 3.9M invisible string reel, so it rides a proven idea with a new picture and the wedding-season angle.
 
-## T5. Broken window theory
+## T5. Coconut theory
 
-**On screen:** Pehli *khidki*
-**Hook:** Kya tumne broken window theory ke baare mein suna hai?
+**On screen:** Bahar se *sakht*
+**Hook:** Kya tumne coconut theory ke baare mein suna hai?
 
 ```script
-Kya tumne broken window theory ke baare mein suna hai?
-Kehte hain agar ek building ki ek khidki tooti chhod di jaaye,
-toh jaldi hi aur khidkiyan bhi toot jaati hain.
-Us ek khidki ki wajah se nahi,
-balki isliye ki woh sabko batati hai ki is jagah ka koi khayal nahi rakh raha.
-Rishte bhi aise hi chalte hain.
-Ek ignore kiya hua "good morning." Ek missed call jiska jawab kabhi nahi diya.
-Ek ladaai jo kabhi sach mein khatam nahi hui.
-Akele mein chhoti lagti hain.
-Par saath mein kehti hain, "Ab is rishte ka koi khayal nahi rakh raha."
-Toh pehli khidki theek karo.
-Reply karo. Sorry bolo. Call back karo.
-Ye uss insaan ko bhejo jiske saath tumhe ek khidki theek karni hai.
+Kya tumne coconut theory ke baare mein suna hai?
+Nariyal bahar se itna sakht hota hai ki haath se todna mushkil hai.
+Par andar? Narm. Meetha. Aur paani se bhara.
+Zyaadatar mard aise hi hote hain.
+Bahar se, "Main theek hoon." "Chal, koi baat nahi."
+Andar woh baatein jo kabhi kisi ko boli hi nahi.
+Woh sakht isliye nahi hai ki use kuch mehsoos nahi hota.
+Woh sakht isliye hai kyunki bachpan se sikhaya gaya, "Ladke rote nahi."
+Nariyal todne ke liye zor nahi, sahi jagah chahiye.
+Usse sawaal mat karo. Bas paas baitho. Woh khud khulega.
+Ye uss mard ko bhejo jo bahar se sakht hai.
 ```
 
 **English**
 
 ```english
-Have you heard of the broken window theory?
-They say if one window in a building is left broken,
-soon more windows get broken.
-Not because of that one window,
-but because it tells everyone nobody's looking after this place.
-Relationships work the same way.
-One ignored "good morning." One missed call you never returned.
-One fight that never really ended.
-Small on their own.
-But together they say, "Nobody's taking care of this anymore."
-So fix the first window.
-Reply. Apologise. Call back.
-Send this to someone you need to fix a window with.
+Have you heard of the coconut theory?
+A coconut is so hard on the outside you can barely crack it by hand.
+But inside? Soft. Sweet. Full of water.
+Most men are like that.
+On the outside, "I'm fine." "Chal, koi baat nahi."
+On the inside, things he's never said to anyone.
+He isn't hard because he doesn't feel anything.
+He's hard because he was taught since childhood, "Ladke rote nahi."
+You don't crack a coconut with force. You find the right spot.
+Don't question him. Just sit with him. He'll open up.
+Send this to a man who's hard on the outside.
 ```
+
+**Note:** lands on men's inner world and What men want (7.6x); an Indian everyday picture, like cheap shoes (1.5M).
 
 ## T6. December theory
 
