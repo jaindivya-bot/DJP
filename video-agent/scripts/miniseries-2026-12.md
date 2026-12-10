@@ -10,6 +10,15 @@ A series gives people a reason to follow: they want the next part. Each one here
 | S3. Jo woh kabhi zor se nahi kehti (What she never says out loud) | Women who know their worth (3.8x), statements about women (3.5x) | Mirrors the men's life stages series |
 | S4. Pehli baar (The first time) | Men's life stages (30x), family, heartbreak (3x) | Nostalgia; everyone has a "first time" to share |
 
+## Series structure (from the "viral storytelling structures" reference, 10 Dec)
+Every series follows five beats: **Big goal → Tiny step → The tease → Messy middle → Payoff.**
+- **Big goal (part 1):** say where the series ends up, so people know what following gets them ("After all four, you'll know if he's worth staying for").
+- **Tiny step (each part):** one small, concrete thing per part.
+- **The tease:** give one clue about the next part, never the answer ("One clue: the answer is hiding in a restaurant bill").
+- **Messy middle (each part):** one line of conflict, a common mistake, a counterpoint, or the thing other people say to her. Lists without friction feel flat.
+- **Payoff:** a clear takeaway line before the cliff, so the part satisfies on its own.
+- **On screen:** a 4-segment progress bar at the bottom, labelled with each part's title, filling as the series goes (the reference uses this), plus a sticky-note style part title at the top.
+
 ## How to run them
 - **Same opening every part:** "[Series name], part 2: …". On screen: series name plus *Part 2/4*.
 - **Hook = an open question in the first line.** Each part opens on something the viewer can't answer yet ("Why does your mother still cook for three?"), then names the series and part. The answer comes inside the reel.
@@ -29,28 +38,28 @@ A series gives people a reason to follow: they want the next part. Each one here
 ```script
 Pehli date pe har ladka achha hota hai.
 Asli test chaar hain. Test number 1: dekho woh ladta kaise hai.
-Asli insaan ladaai mein dikhta hai.
+Chaaron ke baad tum jaan jaogi, woh rukne laayak hai ya nahi.
 Kya woh awaaz oonchi karta hai, ya baat dheemi?
-Kya woh purani galtiyan nikaal ke laata hai, ya sirf aaj ki baat karta hai?
 Kya woh gussa hoke chala jaata hai, ya kehta hai, "Thoda time chahiye, par main wapas aaunga"?
 Aur sabse zaroori, woh ladaai jeetna chahta hai, ya rishta?
+Par dhyaan do: jo ladka kabhi ladta hi nahi, woh bhi theek nahi. Chup rehna aur izzat dena ek cheez nahi hai.
 Jo ladka ladaai mein bhi tumhari izzat rakhe, woh baaki din bhi rakhega.
 Test 2 mein zyaadatar log galat cheez dekhte hain.
-Kal bataungi kya dekhna hai.
+Ek hint: jawaab restaurant ke bill mein chhupa hai.
 Follow kar lo, warna kal ye miss ho jaayega.
 ```
 
 ```english
 Every guy is good on the first date.
 The real test has four parts. Test 1: watch how he fights.
-The real person shows up in a fight.
+After all four, you'll know if he's worth staying for.
 Does he raise his voice, or lower it?
-Does he drag up old mistakes, or stick to today?
 Does he storm off, or say, "I need some time, but I'll come back"?
 And most important, does he want to win the fight, or keep the relationship?
+But careful: a guy who never fights isn't fine either. Staying silent and showing respect aren't the same thing.
 A guy who respects you in a fight will respect you every other day too.
 In test 2, most people look at the wrong thing.
-Tomorrow I'll tell you what to look at.
+One clue: the answer is hiding in a restaurant bill.
 Follow now, or you'll miss it tomorrow.
 ```
 
@@ -68,6 +77,7 @@ Kya woh waiter ki tip pe hisaab lagata hai, par apne gadgets pe nahi?
 Kya woh tumhe bill pe awkward feel karwata hai?
 Kya woh future ki baat karta hai, ya sirf weekend ki?
 Aur kya woh apne ghar walon ka khayal bina dikhaye rakhta hai?
+Aur haan, kanjoos aur samajhdaar mein fark hai. Jo bachata hai, woh bura nahi. Jo sirf tumpe bachata hai, woh hai.
 Paisa character nahi banata. Paisa character dikhata hai.
 Test 3 sunke tum shayad mujhse naraz ho jaao.
 Kyunki woh mama's boy ke baare mein hai, aur main uski taraf se bolne wali hoon.
@@ -83,6 +93,7 @@ Does he count every rupee of the waiter's tip, but never on his gadgets?
 Does he make the bill awkward for you?
 Does he talk about the future, or only the weekend?
 And does he look after his family without making a show of it?
+And no, careful isn't the same as cheap. Saving is fine. Saving only on you is not.
 Money doesn't build character. Money shows it.
 Test 3 might make you angry with me.
 Because it's about the mama's boy, and I'm going to take his side.
@@ -102,6 +113,7 @@ Main kehti hoon, dhyaan se dekho.
 Kya woh maa ki baat sunta hai, ya bas haan mein haan milata hai?
 Kya woh maa ko bhi "thank you" bolta hai?
 Jab maa galat ho, kya woh pyaar se, par saaf bol paata hai?
+Par agar har faisle pe woh bas "maa ne kaha" bolta hai, toh ruk jaao.
 Kyunki jo ladka maa ki izzat bhi kare aur unse alag soch bhi sake,
 woh shaadi ke baad tumhare aur unke beech deewar nahi, pul banega.
 Aur test 4? Sabse simple hai, aur sabse zyada log use ignore karte hain.
@@ -117,6 +129,7 @@ I say, watch closely.
 Does he actually listen to her, or just nod along?
 Does he say "thank you" to her too?
 When she's wrong, can he tell her, kindly but clearly?
+But if every decision ends with "Maa said so," stop right there.
 Because a guy who respects his mother and can still think for himself
 will be a bridge between you and her after the wedding, not a wall.
 And test 4? It's the simplest, and the one most people ignore.
@@ -136,6 +149,7 @@ Bukhaar mein dikhta hai asli insaan.
 Kya woh poochhta hai "dawai li?", ya khud lekar aata hai?
 Kya woh khichdi banane ki koshish karta hai, chahe bekaar bane?
 Kya woh tumhe bina makeup, bina mood ke bhi utna hi chahta hai?
+Woh doctor nahi hai. Use sab nahi aata. Par koshish dikhni chahiye.
 Jo bukhaar mein saath baithe, woh har mausam mein baithega.
 Chaaron test yaad hain? Ladaai. Paise. Maa. Bukhaar.
 Jo chaaron mein paas ho, use jaane mat dena.
@@ -146,10 +160,10 @@ Aur agli series mein: shaadi se pehle ke woh chaar sawaal jo koi nahi poochta. F
 ```english
 One fever will tell you if he's the one to marry.
 Spotting a good guy, test 4, the last one.
-A fever shows the real person.
 Does he ask "did you take your medicine?", or bring it to you?
 Does he try to make khichdi, even if it turns out terrible?
 Does he want you just as much with no makeup and no mood?
+He won't get it all right. But you should see him try.
 The one who sits with you through a fever will sit with you through every season.
 Remember all four? The fight. Money. His mother. The fever.
 If he passes all four, don't let him go.
@@ -171,6 +185,7 @@ Joint account hoga ya alag?
 Ghar ka kharcha kaun dega, aur kitna?
 Kisi pe loan hai? Credit card ka bill?
 Apne parents ko har mahine paise bhejna, kya dono ke liye theek hai?
+Haan, ye baat karte hue ladaai hogi. Achha hai. Shaadi ke baad hoti toh mehngi padti.
 Toh sharam chhodo aur baat karo.
 Number 2 woh sawaal hai jo sab maan ke chalte hain ki poochna hi nahi padega.
 Aur wahi sabse zyada dard deta hai. Kal.
@@ -186,6 +201,7 @@ A joint account, or separate?
 Who pays for the house, and how much?
 Does either of you have a loan? A credit card bill?
 Sending money to your parents every month, is that okay with both of you?
+Yes, this talk will cause a fight. Good. After the wedding, it would cost you more.
 So drop the awkwardness and talk.
 Number 2 is the question everyone assumes they'll never need to ask.
 And it's the one that hurts most. Tomorrow.
@@ -205,6 +221,7 @@ Kya woh sach mein bachche chahta hai, ya family chahti hai?
 Kab? Aur agar time lage, ya na ho paaye, toh?
 Bachcha hone ke baad raat ko kaun uthega? Chhutti kaun lega?
 Aur career kiska rukega? Ya kisi ka nahi?
+Ho sakta hai uska jawaab tumhare jaisa na ho. Wahi toh jaanna hai.
 Ye sawaal pehli date pe nahi. Par pehle phere se pehle zaroor.
 Number 3 sunne mein sabse simple hai: rahoge kahan.
 Par usme chhupe hain Sunday, kitchen, aur dono ke parents. Kal.
@@ -219,6 +236,7 @@ Does he really want kids, or does his family?
 When? And if it takes time, or doesn't happen, then what?
 After the baby, who gets up at night? Who takes leave?
 And whose career pauses? Or nobody's?
+His answer might not match yours. That's exactly what you need to know.
 Not on the first date. But definitely before the first phera.
 Number 3 sounds the simplest: where will you live.
 But hidden in it are Sundays, the kitchen and both sets of parents. Tomorrow.
@@ -238,6 +256,7 @@ Ye sirf address ka sawaal nahi hai.
 Iska matlab hai, Sunday kiska hoga. Kitchen kiski hogi. Darwaaza kab band hoga.
 Aur agar kal uske parents ko zaroorat padi, ya tumhare, toh kaun kahan jaayega?
 Kya tumhare parents ki zimmedari bhi utni hi zaroori maani jaayegi?
+Ye baat karte hue koi na koi naraz hoga. Shayad dono ki maa. Phir bhi karo.
 Jo log ye baat pehle kar lete hain, woh baad mein kam ladte hain.
 Aur number 4? Ek line jo sunke tum khush ho jaogi,
 aur shaadi ke teen saal baad pachtaogi. Kal.
@@ -252,6 +271,7 @@ This isn't just about an address.
 It's about whose Sunday it is. Whose kitchen. When the door closes.
 And if his parents need you tomorrow, or yours, who goes where?
 Will your parents count just as much?
+Someone will get upset during this talk. Maybe both mothers. Have it anyway.
 Couples who talk about this first fight less later.
 And number 4? A line that will make you happy to hear,
 and that you might regret three years in. Tomorrow.
@@ -270,6 +290,7 @@ Poochho, kaisa kaam?
 Agar tumhe doosre shehar mein promotion mile, toh?
 Agar tumhe late tak rukna pade, toh dinner kaun banayega?
 Aur ye sawaal ladke ke sapno ke liye bhi poochho. Unke sapne bhi chhote nahi hone chahiye.
+Aur agar jawaab "dekh lenge" aaye, toh samajh lena, dekha nahi jaayega.
 Achhi shaadi do logon ko chhota nahi karti. Dono ko bada karti hai.
 Chaaron yaad hain? Paise. Bachche. Ghar. Career.
 Ye baatein shaadi se pehle kar lo, toh shaadi ke baad ladaaiyan kam hongi.
@@ -284,6 +305,7 @@ Ask, what kind of work?
 If you get a promotion in another city, then what?
 If you have to stay late, who makes dinner?
 And ask the same about his dreams. His shouldn't shrink either.
+And if the answer is "we'll see," understand that nobody will.
 A good marriage doesn't make two people smaller. It makes both of them bigger.
 Remember all four? Money. Kids. Home. Career.
 Have these talks before the wedding, and you'll fight less after it.
@@ -299,10 +321,11 @@ Next series: the things women never say out loud. Follow so you don't miss it.
 ```script
 Har shaadi mein jo ladki sabse zyada nachti hai, kabhi socha woh aisa kyun karti hai?
 Jo woh kabhi nahi kehti, part 1: atthaais aur single.
+Chaar zindagiyan. Chaar baatein jo tumne unke chehre pe kabhi nahi padhi.
 "Har shaadi mein main sabse zyada nachti hoon, taaki koi 'tera kab' na pooche."
-"Mujhe akele rehna pasand hai. Par kabhi kabhi Sunday bahut lamba lagta hai."
 "Mujhe jaldi nahi hai. Par maa ki aankhon mein jo sawaal hai, woh roz dikhta hai."
 "Main settle nahi hona chahti. Main sahi insaan ke saath rehna chahti hoon."
+Aur sabse bura? Jab koi kehta hai, "Itni picky mat bano."
 Woh ye nahi kahegi. Woh kahegi, "Abhi career pe focus hai."
 Toh usse ye mat poochho ki shaadi kab.
 Usse poochho, woh khush hai ya nahi.
@@ -314,10 +337,11 @@ Follow kar lo, warna kal ye miss ho jaayega.
 ```english
 The woman who dances the most at every wedding. Ever wondered why?
 What she never says out loud, part 1: 28 and single.
+Four lives. Four things you've never read on their faces.
 "At every wedding I dance the most, so nobody asks 'when's yours?'"
-"I like living alone. But some Sundays feel very long."
 "I'm in no hurry. But I see the question in Maa's eyes every day."
 "I don't want to settle. I want to be with the right person."
+And the worst part? When someone says, "Don't be so picky."
 She won't say it. She'll say, "I'm focusing on my career right now."
 So don't ask her when she's getting married.
 Ask her if she's happy.
@@ -336,8 +360,8 @@ Nayi bahu har baat pe muskurati hai. Kyunki use ek cheez ka darr hai.
 Jo woh kabhi nahi kehti, part 2.
 "Mujhe abhi bhi nahi pata is ghar mein chai mein kitni cheeni jaati hai."
 "Main har baat pe muskurati hoon, kyunki galti karne se darr lagta hai."
-"Mujhe apni maa ki kitchen ki khushboo yaad aati hai."
 "Kabhi kabhi bathroom mein jaake do minute ro leti hoon, phir bahar aa jaati hoon."
+Aur jab koi kehta hai, "Humare zamaane mein toh bahu ye sab karti thi," woh sirf sar hilati hai.
 Woh ye nahi kahegi. Woh kahegi, "Sab bahut achhe hain."
 Toh agar tumhare ghar nayi bahu aayi hai,
 usse ek baar poochho, "Tumhe kya pasand hai?"
@@ -351,8 +375,8 @@ A new bahu smiles at everything. Because she's scared of one thing.
 What she never says out loud, part 2.
 "I still don't know how much sugar goes in the chai in this house."
 "I smile at everything, because I'm scared of getting something wrong."
-"I miss the smell of my mother's kitchen."
 "Sometimes I cry in the bathroom for two minutes, then come back out."
+And when someone says, "In our day, a bahu did all this," she just nods.
 She won't say it. She'll say, "Everyone's so nice."
 So if a new bahu has come into your home,
 ask her once, "What do you like?"
@@ -370,12 +394,11 @@ Follow now, or you'll miss it tomorrow.
 "Tum sab kaise manage karti ho?"
 Har working maa ke paas iska ek sach jawaab hai, jo woh kabhi nahi deti. Jo woh kabhi nahi kehti, part 3.
 "Meeting mein baithi hoon, par dimaag mein bachche ka tiffin hai."
-"Ghar pe hoon, par dimaag mein kal ki deadline hai."
 "Main kahin bhi poori nahi hoon. Aur iska guilt roz hota hai."
 "Jab koi kehta hai 'tum sab kaise manage karti ho', main hans deti hoon. Main manage nahi karti. Bas karti jaati hoon."
+Aur jab koi kehta hai, "Bachcha toh maid paal rahi hai," woh us raat so nahi paati.
 Woh ye nahi kahegi. Woh kahegi, "Bas chal raha hai."
-Toh aaj usse ek kaam kam do.
-Aur ek baar kaho, "Tum bahut achha kar rahi ho."
+Aaj usse ek baar kaho, "Tum bahut achha kar rahi ho."
 Part 4 sabse mushkil hai.
 Woh tumhari maa ke baare mein hai, aur shayad tumne kabhi notice nahi kiya. Kal.
 Follow kar lo, warna kal ye miss ho jaayega.
@@ -385,12 +408,11 @@ Follow kar lo, warna kal ye miss ho jaayega.
 "How do you manage it all?"
 Every working mother has a true answer to that, and never gives it. What she never says out loud, part 3.
 "I'm in a meeting, but my mind is on my child's tiffin."
-"I'm at home, but my mind is on tomorrow's deadline."
 "I'm never fully anywhere. And I feel guilty about it every day."
 "When someone asks 'how do you manage it all?', I laugh. I don't manage. I just keep going."
+And when someone says, "The maid is raising your child," she can't sleep that night.
 She won't say it. She'll say, "It's all going fine."
-So give her one thing less to do today.
-And tell her, once, "You're doing really well."
+Tell her today, once, "You're doing really well."
 Part 4 is the hardest.
 It's about your mother, and you may never have noticed. Tomorrow.
 Follow now, or you'll miss it tomorrow.
@@ -406,8 +428,8 @@ Tumhari maa ab bhi teen logon ka khaana kyun banati hai, jab ghar pe sirf do hai
 Jo woh kabhi nahi kehti, part 4, aakhri.
 "Bachche bade ho gaye. Ab ghar itna shaant hai ki darr lagta hai."
 "Main ab bhi teen logon ka khaana bana deti hoon, phir fridge mein rakh deti hoon."
-"Mujhe nahi pata ab main kaun hoon, jab kisi ko meri zaroorat nahi."
 "Mera bhi ek sapna tha. Shayad ab bhi hai."
+Aur jab bachche kehte hain, "Maa, aap bahut phone karti ho," woh agle din phone nahi karti.
 Woh ye nahi kahegi. Woh kahegi, "Tum log khush raho, bas."
 Toh aaj usse call karo. Kisi kaam ke liye nahi.
 Usse poochho, "Maa, aapko kya karna pasand tha?"
@@ -420,8 +442,8 @@ Why does your mother still cook for three when only two live at home?
 What she never says out loud, part 4, the last one.
 "The kids have grown up. The house is so quiet now it scares me."
 "I still cook for three, then put it in the fridge."
-"I don't know who I am now that nobody needs me."
 "I had a dream too. Maybe I still do."
+And when her kids say, "Maa, you call too much," she doesn't call the next day.
 She won't say it. She'll say, "You all just be happy."
 So call her today. Not because you need something.
 Ask her, "Maa, what did you love doing?"
@@ -437,6 +459,7 @@ Next series: The first time. The moments after which you were never the same. Fo
 ```script
 Ek din aata hai jab tum bachche nahi rehte.
 Zyaadatar logon ke liye woh din hota hai, pehli baar papa ko rote dekhna. Pehli baar, part 1.
+Is series mein chaar aise pal hain.
 Shayad dadi ke jaane ke baad. Shayad kisi hospital ke corridor mein.
 Unhone jaldi se chehra poncha aur bole, "Kuch nahi, aankh mein kuch chala gaya."
 Aur us din tumhe pehli baar samajh aaya,
@@ -452,6 +475,7 @@ Follow kar lo, warna kal ye miss ho jaayega.
 ```english
 There's one day you stop being a child.
 For most people, it's the first time they see Papa cry. The first time, part 1.
+This series has four of those moments.
 Maybe after Dadi passed. Maybe in a hospital corridor.
 He wiped his face fast and said, "It's nothing, something got in my eye."
 And that day, for the first time, you understood
@@ -510,6 +534,7 @@ Main bata sakti hoon kyun. Pehli baar, part 3.
 Pehla heartbreak kabhi poora nahi jaata. Bas shaant ho jaata hai.
 Woh gali jahan se tum ab bhi nahi guzarte?
 Woh naam, jo kisi aur ka bhi ho, toh dil ek second ruk jaata hai?
+Aur sach bolo, kabhi kabhi aaj bhi uski profile check kar lete ho.
 Pehle heartbreak ne tumhe sikhaya ki tum kitna mehsoos kar sakte ho.
 Aur ye bhi, ki tum toot ke bhi chal sakte ho.
 Usne tumse kuch liya. Par tumhe banaya bhi.
@@ -524,6 +549,7 @@ I can tell you why. The first time, part 3.
 Your first heartbreak never fully leaves. It just goes quiet.
 The street you still don't walk down?
 The name that, even on someone else, stops your heart for a second?
+And be honest, sometimes you still check their profile.
 Your first heartbreak taught you how much you can feel.
 And that you can break and still keep walking.
 It took something from you. But it made you too.
@@ -564,3 +590,43 @@ Home is the people waiting for you.
 Send this whole series to someone who's away from home.
 And tell me in the comments which "first time" you remember most. The next series will come from your answers.
 ```
+
+---
+
+## New format to test: a real journey with a countdown
+
+The reference reel's own example is a creator with a real goal, a list and a deadline ("There are 100 things standing between me and my dream talk show, and I have 100 days"). People follow to see if she makes it. Our four series are advice, so they can't create that pull. This pilot puts Divya on a real, short journey in her strongest topic (men's inner world). **It needs real footage:** the lines in [brackets] get filled from what actually happens that day; nothing in them should be invented.
+
+## S5A. 30 din, 30 ladke: Din 1
+
+**On screen:** 30 din, 30 ladke *Din 1/30*
+**Hook:** Mere paas 30 din hain aur ek mission: 30 ladkon se woh baat nikalwana jo unhone aaj tak kisi ko nahi kahi.
+
+```script
+Mere paas 30 din hain aur ek mission.
+30 ladkon se woh baat nikalwana jo unhone aaj tak kisi ko nahi kahi.
+Na dost ko. Na maa ko. Na partner ko.
+Ladke baat nahi karte, sab kehte hain. Dekhte hain.
+Aaj din 1 hai, aur aaj ka step sabse chhota hai: bas pehle ladke se haan bulwana.
+[Aaj kya hua: kitno se poocha, kitno ne mana kiya, kya bahaane diye.]
+[Jisne haan bola, uska pehla reaction, bina uska jawaab bataye.]
+Usne kya kaha, woh kal.
+Bas ek hint: [jawaab kis ke baare mein tha, ek shabd mein, jaise "uske papa"].
+Din 1 of 30. Follow kar lo, ye safar saath mein karte hain.
+```
+
+```english
+I have 30 days and one mission.
+To get 30 guys to tell me the one thing they've never told anyone.
+Not a friend. Not their mother. Not their partner.
+Everyone says guys don't talk. Let's see.
+Today is day 1, and today's step is the smallest: just get the first guy to say yes.
+[What happened today: how many you asked, how many said no, the excuses.]
+[The first reaction of the one who said yes, without giving away his answer.]
+What he said, tomorrow.
+Just one clue: [who the answer was about, in a word, like "his father"].
+Day 1 of 30. Follow, and let's do this together.
+```
+
+**How the five beats map:** big goal = 30 confessions in 30 days; tiny step = one yes; tease = one-word clue; messy middle = the refusals and awkwardness (show them, they're the conflict); payoff = the confession itself the next day, with consent, voice or face hidden if he wants.
+**Before filming:** get written consent from every person, let them choose face hidden or voice only, and don't post anything that identifies someone else they talk about.
