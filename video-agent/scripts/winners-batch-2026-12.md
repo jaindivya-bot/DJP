@@ -4,7 +4,7 @@ Built from the topic-map gap check (9 Dec): her proven winners that have few new
 
 | # | Script | Topic (typical-reel multiple) | Hook shape |
 |---|---|---|---|
-| LS1–LS5 | What a man quietly carries at 25 / 30 / 35 / 40 / 50 | Men's life stages (30x) | Series question |
+| LS1–LS5 | What he never says out loud at 25 / 30 / 35 / 40 / 50 | Men's life stages (30x) | Series hook + his unsaid lines in first person |
 | WM1 | He wants a place he doesn't have to perform | What men want (7.9x) | Men don't want X, they want Y |
 | WM2 | He wants to be needed | What men want | Men don't want X, they want Y |
 | WM3 | He wants his small things remembered | What men want | Men don't want X, they want Y |
@@ -20,180 +20,156 @@ Built from the topic-map gap check (9 Dec): her proven winners that have few new
 
 ## LS1. At 25
 
-**On screen:** *25* pe
-**Hook:** Ek aadmi pachees saal ki umar mein chupchaap kya uthaata hai?
+**On screen:** *25* ka ladka
+**Hook:** Pachees saal ka ladka ye baatein kabhi zor se nahi kehta.
 
 ```script
-Ek aadmi pachees saal ki umar mein chupchaap kya uthaata hai?
-Bahar se lagta hai use kisi cheez ki parwah hi nahi.
-Weekend plans, cricket, dosto ke saath raat ki Maggi.
-Par andar woh har din khud ko compare kar raha hai.
-School ka dost jo abroad chala gaya. College ka dost jiska startup chal gaya.
-Aur ghar pe papa ka ek sawaal, "Aage ka kya socha hai?"
-Sach ye hai ki use khud nahi pata.
-Woh pehli salary se maa ke liye kuch lena chahta hai,
-aur keh nahi paata ki salary kitni kam hai.
-Toh agar tumhari life mein koi pachees saal ka ladka hai,
-use ye mat poochho ki woh kya kar raha hai.
-Use batao ki tumhe uspe bharosa hai.
+Pachees saal ka ladka ye baatein kabhi zor se nahi kehta.
+"Mujhe sach mein nahi pata main kya kar raha hoon."
+"Dost ki promotion ki story dekhta hoon, toh khush bhi hota hoon, aur andar kuch toot bhi jaata hai."
+"Papa poochte hain 'aage ka kya socha hai', toh main phone mein dekhne lagta hoon. Kyunki jawaab nahi hai."
+"Salary itni kam hai ki maa ke liye kuch lene se pehle teen baar sochta hoon."
+"Aur kabhi kabhi lagta hai, sab mujhse aage nikal gaye."
+Woh ye nahi kahega. Woh kahega, "Sab badhiya chal raha hai."
+Toh usse ye mat poochho ki woh kya kar raha hai.
+Bas kaho, "Mujhe tujhpe bharosa hai."
 Ye uss ladke ko bhejo jo abhi pachees ka hai.
 ```
 
 ```english
-What does a man quietly carry at 25?
-From outside, it looks like he doesn't care about anything.
-Weekend plans, cricket, late-night Maggi with friends.
-But inside, he's comparing himself every single day.
-The school friend who moved abroad. The college friend whose startup took off.
-And at home, Papa's one question, "Aage ka kya socha hai?"
-The truth is, he doesn't know either.
-He wants to buy his mother something with his first salary,
-and can't say how small that salary is.
-So if there's a 25-year-old man in your life,
-don't ask him what he's doing.
-Tell him you believe in him.
-Send this to someone who's 25 right now.
+A 25-year-old guy never says these things out loud.
+"I honestly don't know what I'm doing."
+"When I see a friend's promotion story, I'm happy for him, and something inside me breaks a little."
+"When Papa asks, 'Aage ka kya socha hai?', I look at my phone. Because I don't have an answer."
+"My salary is so small I think three times before buying Maa anything."
+"And sometimes it feels like everyone's gone ahead of me."
+He won't say it. He'll say, "Everything's great."
+So don't ask him what he's doing.
+Just say, "I believe in you."
+Send this to a guy who's 25 right now.
 ```
 
 ## LS2. At 30
 
-**On screen:** *30* pe
-**Hook:** Ek aadmi tees saal ki umar mein chupchaap kya uthaata hai?
+**On screen:** *30* ka beta
+**Hook:** Tees saal ka beta ye baatein kabhi zor se nahi kehta.
 
 ```script
-Ek aadmi tees saal ki umar mein chupchaap kya uthaata hai?
-Har shaadi mein ek hi sawaal, "Tera number kab aayega?"
-Ghar ki pehli EMI. Papa ki pehli report jo theek nahi aayi.
-Aur ek naukri jo use pasand nahi, par chhod bhi nahi sakta.
-Dost ab utne nahi milte. Sab busy hain, sab thake hue.
-Woh "settle" hone ki race mein hai,
-par kisi ne use bataya hi nahi ki finish line kahan hai.
-Aur jab koi poochta hai, "Sab theek?"
-toh woh hanske kehta hai, "Haan yaar, ekdum."
-Tees ka aadmi advice nahi maangta.
-Woh bas chahta hai ki koi kahe, "Tu achha kar raha hai."
+Tees saal ka beta ye baatein kabhi zor se nahi kehta.
+"Har shaadi mein koi poochta hai 'tera number kab', main hans deta hoon. Par woh sawaal ghar tak saath aata hai."
+"Ghar ki pehli EMI bharte hue mujhe pehli baar dar laga."
+"Papa ki report dekh ke main gaadi mein baith ke roya tha. Kisi ko nahi bataya."
+"Mujhe ye job pasand nahi. Par chhod nahi sakta."
+"Mujhe apne dost yaad aate hain."
+Woh ye nahi kahega. Woh kahega, "Haan yaar, sab theek."
+Tees saal ka beta advice nahi chahta.
+Use bas koi ek baar kahe, "Tu achha kar raha hai."
 Ye uss insaan ko bhejo jo tees ka hai aur sab sambhaal raha hai.
 ```
 
 ```english
-What does a man quietly carry at 30?
-At every wedding, the same question, "Tera number kab aayega?"
-The first home EMI. Papa's first report that didn't come back fine.
-And a job he doesn't love, but can't leave.
-He doesn't see his friends much anymore. Everyone's busy, everyone's tired.
-He's in the race to "settle down,"
-but nobody told him where the finish line is.
-And when someone asks, "All good?"
-he laughs and says, "Haan yaar, all good."
-A man at 30 doesn't ask for advice.
-He just wants someone to say, "You're doing well."
+A 30-year-old son never says these things out loud.
+"At every wedding someone asks, 'Tera number kab?' and I laugh. But that question follows me home."
+"Paying the first home EMI, I was scared for the first time."
+"After seeing Papa's report, I sat in the car and cried. I didn't tell anyone."
+"I don't like this job. But I can't leave it."
+"I miss my friends."
+He won't say it. He'll say, "Haan yaar, all good."
+A son at 30 doesn't want advice.
+He just wants someone to say, once, "You're doing well."
 Send this to someone who's 30 and holding it all together.
 ```
 
 ## LS3. At 35
 
-**On screen:** *35* pe
-**Hook:** Ek aadmi paintees saal ki umar mein chupchaap kya uthaata hai?
+**On screen:** *35* ke papa
+**Hook:** Paintees saal ke papa ye baatein kabhi zor se nahi kehte.
 
 ```script
-Ek aadmi paintees saal ki umar mein chupchaap kya uthaata hai?
-Ab woh beta bhi hai, pati bhi, aur papa bhi.
-Subah school drop. Din bhar meetings. Raat ko maa ki dawai ka order.
-Peeth mein pehli baar dard hota hai, aur woh doctor ke paas nahi jaata.
-Kyunki uske paas apne liye ek ghanta bhi nahi bacha.
-Uske sapne kahin ek drawer mein pade hain.
-Guitar. Woh trip. Woh business jo kabhi shuru hi nahi hua.
-Woh shikayat nahi karta.
-Bas kabhi kabhi gaadi parking mein khadi karke
-paanch minute andar baitha rehta hai. Akela.
-Usse poochho, "Tumhe kya chahiye?" Shayad pehli baar koi poochhega.
-Ye uss insaan ko bhejo jo paintees ka hai aur sabka hai.
+Paintees saal ke papa ye baatein kabhi zor se nahi kehte.
+"Main thak gaya hoon. Aur thakne ka bhi time nahi hai."
+"Peeth mein dard hai, par doctor ke paas jaane ka ek ghanta nahi mila."
+"Mera guitar abhi bhi almaari ke upar rakha hai. Kabhi kabhi bas dekh leta hoon."
+"Main parking mein gaadi rok ke paanch minute baitha rehta hoon. Bas apne liye."
+"Mujhe dar lagta hai ki main apne papa jaisa ban raha hoon. Aur kabhi kabhi, ki nahi ban paa raha."
+Woh ye nahi kahenge. Woh kahenge, "Chalo, dinner pe milte hain."
+Aaj unse poochho, "Aapko kya chahiye?"
+Shayad pehli baar koi poochega.
+Ye uss papa ko bhejo jo paintees ke hain aur sabke hain.
 ```
 
 ```english
-What does a man quietly carry at 35?
-Now he's a son, a husband and a father.
-School drop in the morning. Meetings all day. Maa's medicines ordered at night.
-His back starts hurting for the first time, and he doesn't see a doctor.
-Because there isn't one hour left for himself.
-His dreams are lying in a drawer somewhere.
-The guitar. That trip. The business that never started.
-He doesn't complain.
-He just sometimes parks the car
-and sits inside for five minutes. Alone.
-Ask him, "What do you want?" He may never have been asked.
-Send this to someone who's 35 and belongs to everyone.
+A 35-year-old dad never says these things out loud.
+"I'm tired. And I don't even have time to be tired."
+"My back hurts, but I haven't found one hour to see a doctor."
+"My guitar is still on top of the cupboard. Sometimes I just look at it."
+"I stop the car in the parking and sit there for five minutes. Just for me."
+"I'm scared I'm turning into my father. And sometimes, that I'm not."
+He won't say it. He'll say, "Chalo, see you at dinner."
+Ask him today, "What do you want?"
+He may never have been asked.
+Send this to a dad who's 35 and belongs to everyone.
 ```
 
 ## LS4. At 40
 
-**On screen:** *40* pe
-**Hook:** Ek aadmi chaalees saal ki umar mein chupchaap kya uthaata hai?
+**On screen:** *40* ke pati
+**Hook:** Chaalees saal ke pati ye baatein kabhi zor se nahi kehte.
 
 ```script
-Ek aadmi chaalees saal ki umar mein chupchaap kya uthaata hai?
-Ab ghar mein jab bhi kuch hota hai, pehla phone use aata hai.
-Papa hospital mein hain? Use call karo.
-Bachche ki fees? Woh dekh lega.
-Bhai ka jhagda? Woh sulja dega.
-Woh sabka plan B hai.
-Par uska plan B koi nahi hai.
-Use raat ko neend nahi aati, aur subah woh sabse pehle uthta hai.
-Woh dar ke baare mein baat nahi karta, kyunki use lagta hai
-agar woh dara, toh sab dar jaayenge.
-Toh aaj usse kuch maango mat.
+Chaalees saal ke pati ye baatein kabhi zor se nahi kehte.
+"Ghar mein kuch bhi ho, pehla phone mujhe aata hai. Mujhe kaun call kare?"
+"Raat ke teen baje main jaag ke fees aur hospital ke bill ka hisaab lagata hoon."
+"Agar main dara, toh sab dar jaayenge. Isliye main darta nahi. Bas dikhata nahi."
+"Main sabka plan B hoon. Mera plan B koi nahi hai."
+"Kabhi kabhi bas chahta hoon ki koi meri chinta kare."
+Woh ye nahi kahenge. Woh kahenge, "Main dekh lunga."
+Toh aaj unse kuch mat maango.
 Bas poochho, "Aap kaise ho?" Aur jawaab ka wait karo.
 Ye uss insaan ko bhejo jo chaalees ka hai aur sabka sahara hai.
 ```
 
 ```english
-What does a man quietly carry at 40?
-Now whenever something happens at home, he's the first call.
-Papa's in hospital? Call him.
-The kids' fees? He'll handle it.
-A fight between brothers? He'll sort it out.
-He's everyone's plan B.
-But nobody is his.
-He can't sleep at night, and he's the first one up in the morning.
-He doesn't talk about fear, because he thinks
-if he gets scared, everyone will.
-So today, don't ask him for anything.
+A 40-year-old husband never says these things out loud.
+"Whatever happens at home, the first call comes to me. Who do I call?"
+"At 3 a.m. I'm awake, working out the fees and the hospital bills."
+"If I get scared, everyone will. So I don't get scared. I just don't show it."
+"I'm everyone's plan B. Nobody is mine."
+"Sometimes I just want someone to worry about me."
+He won't say it. He'll say, "I'll handle it."
+So don't ask him for anything today.
 Just ask, "How are you?" And wait for the answer.
 Send this to someone who's 40 and holding everyone up.
 ```
 
 ## LS5. At 50
 
-**On screen:** *50* pe
-**Hook:** Ek aadmi pachaas saal ki umar mein chupchaap kya uthaata hai?
+**On screen:** *50* ke papa
+**Hook:** Pachaas saal ke papa ye baatein kabhi zor se nahi kehte.
 
 ```script
-Ek aadmi pachaas saal ki umar mein chupchaap kya uthaata hai?
-Office mein ab woh "senior" hai, jiska matlab hai ki nayi meetings mein use bulaate nahi.
-Bachche apne phone mein hain. Ghar pe ab koi uski kahaniyan nahi sunta.
-Jo aadmi tees saal tak sabse zaroori tha,
-ab use lagta hai ki use koi zaroorat se nahi bulaata.
-Isliye woh har baat pe advice deta hai.
-Isliye woh khaane ke baad bijli ka bill check karta hai.
-Woh ab bhi kaam ka hona chahta hai.
-Toh apne papa se kuch seekho.
-Unse poochho tax kaise bharte hain, ya gaadi ki awaaz kya hai.
-Unki aankhon mein jo chamak aayegi, woh dekhna.
+Pachaas saal ke papa ye baatein kabhi zor se nahi kehte.
+"Office mein ab mujhe nayi meetings mein nahi bulaate."
+"Ghar pe meri kahaniyan koi poori nahi sunta."
+"Main har baat pe advice isliye deta hoon, kyunki lagta hai ab main kisi kaam ka nahi."
+"Raat ko bijli ka bill isliye check karta hoon, taaki ghar mein kuch toh mere zimme ho."
+"Bas chahta hoon koi kahe, 'Papa, aapke bina nahi hota.'"
+Woh ye nahi kahenge. Woh kahenge, "Tum log apna dekh lo."
+Toh unse kuch seekho. Tax kaise bharte hain. Gaadi mein ye awaaz kya hai.
+Aur unki aankhon ki chamak dekhna.
 Ye uss insaan ko bhejo jiske papa pachaas ke paar hain.
 ```
 
 ```english
-What does a man quietly carry at 50?
-At the office he's "senior" now, which means he isn't called to the new meetings.
-The kids are on their phones. At home, nobody listens to his stories anymore.
-The man who was the most needed for thirty years
-now feels nobody calls him because they need him.
-That's why he gives advice about everything.
-That's why he checks the electricity bill after dinner.
-He still wants to be useful.
-So learn something from your father.
-Ask him how to file your taxes, or what that noise in the car is.
-Watch the light that comes into his eyes.
+A 50-year-old dad never says these things out loud.
+"At the office, they don't call me to the new meetings anymore."
+"At home, nobody listens to my stories till the end."
+"I give advice about everything because I feel I'm no use anymore."
+"I check the electricity bill at night so at least something in the house is mine to handle."
+"I just want someone to say, 'Papa, we can't do it without you.'"
+He won't say it. He'll say, "You all manage your own things."
+So learn something from him. How to file taxes. What that noise in the car is.
+And watch the light in his eyes.
 Send this to someone whose father is past 50.
 ```
 
