@@ -13,12 +13,12 @@ Zyaadatar ladke ye words kisi se nahi sunte.
 Na apne papa se. Na office mein.
 Office mein targets milte hain. Ghar pe expectations.
 Aur ye wala part koi nahi batata.
-Ek aadmi ye ek line kisi bhi gift se zyada lambe time tak yaad rakhta hai.
+Ek ladka ye ek line kisi bhi gift se zyada lambe time tak yaad rakhta hai.
 Kyunki iska matlab hai kisi ne uski mehnat dekhi, sirf result nahi.
 Woh jaagti raatein. Chupchaap bhare hue bills. Woh darr jo usne kabhi bola nahi.
 Toh aaj bol do. Kisi chhoti si cheez ke liye hi sahi.
 Aur dekho uska chehra kaise badalta hai.
-Comment karo YES agar tumhe lagta hai har aadmi ko ye sunna chahiye.
+Comment karo YES agar tumhe lagta hai har ladke ko ye sunna chahiye.
 ```
 
 ## Week of 30 Nov · Three things a nice man stops doing
@@ -55,9 +55,9 @@ Ye aadha sach hai.
 Use ek aisa Sunday chahiye jab kisi ko usse kuch na chahiye ho.
 Na calls. Na bills. Na "zara ye sambhal lo na."
 Bas woh, ek cup chai, aur ek shaant dimaag, ek din ke liye.
-Agar tumhari life mein aisa koi aadmi hai, toh use woh Sunday de do.
+Agar tumhari life mein aisa koi ladka hai, toh use woh Sunday de do.
 Woh kabhi maangega nahi.
-Ye us aadmi ko bhejo jo kabhi kuch nahi maangta.
+Ye us ladke ko bhejo jo kabhi kuch nahi maangta.
 ```
 
 ## Week of 30 Nov · The bids theory
@@ -131,7 +131,7 @@ Woh soch raha hai us EMI ke baare mein jo abhi shuru hui hai.
 Mummy-papa ke baare mein, jo har saal thode aur boodhe ho rahe hain.
 Us insaan ke baare mein jo use poori zindagi ke liye chahiye, sirf ek muhurat ke liye nahi.
 Aur ye part koi zor se nahi bolta.
-Jo aadmi sawaal band karwane ke liye shaadi karta hai, uska pressure band nahi hota.
+Jo ladka sawaal band karwane ke liye shaadi karta hai, uska pressure band nahi hota.
 Woh bas use apne ghar ke andar le aata hai.
 Toh agar woh time le raha hai, woh bhaag nahi raha.
 Woh woh ek decision sahi lena chahta hai jo wapas nahi liya ja sakta.
@@ -176,7 +176,7 @@ Usse sach-sach poochho.
 Woh apne hi ghar mein referee banne se behtar khana banana seekhna chahega.
 Toh ye ladke versus ladkiyon ki ladaai nahi hai.
 Ye ek bete ki kahani hai jise kabhi teesra raasta dikhaya hi nahi gaya.
-Ye uss aadmi ko bhejo jo seekh raha hai.
+Ye uss ladke ko bhejo jo seekh raha hai.
 ```
 
 ## Men's inner world · Men's heartbreak
@@ -211,11 +211,11 @@ Toh woh ek hi line seekh leta hai. "Sab theek hai."
 Aur ye part koi zor se nahi bolta.
 Uske liye help maangna aisa lagta hai jaise woh apna ek hi kaam fail kar gaya.
 Strong rehna.
-Par jo aadmi kisi se baat karta hai, woh kamzor nahi hai.
+Par jo ladka kisi se baat karta hai, woh kamzor nahi hai.
 Woh woh hai jisne decide kiya ki dard uske saath khatam hoga.
 Agar tum kuch bhaari utha ke chal rahe ho, is hafte kisi se baat karo.
 Dost se. Therapist se. Kisi se bhi.
-Ye uss aadmi ko bhejo jo hamesha kehta hai "sab theek hai."
+Ye uss ladke ko bhejo jo hamesha kehta hai "sab theek hai."
 ```
 
 ## Men's inner world · Men's loneliness after 30
@@ -239,7 +239,7 @@ Ye uss dost ko bhejo jise tumne saal bhar se call nahi kiya.
 ## Men's inner world · Provider pressure & EMI
 
 ```script
-Teen bills jo ek aadmi bharta hai, par koi kabhi nahi dekhta.
+Teen bills jo ek ladka bharta hai, par koi kabhi nahi dekhta.
 Pehla, woh EMI jiska woh dinner pe kabhi zikr nahi karta.
 Bas dhyaan rakhta hai ki 5 tareekh ko bhar jaaye.
 Doosra, mummy-papa ka kharcha.
@@ -252,7 +252,7 @@ Use iske liye medal nahi chahiye.
 Bas chahta hai ki koi ek baar notice kare.
 Toh agar tumhare ghar mein koi chupchaap sab kuch pay kar raha hai,
 aaj use bolo, "Mujhe dikhta hai tum kya karte ho."
-Comment karo YES agar tumhari life mein koi aadmi aisa karta hai.
+Comment karo YES agar tumhari life mein koi aisa karta hai.
 ```
 
 ## Men's inner world · Men and their mothers
@@ -406,18 +406,18 @@ Ye apne group ke ek akele single dost ko bhejo.
 ## New territory · Men after divorce
 
 ```script
-Jab ek aadmi ka divorce hota hai, dost kehte hain "move on, bro." Koi nahi poochhta ki use neend aa rahi hai ya nahi.
+Jab ek ladke ka divorce hota hai, dost kehte hain "move on, bro." Koi nahi poochhta ki use neend aa rahi hai ya nahi.
 Monday ko woh aise office jaata hai jaise kuch hua hi nahi.
 Rishtedaar khusur-phusur karte hain, "Kuch toh kami rahi hogi."
 Dost use drink pilaate hain aur topic badal dete hain.
 Aur woh badalne deta hai.
-Kyunki ek aadmi ko shaadi ka gham nahi manana hota. Use theek karna hota hai.
+Kyunki ek ladke ko shaadi ka gham nahi manana hota. Use theek karna hota hai.
 Aur jo koi nahi dekhta.
 Kuch subah woh ab bhi do cup chai bana leta hai.
 Ab bhi use kuch batane ke liye phone uthata hai, phir ruk jaata hai.
 Divorce koi failure nahi jise chhupana pade.
 Ye ek loss hai jise feel karne ka use haq hai.
-Agar tum aise kisi aadmi ko jaante ho, "move on" mat bolo.
+Agar tum aise kisi ladke ko jaante ho, "move on" mat bolo.
 Bolo, "Main hoon na."
 Ye uss insaan ko bhejo jise ye sunna chahiye.
 ```
@@ -449,7 +449,7 @@ Sab achha chal raha hai? "Bas, theek chal raha hai."
 Hum ye sunke bade hue ki log tumhari khushi dekh lein, toh woh toot jaayegi.
 Toh woh har achhi cheez secret ki tarah chhupata hai.
 Aur ye part koi zor se nahi bolta.
-Jo aadmi apni jeet share nahi kar sakta, woh use akele uthata hai.
+Jo ladka apni jeet share nahi kar sakta, woh use akele uthata hai.
 Aur akele uthayi khushi dheere-dheere fikr jaisi lagne lagti hai.
 Nimbu-mirchi rakhni hai toh rakho.
 Par jab kuch achha ho, ek insaan ko zaroor batao.

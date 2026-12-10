@@ -38,11 +38,11 @@ Machhuara paise nahi de paaya. Samurai ne talwaar nikaal li.
 Boodhe ne bas ek line boli. "Agar haath uth gaya hai, toh pehle gussa shaant karo."
 Samurai ne talwaar neeche ki. "Ek saal aur," usne kaha.
 Us raat woh der se ghar lauta.
-Andhera kamra. Aur uski biwi ke bagal mein, samurai ke kapdon mein ek aadmi.
+Andhera kamra. Aur uski biwi ke bagal mein, samurai ke kapdon mein koi aur.
 Usne talwaar uthayi.
 Phir woh line dobara yaad aayi. "Pehle gussa shaant karo."
 Usne diya jalaya.
-Woh uski maa thi, uske kapde pehne, taaki chor sochein ghar mein koi aadmi hai.
+Woh uski maa thi, uske kapde pehne, taaki chor sochein ghar mein koi samurai hai.
 Hum ye roz karte hain. Woh dost jisne reply nahi kiya. Woh colleague jiske baare mein yakeen hai ki gossip kar raha hai.
 Jis second hume sabse zyada yakeen hota hai, aksar usi second hum sabse galat hote hain.
 Toh haath uthane se pehle, diya jalao.

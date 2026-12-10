@@ -140,13 +140,13 @@ Night. Locked-off shot from the rocks: the lighthouse beam sweeps across the sea
 04-boat-turns.mp4 (4 s). Plays under: "Aur jise ghar pahunchna hota hai, woh khud uski taraf aata hai."
 A single small boat in a dark sea turns its bow toward the beam and heads for shore. Wide, low angle near the water.
 
-05-quiet-man.mp4 (6 s). Plays under: "Achhe aadmi ka pyaar bhi aisa hi hota hai. Woh tumhe impress karne ke liye drama nahi karega."
+05-quiet-man.mp4 (6 s). Plays under: "Achhe ladke ka pyaar bhi aisa hi hota hai. Woh tumhe impress karne ke liye drama nahi karega."
 KABIR in a small kitchen at night packing a steel tiffin and setting down a water bottle beside a pair of keys by the door. Nothing dramatic. Medium shot, warm light.
 
 06-reached-airport.mp4 (4 s). Plays under: "Woh bas har baar wahin hoga. "Pahunch gayi?" wala message. Bina kahe airport pickup."
 Two shots: (a) close-up of a phone in MEERA's hand at night, a chat bubble pops up from KABIR (keep the text blurred, the editor adds "Reached?"); (b) 2 a.m. airport arrivals, KABIR waiting at the barrier holding a shawl, he spots her and lifts his hand.
 
-07-boring.mp4 (3 s). Plays under: "Hum aise aadmi ko boring samajh ke chhod dete hain."
+07-boring.mp4 (3 s). Plays under: "Hum aise ladke ko boring samajh ke chhod dete hain."
 MEERA at a cafe with friends, scrolling her phone, she sees KABIR's message, rolls her eyes slightly and puts the phone face down. Handheld, bright daylight.
 
 08-the-storm.mp4 (4 s). Plays under: "Phir toofan aata hai, aur samajh aata hai ki roshni kiski thi."
@@ -162,9 +162,9 @@ Night: the lighthouse beam sweeps toward the camera and flares softly across the
 | 02 | 3–8 s | Lighthouse kabhi boats ke peeche nahi bhaagta. Woh samundar mein jaake kisi ko dhoondhta nahi. |
 | 03 | 8–11 s | Woh bas wahin khada rehta hai. Har raat. Roshni jalaake. |
 | 04 | 11–15 s | Aur jise ghar pahunchna hota hai, woh khud uski taraf aata hai. |
-| 05 | 15–20 s | Achhe aadmi ka pyaar bhi aisa hi hota hai. Woh tumhe impress karne ke liye drama nahi karega. |
+| 05 | 15–20 s | Achhe ladke ka pyaar bhi aisa hi hota hai. Woh tumhe impress karne ke liye drama nahi karega. |
 | 06 | 20–25 s | Woh bas har baar wahin hoga. "Pahunch gayi?" wala message. Bina kahe airport pickup. |
-| 07 | 25–28 s | Hum aise aadmi ko boring samajh ke chhod dete hain. |
+| 07 | 25–28 s | Hum aise ladke ko boring samajh ke chhod dete hain. |
 | 08 | 28–32 s | Phir toofan aata hai, aur samajh aata hai ki roshni kiski thi. |
 | 09 | 32–35 s | Ye uss insaan ko bhejo jiske paas aisa lighthouse hai. |
 

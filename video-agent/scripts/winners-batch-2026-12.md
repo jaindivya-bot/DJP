@@ -215,7 +215,7 @@ Send this to the person who's your quiet place.
 Ladkon ko ye nahi chahiye ki tum unhe kam need karo.
 Unhe chahiye ki tum unse maango.
 Hum sochte hain independent hona sabse attractive hai.
-Aur hai. Par ek aadmi ke liye pyaar ka matlab hota hai kaam aana.
+Aur hai. Par ek ladke ke liye pyaar ka matlab hota hai kaam aana.
 Jab tum kehti ho, "Main khud kar lungi,"
 woh sunta hai, "Tumhari zaroorat nahi."
 Usse jar khulwao. Usse gaadi ka tyre check karwao.
@@ -250,7 +250,7 @@ Unhe chahiye ki koi unki chhoti cheezein yaad rakhe.
 Ki chai mein woh aadha chammach cheeni leta hai.
 Ki match ke din use koi disturb na kare.
 Ki uska favourite gaana kaunsa hai jo woh sirf gaadi mein sunta hai.
-Ek aadmi ki ye cheezein koi yaad nahi rakhta.
+Ek ladke ki ye cheezein koi yaad nahi rakhta.
 Sab uski badi cheezein dekhte hain. Salary, kaam, ghar.
 Isliye jab tum chhoti cheez yaad rakhti ho,
 woh kuch kehta nahi. Bas thoda muskura deta hai.
@@ -275,19 +275,19 @@ Send this to someone who remembers how you take your chai.
 ## NM1. Three things only a truly good man does
 
 **On screen:** *Teen* cheezein
-**Hook:** Teen cheezein jo sirf ek sach mein achha aadmi karta hai.
+**Hook:** Teen cheezein jo sirf ek sach mein achha ladka karta hai.
 
 ```script
-Teen cheezein jo sirf ek sach mein achha aadmi karta hai.
+Teen cheezein jo sirf ek sach mein achha ladka karta hai.
 Ek. Woh waiter se bhi waise hi baat karta hai jaise apne boss se.
 Tum usse kabhi kisi ko chhota feel karwate nahi dekhogi.
 Do. Woh tumhari maa ki surgery ki date yaad rakhta hai,
 aur us din bina bole hospital pahunch jaata hai.
 Teen. Woh tumhe kabhi guess nahi karwata ki tum kahan khadi ho.
 Na mixed signals. Na "dekhte hain." Woh bas clear hota hai.
-Aise aadmi loud nahi hote. Isliye hum unhe miss kar dete hain.
+Aise ladke loud nahi hote. Isliye hum unhe miss kar dete hain.
 Agar tumhare paas aisa koi hai, use bata do ki tumne notice kiya.
-Ye uss insaan ko bhejo jiske paas aisa aadmi hai.
+Ye uss insaan ko bhejo jiske paas aisa ladka hai.
 ```
 
 ```english
@@ -306,11 +306,11 @@ Send this to someone who has a man like this.
 ## NM2. Soft is not weak
 
 **On screen:** Soft *weak* nahi
-**Hook:** Log kehte hain nice aadmi weak hote hain. Unhone kabhi ek nice aadmi ko chunte hue nahi dekha.
+**Hook:** Log kehte hain nice ladke weak hote hain. Unhone kabhi ek nice ladke ko chunte hue nahi dekha.
 
 ```script
-Log kehte hain nice aadmi weak hote hain.
-Unhone kabhi ek nice aadmi ko chunte hue nahi dekha.
+Log kehte hain nice ladke weak hote hain.
+Unhone kabhi ek nice ladke ko chunte hue nahi dekha.
 Usme bhi gussa hai. Usme bhi ego hai.
 Usse bhi jawaab dena aata hai.
 Par woh roz chunta hai ki woh chillayega nahi.
@@ -321,7 +321,7 @@ Ye kamzori nahi hai.
 Ye apni taakat ko haath mein pakad ke rakhna hai.
 Toh agle baar koi kahe, "Woh toh bahut seedha hai,"
 unhe batana, seedha rehna sabse mushkil kaam hai.
-Ye uss aadmi ko bhejo jo roz achha rehna chunta hai.
+Ye uss ladke ko bhejo jo roz achha rehna chunta hai.
 ```
 
 ```english

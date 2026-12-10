@@ -81,10 +81,10 @@ Lighthouse kabhi boats ke peeche nahi bhaagta.
 Woh samundar mein jaake kisi ko dhoondhta nahi.
 Woh bas wahin khada rehta hai. Har raat. Roshni jalaake.
 Aur jise ghar pahunchna hota hai, woh khud uski taraf aata hai.
-Achhe aadmi ka pyaar bhi aisa hi hota hai.
+Achhe ladke ka pyaar bhi aisa hi hota hai.
 Woh tumhe impress karne ke liye drama nahi karega.
 Woh bas har baar wahin hoga. "Pahunch gayi?" wala message. Bina kahe airport pickup.
-Hum aise aadmi ko boring samajh ke chhod dete hain.
+Hum aise ladke ko boring samajh ke chhod dete hain.
 Phir toofan aata hai, aur samajh aata hai ki roshni kiski thi.
 Ye uss insaan ko bhejo jiske paas aisa lighthouse hai.
 ```
