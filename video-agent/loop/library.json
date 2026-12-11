@@ -44,8 +44,9 @@
    "Comment karo YES agar tumhe lagta hai har ladke ko ye sunna chahiye."
   ],
   "hisecs": 42,
-  "back": "I'm proud of you.",
-  "backcues": "line 7 → targets · expectations; line 11 → late nights · bills · fear"
+  "back": "3 words he's never heard",
+  "backcues": "line 7 → targets · expectations; line 11 → late nights · bills · fear",
+  "backend": "I'm proud of you."
  },
  {
   "id": "week-of-30-nov-2-nice-man-stops",
@@ -94,8 +95,9 @@
    "Follow karo, un baaton ke liye jo ladke kabhi zor se nahi bolte."
   ],
   "hisecs": 45,
-  "back": "He went quiet.",
-  "backcues": "line 2 → 1. stops explaining; line 5 → 2. not always available; line 9 → 3. stops chasing; line 13 → rare"
+  "back": "Notice what he stopped doing",
+  "backcues": "line 2 → 1. stops explaining; line 5 → 2. not always available; line 9 → 3. stops chasing; line 13 → rare",
+  "backend": "Rare."
  },
  {
   "id": "week-of-30-nov-3-quiet-sunday",
@@ -142,8 +144,9 @@
    "Ye us ladke ko bhejo jo kabhi kuch nahi maangta."
   ],
   "hisecs": 41,
-  "back": "22 → 32",
-  "backcues": "line 3 → bike · Goa · phone; line 5 → EMI · parents · family"
+  "back": "22: everything. 32: ?",
+  "backcues": "line 3 → bike · Goa · phone; line 5 → EMI · parents · family",
+  "backend": "One quiet Sunday."
  },
  {
   "id": "week-of-30-nov-4-bids-theory",
@@ -192,8 +195,9 @@
    "Ye uss insaan ko bhejo jiski taraf tum mudna chahte ho."
   ],
   "hisecs": 45,
-  "back": "“Look at this.”",
-  "backcues": "line 10 → 86%; line 11 → 33%"
+  "back": "86% vs 33%. One habit.",
+  "backcues": "line 10 → 86%; line 11 → 33%",
+  "backend": "Turn toward them."
  },
  {
   "id": "week-of-30-nov-5-stops-explaining",
@@ -240,8 +244,9 @@
    "Comment karo YES agar tumne explain karna chhod diya hai."
   ],
   "hisecs": 42,
-  "back": "No.",
-  "backcues": "line 6 → \"No.\"; line 13 → free"
+  "back": "The quietest sign she's healed",
+  "backcues": "line 6 → \"No.\"; line 13 → free",
+  "backend": "No explanation."
  },
  {
   "id": "pressure-to-marry-version-a-no-skills",
@@ -290,8 +295,9 @@
    "Ye uss dost ko bhejo jo is mahine har shaadi mein is sawaal se bach raha hai."
   ],
   "hisecs": 43,
-  "back": "Bas, jaldi.",
-  "backcues": ""
+  "back": "What he never says back",
+  "backcues": "",
+  "backend": "The right person. Not a date."
  },
  {
   "id": "pressure-to-marry-version-b-with-the-studio-script-and-viral",
@@ -338,8 +344,9 @@
    "Comment karo YES agar is season tumne \"ab tumhari baari\" suna hai."
   ],
   "hisecs": 51,
-  "back": "“Beta, ab tumhari baari.”",
-  "backcues": "line 6 → EMI · parents · forever; line 13 → can't take back"
+  "back": "He's not scared of marriage.",
+  "backcues": "line 6 → EMI · parents · forever; line 13 → can't take back",
+  "backend": "He's scared of getting it wrong."
  },
  {
   "id": "pressure-to-marry-version-c-skills-plus-instagram-research-o",
@@ -390,8 +397,9 @@
    "Ye uss insaan ko bhejo jo ab bhi kehta hai \"adjust kar lo.\""
   ],
   "hisecs": 51,
-  "back": "Adjust kar lena.",
-  "backcues": "line 11 → home · friends · freedom"
+  "back": "She's not against marriage.",
+  "backcues": "line 11 → home · friends · freedom",
+  "backend": "She's against adjusting alone."
  },
  {
   "id": "pressure-to-marry-version-d-the-men-s-side-skills-plus-the-s",
@@ -440,8 +448,9 @@
    "Ye uss ladke ko bhejo jo seekh raha hai."
   ],
   "hisecs": 49,
-  "back": "Nobody asked the son.",
-  "backcues": "line 5 → \"tu rehne de\"; line 9 → mother · wife · him; line 14 → a third way"
+  "back": "Nobody asked him this.",
+  "backcues": "line 5 → \"tu rehne de\"; line 9 → mother · wife · him; line 14 → a third way",
+  "backend": "Show him a third way."
  },
  {
   "id": "men-s-inner-world-m1-busy-not-healed-men-s-heartbreak",
@@ -490,8 +499,9 @@
    "Ye uss dost ko bhejo jo breakup ke baad se \"bahut busy\" hai."
   ],
   "hisecs": 41,
-  "back": "Busy ≠ healed",
-  "backcues": "line 2 → gym · work · plans; line 11 → busy ≠ healed"
+  "back": "Why is he at the gym at 6am?",
+  "backcues": "line 2 → gym · work · plans; line 11 → busy ≠ healed",
+  "backend": "Busy isn't healed."
  },
  {
   "id": "men-s-inner-world-m2-sab-theek-hai-men-therapy",
@@ -538,8 +548,9 @@
    "Ye uss ladke ko bhejo jo hamesha kehta hai \"sab theek hai.\""
   ],
   "hisecs": 43,
-  "back": "Tu theek hai?",
-  "backcues": "line 6 → \"sab theek hai\""
+  "back": "The question nobody asks men",
+  "backcues": "line 6 → \"sab theek hai\"",
+  "backend": "Tu theek hai?"
  },
  {
   "id": "men-s-inner-world-m3-no-one-at-2am-men-s-loneliness-after-30",
@@ -584,8 +595,9 @@
    "Ye uss dost ko bhejo jise tumne saal bhar se call nahi kiya."
   ],
   "hisecs": 41,
-  "back": "2:47 AM",
-  "backcues": "line 9 → waiting for someone else"
+  "back": "Who would you call at 2am?",
+  "backcues": "line 9 → waiting for someone else",
+  "backend": "Call him tonight."
  },
  {
   "id": "men-s-inner-world-m4-three-bills-provider-pressure-emi",
@@ -632,8 +644,9 @@
    "Comment karo YES agar tumhari life mein koi aisa karta hai."
   ],
   "hisecs": 40,
-  "back": "Paid on the 5th",
-  "backcues": "line 2 → 1. EMI; line 4 → 2. parents; line 7 → 3. dreams on pause"
+  "back": "3 bills. 0 thank-yous.",
+  "backcues": "line 2 → 1. EMI; line 4 → 2. parents; line 7 → 3. dreams on pause",
+  "backend": "I see what you do."
  },
  {
   "id": "men-s-inner-world-m5-khana-khaya-men-and-their-mothers",
@@ -678,8 +691,9 @@
    "Ye uss bete ko bhejo jise apni maa ko call karna chahiye."
   ],
   "hisecs": 38,
-  "back": "Khana khaya?",
-  "backcues": "line 5 → 2 minutes"
+  "back": "What he never tells Maa",
+  "backcues": "line 5 → 2 minutes",
+  "backend": "Khana khaya?"
  },
  {
   "id": "love-dating-l1-shorter-good-nights-long-distance",
@@ -728,8 +742,9 @@
    "Ye uss insaan ko bhejo jo call ki doosri taraf hai."
   ],
   "hisecs": 41,
-  "back": "gn",
-  "backcues": "line 9 → not the kilometres; line 12 → small updates"
+  "back": "It doesn't end with a fight.",
+  "backcues": "line 9 → not the kilometres; line 12 → small updates",
+  "backend": "gn"
  },
  {
   "id": "love-dating-l2-just-a-friend-friends-to-lovers",
@@ -778,8 +793,9 @@
    "Ye uss insaan ko bhejo jo ab bhi \"bas ek dost\" hai."
   ],
   "hisecs": 46,
-  "back": "Just a friend?",
-  "backcues": "line 2 → chai · bad dates · outfits; line 11 → fear in a nice shirt"
+  "back": "3 years. 1 thing unsaid.",
+  "backcues": "line 2 → chai · bad dates · outfits; line 11 → fear in a nice shirt",
+  "backend": "Never knowing."
  },
  {
   "id": "love-dating-l3-what-are-we-situationships",
@@ -824,8 +840,9 @@
    "Comment karo YES agar tumne kabhi poochha \"Hum kya hain?\" aur jawab mein khamoshi mili."
   ],
   "hisecs": 37,
-  "back": "typing…",
-  "backcues": "line 9 → clear; line 10 → already decoded"
+  "back": "You already know the answer.",
+  "backcues": "line 9 → clear; line 10 → already decoded",
+  "backend": "Don't make me guess."
  },
  {
   "id": "love-dating-l4-36-questions-named-theory",
@@ -872,8 +889,9 @@
    "Ye uss insaan ko bhejo jisse tum poochhna chahte ho."
   ],
   "hisecs": 45,
-  "back": "36 questions",
-  "backcues": "line 3 → question 1; line 4 → deeper; line 8 → being seen"
+  "back": "Can 36 questions make you fall in love?",
+  "backcues": "line 3 → question 1; line 4 → deeper; line 8 → being seen",
+  "backend": "Ask one real question."
  },
  {
   "id": "love-dating-l5-three-signs-serious-signs-mixed-signals",
@@ -916,8 +934,9 @@
    "Ye uss dost ko bhejo jo texts decode karti rehti hai."
   ],
   "hisecs": 38,
-  "back": "Plans, not texts",
-  "backcues": "line 2 → 1. a date, not \"kabhi\"; line 3 → 2. small things; line 6 → 3. their world"
+  "back": "Not texts. 3 real signs.",
+  "backcues": "line 2 → 1. a date, not \"kabhi\"; line 3 → 2. small things; line 6 → 3. their world",
+  "backend": "Count the plans."
  },
  {
   "id": "new-territory-n1-nobody-asked-him-arranged-vs-love-marriage",
@@ -964,8 +983,9 @@
    "Ye uss insaan ko bhejo jiski is mahine rishta meeting hai."
   ],
   "hisecs": 42,
-  "back": "Height · Salary · Family",
-  "backcues": ""
+  "back": "Not on the biodata",
+  "backcues": "",
+  "backend": "What do YOU want?"
  },
  {
   "id": "new-territory-n2-different-calendar-everyone-s-getting-marri",
@@ -1008,8 +1028,9 @@
    "Ye apne group ke ek akele single dost ko bhejo."
   ],
   "hisecs": 39,
-  "back": "Agla number tumhara.",
-  "backcues": ""
+  "back": "Agla number tumhara?",
+  "backcues": "",
+  "backend": "Their date ≠ your deadline"
  },
  {
   "id": "new-territory-n3-move-on-bro-men-after-divorce",
@@ -1056,8 +1077,9 @@
    "Ye uss insaan ko bhejo jise ye sunna chahiye."
   ],
   "hisecs": 47,
-  "back": "Move on, bro.",
-  "backcues": ""
+  "back": "What divorced men hear",
+  "backcues": "",
+  "backend": "I'm here."
  },
  {
   "id": "new-territory-n4-small-print-parents-getting-old",
@@ -1100,8 +1122,9 @@
    "Ye uss insaan ko bhejo jise aaj raat ghar call karna chahiye."
   ],
   "hisecs": 38,
-  "back": "The small print",
-  "backcues": ""
+  "back": "The day it hits him",
+  "backcues": "",
+  "backend": "Go home."
  },
  {
   "id": "new-territory-n5-nazar-lag-jayegi-nazar-superstitions",
@@ -1146,8 +1169,9 @@
    "Comment karo YES agar tumhari family bhi kehti hai \"kisi ko batana mat.\""
   ],
   "hisecs": 41,
-  "back": "Bas, theek chal raha hai.",
-  "backcues": ""
+  "back": "Why he never tells you good news",
+  "backcues": "",
+  "backend": "Nazar lag jayegi."
  },
  {
   "id": "new-territory-n6-eldest-daughter-the-eldest-daughter",
@@ -1190,8 +1214,9 @@
    "Ye uss badi beti ko bhejo jo tumhari family ko jod ke rakhti hai."
   ],
   "hisecs": 39,
-  "back": "Didi sambhal legi.",
-  "backcues": ""
+  "back": "Who takes care of didi?",
+  "backcues": "",
+  "backend": "You're someone's child too."
  },
  {
   "id": "new-territory-n7-scared-bahu-once-in-laws-joint-family",
@@ -1238,8 +1263,9 @@
    "Ye uss insaan ko bhejo jo joint family mein nayi life shuru kar raha hai."
   ],
   "hisecs": 47,
-  "back": "Naya ghar. Naye rules.",
-  "backcues": ""
+  "back": "Your saas has a secret",
+  "backcues": "",
+  "backend": "She was a scared bahu once."
  },
  {
   "id": "new-territory-n8-say-the-numbers-money-in-marriage",
@@ -1286,8 +1312,9 @@
    "Ye uss insaan ko bhejo jiske saath tum future plan kar rahe ho."
   ],
   "hisecs": 44,
-  "back": "Earn · Owe · Save",
-  "backcues": ""
+  "back": "The most romantic talk isn't about love",
+  "backcues": "",
+  "backend": "Money."
  },
  {
   "id": "new-territory-n9-not-a-waiting-room-single-at-30-women",
@@ -1332,8 +1359,9 @@
    "Ye uss dost ko bhejo jiski life hold pe nahi hai."
   ],
   "hisecs": 35,
-  "back": "Umar nikal rahi hai.",
-  "backcues": ""
+  "back": "Not \"still single.\"",
+  "backcues": "",
+  "backend": "Not settling."
  },
  {
   "id": "new-territory-n10-koi-baat-nahi-people-pleasing",
@@ -1380,8 +1408,9 @@
    "Ye sabse nice ladke ko bhejo jise tum jaante ho."
   ],
   "hisecs": 40,
-  "back": "Koi baat nahi.",
-  "backcues": ""
+  "back": "How nice men disappear",
+  "backcues": "",
+  "backend": "One \"koi baat nahi\" at a time"
  },
  {
   "id": "new-territory-n11-their-courage-ghosting",
@@ -1428,8 +1457,9 @@
    "Ye uss dost ko bhejo jo ab bhi unka last seen check kar raha hai."
   ],
   "hisecs": 39,
-  "back": "Seen",
-  "backcues": ""
+  "back": "Why they really ghost",
+  "backcues": "",
+  "backend": "Not your worth."
  },
  {
   "id": "stories-english-version",
@@ -1480,8 +1510,9 @@
    "Ye uss dost ko bhejo, jiska ye hafta mushkil chal raha hai."
   ],
   "hisecs": 46,
-  "back": "One ring. Four words.",
-  "backcues": "line 6 → This too shall pass; line 9 → appraisal · breakup"
+  "back": "4 words that silenced a king",
+  "backcues": "line 6 → This too shall pass; line 9 → appraisal · breakup",
+  "backend": "This too shall pass."
  },
  {
   "id": "stories-calm-your-hand",
@@ -1530,8 +1561,9 @@
    "Ye uss insaan ko bhejo jo pehle react karta hai aur baad mein poochhta hai."
   ],
   "hisecs": 55,
-  "back": "Pehle roshni.",
-  "backcues": ""
+  "back": "He almost killed his own mother",
+  "backcues": "",
+  "backend": "Light the lamp first."
  },
  {
   "id": "theories-diamond-theory",
@@ -1574,8 +1606,9 @@
    "Ye uss insaan ko bhejo jo chupchaap sab sambhaal raha hai."
   ],
   "hisecs": 38,
-  "back": "Graphite → Diamond",
-  "backcues": ""
+  "back": "Same carbon. Different pressure.",
+  "backcues": "",
+  "backend": "He's becoming a diamond."
  },
  {
   "id": "theories-lighthouse-theory",
@@ -1616,8 +1649,9 @@
    "Ye uss insaan ko bhejo jiske paas aisa lighthouse hai."
   ],
   "hisecs": 35,
-  "back": "Light on. Every night.",
-  "backcues": ""
+  "back": "It never chases.",
+  "backcues": "",
+  "backend": "Whose light was it?"
  },
  {
   "id": "theories-kintsugi-theory",
@@ -1662,8 +1696,9 @@
    "Ye uss insaan ko bhejo jo kisi cheez se heal ho raha hai."
   ],
   "hisecs": 40,
-  "back": "Gold in the cracks",
-  "backcues": ""
+  "back": "Broken = more valuable?",
+  "backcues": "",
+  "backend": "Repaired with gold."
  },
  {
   "id": "theories-red-thread-theory",
@@ -1704,8 +1739,9 @@
    "Ye uss insaan ko bhejo jo abhi bhi apne insaan ka wait kar raha hai."
   ],
   "hisecs": 38,
-  "back": "Ek dhaaga",
-  "backcues": ""
+  "back": "It can stretch. It can't break.",
+  "backcues": "",
+  "backend": "It reaches you."
  },
  {
   "id": "theories-coconut-theory",
@@ -1746,8 +1782,9 @@
    "Ye uss ladke ko bhejo jo bahar se sakht hai."
   ],
   "hisecs": 34,
-  "back": "Hard outside. Soft inside.",
-  "backcues": ""
+  "back": "Why men go silent",
+  "backcues": "",
+  "backend": "Just sit with him."
  },
  {
   "id": "theories-december-theory",
@@ -1790,8 +1827,9 @@
    "Ye uss insaan ko bhejo jise lagta hai ye saal bekaar gaya."
   ],
   "hisecs": 39,
-  "back": "One good December",
-  "backcues": ""
+  "back": "11 bad months?",
+  "backcues": "",
+  "backend": "1 good December."
  },
  {
   "id": "stories-change-the-game",
@@ -1844,8 +1882,9 @@
    "Ye uss insaan ko bhejo jo abhi aise game mein phasa hai."
   ],
   "hisecs": 55,
-  "back": "Two black pebbles",
-  "backcues": ""
+  "back": "2 bad options. 1 smart move.",
+  "backcues": "",
+  "backend": "Change the game."
  },
  {
   "id": "men-s-life-stages-series-at-25",
@@ -1884,8 +1923,9 @@
    "Ye uss ladke ko bhejo jo abhi pachees ka hai."
   ],
   "hisecs": 39,
-  "back": "25 · jo woh nahi kehta",
-  "backcues": ""
+  "back": "What a 25-year-old never says",
+  "backcues": "",
+  "backend": "I believe in you."
  },
  {
   "id": "men-s-life-stages-series-at-30",
@@ -1924,8 +1964,9 @@
    "Ye uss insaan ko bhejo jo tees ka hai aur sab sambhaal raha hai."
   ],
   "hisecs": 37,
-  "back": "30 · jo woh nahi kehta",
-  "backcues": ""
+  "back": "What a 30-year-old never says",
+  "backcues": "",
+  "backend": "You're doing well."
  },
  {
   "id": "men-s-life-stages-series-at-35",
@@ -1964,8 +2005,9 @@
    "Ye uss papa ko bhejo jo paintees ke hain aur sabke hain."
   ],
   "hisecs": 38,
-  "back": "35 · jo woh nahi kehta",
-  "backcues": ""
+  "back": "What a 35-year-old never says",
+  "backcues": "",
+  "backend": "What do YOU want?"
  },
  {
   "id": "men-s-life-stages-series-at-40",
@@ -2004,8 +2046,9 @@
    "Ye uss insaan ko bhejo jo chaalees ka hai aur sabka sahara hai."
   ],
   "hisecs": 36,
-  "back": "40 · jo woh nahi kehta",
-  "backcues": ""
+  "back": "What a 40-year-old never says",
+  "backcues": "",
+  "backend": "How are you?"
  },
  {
   "id": "men-s-life-stages-series-at-50",
@@ -2044,8 +2087,9 @@
    "Ye uss insaan ko bhejo jiske papa pachaas ke paar hain."
   ],
   "hisecs": 36,
-  "back": "50 · jo woh nahi kehta",
-  "backcues": ""
+  "back": "What a 50-year-old never says",
+  "backcues": "",
+  "backend": "Poori kahani suno."
  },
  {
   "id": "what-men-want-a-place-he-doesn-t-have-to-perform",
@@ -2086,8 +2130,9 @@
    "Ye uss insaan ko bhejo jo tumhari shaant jagah hai."
   ],
   "hisecs": 33,
-  "back": "Yahan perform nahi karna",
-  "backcues": ""
+  "back": "Not drama-free. Something else.",
+  "backcues": "",
+  "backend": "A place to stop performing."
  },
  {
   "id": "what-men-want-he-wants-to-be-needed",
@@ -2128,8 +2173,9 @@
    "Ye uss insaan ko bhejo jo hamesha kehti hai, \"Main khud kar lungi.\""
   ],
   "hisecs": 34,
-  "back": "Ask him.",
-  "backcues": ""
+  "back": "The \"independent\" mistake",
+  "backcues": "",
+  "backend": "Ask him."
  },
  {
   "id": "what-men-want-his-small-things",
@@ -2170,8 +2216,9 @@
    "Ye uss insaan ko bhejo jo tumhari chai yaad rakhta hai."
   ],
   "hisecs": 31,
-  "back": "½ chammach cheeni",
-  "backcues": ""
+  "back": "Half spoon sugar. Match day. Remember?",
+  "backcues": "",
+  "backend": "That's his thank you."
  },
  {
   "id": "nice-men-three-things-only-a-truly-good-man-does",
@@ -2210,8 +2257,9 @@
    "Ye uss insaan ko bhejo jiske paas aisa ladka hai."
   ],
   "hisecs": 36,
-  "back": "How he talks to the waiter",
-  "backcues": ""
+  "back": "Watch him with the waiter",
+  "backcues": "",
+  "backend": "Tell him you noticed."
  },
  {
   "id": "nice-men-soft-is-not-weak",
@@ -2256,8 +2304,9 @@
    "Ye uss ladke ko bhejo jo roz achha rehna chunta hai."
   ],
   "hisecs": 36,
-  "back": "He could. He didn't.",
-  "backcues": ""
+  "back": "He could hit back.",
+  "backcues": "",
+  "backend": "He chose not to."
  },
  {
   "id": "wedding-season-the-first-year-of-marriage",
@@ -2300,8 +2349,9 @@
    "Ye uss couple ko bhejo jinki abhi abhi shaadi hui hai."
   ],
   "hisecs": 38,
-  "back": "AC: 18° ya 24°?",
-  "backcues": ""
+  "back": "Nobody warns you about year 1",
+  "backcues": "",
+  "backend": "Not the wrong person."
  },
  {
   "id": "wedding-season-the-three-day-theory",
@@ -2344,8 +2394,9 @@
    "Ye uss insaan ko bhejo jo abhi \"log kya kahenge\" mein phasa hai."
   ],
   "hisecs": 39,
-  "back": "3 din",
-  "backcues": ""
+  "back": "\"Log kya kahenge\" expires in 3 days",
+  "backcues": "",
+  "backend": "Don't forget what YOU wanted."
  },
  {
   "id": "wedding-season-the-eldest-son",
@@ -2388,8 +2439,9 @@
    "Ye uss bade bete ko bhejo jo kabhi bachcha nahi ban paaya."
   ],
   "hisecs": 36,
-  "back": "Man of the house, age 15",
-  "backcues": ""
+  "back": "Age 15: \"man of the house\"",
+  "backcues": "",
+  "backend": "Call your bhaiya."
  },
  {
   "id": "women-the-friend-who",
@@ -2430,8 +2482,9 @@
    "Ye usko bhejo. Woh samajh jaayegi."
   ],
   "hisecs": 35,
-  "back": "Not in the photos",
-  "backcues": ""
+  "back": "She's never in the photos.",
+  "backcues": "",
+  "backend": "She held it all together."
  },
  {
   "id": "women-she-stops-shrinking",
@@ -2470,8 +2523,9 @@
    "Ye uss ladki ko bhejo jo khud ko chhota karna band kar rahi hai."
   ],
   "hisecs": 34,
-  "back": "“Just lucky”?",
-  "backcues": ""
+  "back": "3 things she stops doing",
+  "backcues": "",
+  "backend": "Same respect. For herself."
  },
  {
   "id": "series-s1a",
@@ -2512,8 +2566,9 @@
    "Follow kar lo, warna kal ye miss ho jaayega."
   ],
   "hisecs": 41,
-  "back": "Achha ladka · Test 1: Ladaai",
-  "backcues": ""
+  "back": "Good guy test 1/4: How he fights",
+  "backcues": "",
+  "backend": "Next: the bill"
  },
  {
   "id": "series-s1b",
@@ -2558,8 +2613,9 @@
    "Follow kar lo, warna kal ye miss ho jaayega."
   ],
   "hisecs": 46,
-  "back": "Achha ladka · Test 2: Paise",
-  "backcues": ""
+  "back": "Good guy test 2/4: Watch the tip",
+  "backcues": "",
+  "backend": "Next: his mother"
  },
  {
   "id": "series-s1c",
@@ -2604,8 +2660,9 @@
    "Follow kar lo, warna kal ye miss ho jaayega."
   ],
   "hisecs": 44,
-  "back": "Achha ladka · Test 3: Maa",
-  "backcues": ""
+  "back": "Good guy test 3/4: The mama's boy",
+  "backcues": "",
+  "backend": "Next: one fever"
  },
  {
   "id": "series-s1d",
@@ -2647,8 +2704,9 @@
    "Aur agli series mein: shaadi se pehle ke woh chaar sawaal jo koi nahi poochta. Follow kar lo."
   ],
   "hisecs": 41,
-  "back": "Achha ladka · Test 4: Bukhaar",
-  "backcues": ""
+  "back": "Good guy test 4/4: One fever",
+  "backcues": "",
+  "backend": "Save all 4."
  },
  {
   "id": "series-s2a",
@@ -2693,8 +2751,9 @@
    "Follow kar lo, warna kal ye miss ho jaayega."
   ],
   "hisecs": 42,
-  "back": "Shaadi se pehle · 1. Paise",
-  "backcues": ""
+  "back": "Before shaadi 1/4: Whose salary?",
+  "backcues": "",
+  "backend": "Next: kids"
  },
  {
   "id": "series-s2b",
@@ -2737,8 +2796,9 @@
    "Follow kar lo, warna kal ye miss ho jaayega."
   ],
   "hisecs": 37,
-  "back": "Shaadi se pehle · 2. Bachche",
-  "backcues": ""
+  "back": "Before shaadi 2/4: \"Of course\" kids?",
+  "backcues": "",
+  "backend": "Next: whose home"
  },
  {
   "id": "series-s2c",
@@ -2781,8 +2841,9 @@
    "Follow kar lo, warna kal ye miss ho jaayega."
   ],
   "hisecs": 43,
-  "back": "Shaadi se pehle · 3. Ghar kahan",
-  "backcues": ""
+  "back": "Before shaadi 3/4: Whose home?",
+  "backcues": "",
+  "backend": "Next: her career"
  },
  {
   "id": "series-s2d",
@@ -2825,8 +2886,9 @@
    "Agli series mein: woh baatein jo ladkiyan kabhi zor se nahi kehti. Follow kar lo."
   ],
   "hisecs": 42,
-  "back": "Shaadi se pehle · 4. Career",
-  "backcues": ""
+  "back": "Before shaadi 4/4: \"You can work\"…",
+  "backcues": "",
+  "backend": "Save all 4."
  },
  {
   "id": "series-s3a",
@@ -2871,8 +2933,9 @@
    "Follow kar lo, warna kal ye miss ho jaayega."
   ],
   "hisecs": 46,
-  "back": "Jo woh nahi kehti · 28 aur single",
-  "backcues": ""
+  "back": "Why she dances the most",
+  "backcues": "",
+  "backend": "Next: the new bahu"
  },
  {
   "id": "series-s3b",
@@ -2915,8 +2978,9 @@
    "Follow kar lo, warna kal ye miss ho jaayega."
   ],
   "hisecs": 44,
-  "back": "Jo woh nahi kehti · Nayi bahu",
-  "backcues": ""
+  "back": "What the new bahu fears",
+  "backcues": "",
+  "backend": "Next: the working mother"
  },
  {
   "id": "series-s3c",
@@ -2957,8 +3021,9 @@
    "Follow kar lo, warna kal ye miss ho jaayega."
   ],
   "hisecs": 44,
-  "back": "Jo woh nahi kehti · Working maa",
-  "backcues": ""
+  "back": "Never fully anywhere",
+  "backcues": "",
+  "backend": "Next: your mother"
  },
  {
   "id": "series-s3d",
@@ -2999,8 +3064,9 @@
    "Agli series: Pehli baar. Woh pal jinke baad tum pehle jaise nahi rahe. Follow kar lo."
   ],
   "hisecs": 44,
-  "back": "Jo woh nahi kehti · 50 ki maa",
-  "backcues": ""
+  "back": "Why Maa still cooks for 3",
+  "backcues": "",
+  "backend": "Call her."
  },
  {
   "id": "series-s4a",
@@ -3045,8 +3111,9 @@
    "Follow kar lo, warna kal ye miss ho jaayega."
   ],
   "hisecs": 46,
-  "back": "Pehli baar · Papa ko rote dekha",
-  "backcues": ""
+  "back": "The day you stop being a child",
+  "backcues": "",
+  "backend": "Next: first salary"
  },
  {
   "id": "series-s4b",
@@ -3089,8 +3156,9 @@
    "Follow kar lo, warna kal ye miss ho jaayega."
   ],
   "hisecs": 39,
-  "back": "Pehli baar · Pehli salary",
-  "backcues": ""
+  "back": "10x the salary. Not 10x happy.",
+  "backcues": "",
+  "backend": "Next: the song you skip"
  },
  {
   "id": "series-s4c",
@@ -3133,8 +3201,9 @@
    "Follow kar lo, warna kal ye miss ho jaayega."
   ],
   "hisecs": 39,
-  "back": "Pehli baar · Pehla heartbreak",
-  "backcues": ""
+  "back": "The song you still skip",
+  "backcues": "",
+  "backend": "Next: the pressure cooker"
  },
  {
   "id": "series-s4d",
@@ -3175,8 +3244,9 @@
    "Aur comment mein likho, tumhara kaunsa \"pehli baar\" sabse zyada yaad hai. Agli series usi se banegi."
   ],
   "hisecs": 39,
-  "back": "Pehli baar · Ghar se door",
-  "backcues": ""
+  "back": "Who misses a pressure cooker?",
+  "backcues": "",
+  "backend": "Call home."
  },
  {
   "id": "series-s5a",
@@ -3215,7 +3285,8 @@
    "Din 1 of 30. Follow kar lo, ye safar saath mein karte hain."
   ],
   "hisecs": 36,
-  "back": "30 din, 30 ladke · Din 1",
-  "backcues": ""
+  "back": "30 men. 30 secrets.",
+  "backcues": "",
+  "backend": "Clue #1: ____"
  }
 ]
