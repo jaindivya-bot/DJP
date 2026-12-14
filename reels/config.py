@@ -170,8 +170,15 @@ class Page:
         return d
 
 
+PLACEHOLDER_PREFIX = "replace-"
+
+
 def load_pages(path: Any = None, enabled_only: bool = True) -> list[Page]:
-    """Read the fan-page roster. Returns [] if it hasn't been created yet."""
+    """Read the fan-page roster. Returns [] if it hasn't been created yet.
+
+    Entries whose handle is still an unedited placeholder are dropped, so a
+    template left half-filled can never be posted to.
+    """
     target = path or PAGES_PATH
     try:
         raw = json.loads(open(target, encoding="utf-8").read())
@@ -183,6 +190,8 @@ def load_pages(path: Any = None, enabled_only: bool = True) -> list[Page]:
         clean = {k: v for k, v in entry.items() if k in known}
         clean["handle"] = clean.get("handle", "").lstrip("@")
         if not clean["handle"]:
+            continue
+        if clean["handle"].lower().startswith(PLACEHOLDER_PREFIX):
             continue
         pages.append(Page(**clean))
     return [p for p in pages if p.enabled] if enabled_only else pages

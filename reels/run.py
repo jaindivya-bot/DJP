@@ -160,8 +160,16 @@ def cmd_init_pages(args: argparse.Namespace) -> int:
         print(f"{PAGES_PATH} already exists — pass --force to overwrite.")
         return 1
     PAGES_PATH.parent.mkdir(parents=True, exist_ok=True)
-    PAGES_PATH.write_text(json.dumps(PAGES_TEMPLATE, indent=2), encoding="utf-8")
-    print(f"Wrote {PAGES_PATH}. Fill in ig_user_id and token_env for each page.")
+    example = PAGES_PATH.parent / "pages.example.json"
+    if example.exists():
+        PAGES_PATH.write_text(example.read_text(encoding="utf-8"), encoding="utf-8")
+        print(f"Wrote {PAGES_PATH} from pages.example.json.")
+    else:
+        PAGES_PATH.write_text(json.dumps(PAGES_TEMPLATE, indent=2), encoding="utf-8")
+        print(f"Wrote {PAGES_PATH}.")
+    print("Next: replace every REPLACE-… handle with a real one and enable it,")
+    print("then fill in ig_user_id and token_env for any page set to delivery=api.")
+    print("Entries still named REPLACE-… are ignored, so a half-filled roster is safe.")
     return 0
 
 
