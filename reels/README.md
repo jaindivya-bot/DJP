@@ -67,26 +67,45 @@ don't expose it to a network.
 
 ## Setup
 
+On a Mac or Linux machine, one command does all of it:
+
 ```bash
+bash reels/setup.sh
+```
+
+It checks for Python 3.10+, installs ffmpeg if it's missing, warns if no
+Devanagari font is present, creates a `.venv` and installs the requirements,
+writes `.env` and `reels/pages.json` from the examples, runs `doctor`, and
+offers to open the console. It never overwrites an existing `.env` or page
+roster, so it is safe to re-run.
+
+Then fill in `ANTHROPIC_API_KEY` in `.env` and run `bash reels/setup.sh`
+again to confirm.
+
+<details>
+<summary>Doing it by hand, or on Windows</summary>
+
+```bash
+python -m venv .venv && source .venv/bin/activate   # .venv\Scripts\activate on Windows
 pip install -r requirements.txt
-```
-
-You also need two system tools:
-
-```bash
-# macOS
-brew install ffmpeg yt-dlp
-
-# Debian / Ubuntu
-sudo apt install ffmpeg && pip install yt-dlp
-```
-
-Copy `.env.example` to `.env` and fill in at least `ANTHROPIC_API_KEY`.
-Then check everything is wired up:
-
-```bash
+cp .env.example .env                                # copy on Windows
+cp reels/pages.example.json reels/pages.json
 python -m reels.run doctor
 ```
+
+ffmpeg has to be installed separately:
+
+```bash
+brew install ffmpeg                  # macOS
+sudo apt install ffmpeg              # Debian / Ubuntu
+winget install Gyan.FFmpeg           # Windows
+```
+
+The show is mostly Hinglish, so a Devanagari font matters — macOS and most
+Windows installs already have one; on Linux use
+`sudo apt install fonts-noto-devanagari`.
+
+</details>
 
 ### Set up the fan pages
 

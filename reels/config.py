@@ -22,8 +22,19 @@ except Exception:  # pragma: no cover
 from .lib.paths import PAGES_PATH
 
 
+# Values that mean "this was never filled in". A .env copied from the
+# example and left alone must read as unset, not as configured.
+_PLACEHOLDERS = {
+    "", "your_youtube_api_key_here", "your_anthropic_api_key_here",
+    "uc_channel_id_here", "your_api_key_here", "changeme", "todo",
+}
+
+
 def _env(key: str, default: str = "") -> str:
-    return os.getenv(key, default).strip()
+    raw = os.getenv(key, "").strip()
+    if raw.lower() in _PLACEHOLDERS:
+        return default.strip()
+    return raw
 
 
 def _env_int(key: str, default: int) -> int:
