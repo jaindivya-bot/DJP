@@ -82,6 +82,11 @@ LOUDNORM = _env_bool("REELS_LOUDNORM", True)
 # Caption styling (ASS). Keep the text inside Instagram's safe area: the
 # bottom ~420px is covered by the caption/CTA overlay in the Reels player.
 CAPTION_FONT = _env("REELS_CAPTION_FONT", "DejaVu Sans")
+# The show is largely Hinglish and YouTube returns those captions in
+# Devanagari. DejaVu has no Devanagari glyphs, so captions in that script get
+# a font that does. Fontconfig sometimes papers over this with a fallback,
+# but the fallback differs per machine — be explicit instead.
+CAPTION_FONT_DEVANAGARI = _env("REELS_CAPTION_FONT_DEVANAGARI", "Noto Sans Devanagari")
 CAPTION_FONT_SIZE = _env_int("REELS_CAPTION_FONT_SIZE", 64)
 CAPTION_PRIMARY = _env("REELS_CAPTION_PRIMARY", "&H00FFFFFF")      # white
 CAPTION_HIGHLIGHT = _env("REELS_CAPTION_HIGHLIGHT", "&H0000E5FF")  # amber

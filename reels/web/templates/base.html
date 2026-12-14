@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Reels console{% endblock %} · {{ brand }}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='app.css') }}">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="{{ url_for('index') }}">◉ Reels console</a>
+  <nav>
+    <a href="{{ url_for('index') }}">Episodes</a>
+    <a href="{{ url_for('pages_view') }}">Pages</a>
+  </nav>
+  {% if job_running %}<span class="pill running">a job is running</span>{% endif %}
+</header>
+
+{% with messages = get_flashed_messages() %}
+  {% if messages %}
+    <div class="flashes">{% for m in messages %}<p>{{ m }}</p>{% endfor %}</div>
+  {% endif %}
+{% endwith %}
+
+<main>{% block body %}{% endblock %}</main>
+
+<footer>
+  {% if recent_jobs %}
+    <details>
+      <summary>Recent jobs</summary>
+      <ul class="jobs">
+        {% for j in recent_jobs %}
+          <li><a href="{{ url_for('job_view', job_id=j.id) }}">
+            <span class="status {{ j.status }}">{{ j.status }}</span> {{ j.label }}</a></li>
+        {% endfor %}
+      </ul>
+    </details>
+  {% endif %}
+</footer>
+</body>
+</html>

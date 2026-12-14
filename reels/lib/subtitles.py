@@ -32,6 +32,18 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
 
 
+DEVANAGARI = re.compile(r"[\u0900-\u097F]")
+
+
+def has_devanagari(text: str) -> bool:
+    return bool(DEVANAGARI.search(text))
+
+
+def pick_font(text: str, latin_font: str, devanagari_font: str) -> str:
+    """Devanagari needs a font that actually has the glyphs."""
+    return devanagari_font if has_devanagari(text) else latin_font
+
+
 def _ass_time(seconds: float) -> str:
     seconds = max(0.0, seconds)
     hours, rem = divmod(seconds, 3600)
@@ -45,6 +57,9 @@ def _escape(text: str) -> str:
 
 def flow(text: str, max_chars: int, max_lines: int = 2) -> list[str]:
     """Break a line of speech into chunks of at most `max_lines` short lines."""
+    if has_devanagari(text):
+        # Devanagari sets wider per character than Latin at the same size.
+        max_chars = max(16, int(max_chars * 0.8))
     words = text.split()
     chunks: list[str] = []
     line_budget = max_chars * max_lines
@@ -65,6 +80,8 @@ def flow(text: str, max_chars: int, max_lines: int = 2) -> list[str]:
 
 def _wrap(chunk: str, max_chars: int) -> str:
     """Insert ASS line breaks so a chunk sits on balanced lines."""
+    if has_devanagari(chunk):
+        max_chars = max(16, int(max_chars * 0.8))
     words = chunk.split()
     lines: list[str] = []
     current: list[str] = []
@@ -118,8 +135,11 @@ def build_ass(segments: list[Segment], clip_start: float, clip_end: float, *,
               width: int, height: int, font: str, size: int, primary: str,
               highlight: str, outline: str, margin_v: int, max_chars: int,
               hook: str = "", hook_seconds: float = 0.0,
-              brand: str = "") -> str:
+              brand: str = "", devanagari_font: str = "") -> str:
     """Full ASS document for one clip."""
+    if devanagari_font:
+        spoken = " ".join(s["text"] for s in segments) + " " + hook
+        font = pick_font(spoken, font, devanagari_font)
     head = ASS_HEADER.format(
         width=width, height=height, font=font, size=size,
         hook_size=int(size * 1.08), primary=primary, highlight=highlight,

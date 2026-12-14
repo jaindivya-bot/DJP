@@ -8,8 +8,9 @@ Two pipelines over the same catalogue:
 | **Reels distribution** | turn a published episode into multiple vertical reels and post them across Instagram fan pages | [`reels/README.md`](reels/README.md) |
 
 ```bash
+python -m reels.web            # the console: build, review, approve, publish
 python -m reels.run doctor     # check the reels pipeline is wired up
-python -m reels.run build      # newest episode → reels → captions → schedule
+python -m reels.run build      # same thing from the command line
 ```
 
 ---

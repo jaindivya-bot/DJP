@@ -37,6 +37,34 @@ double-posts and never re-cuts the same moment.
 
 ---
 
+## The console
+
+The pipeline has a local web UI, which is the easiest way to operate it:
+
+```bash
+python -m reels.web
+```
+
+It opens `http://127.0.0.1:8777` and gives you, in one place:
+
+- **Build** — paste an episode URL (or leave it blank for the newest one),
+  choose how many clips and which layout, press Build. The log streams live
+  in the browser while it downloads, picks moments and renders.
+- **Episodes** — every reel with an inline player, its hook, score and why it
+  was picked.
+- **Captions** — each page's caption next to the clip, editable, with a
+  character counter and a Copy button. Edits are saved to disk and the queue.
+- **Queue** — approve, skip or put back any post; see what's scheduled,
+  posted, handed off or failed.
+- **Pages** — edit the fan-page roster without touching a file.
+- **Publish** — a dry run button and a publish button, with a confirmation.
+- **Handoff packs** — rebuild the zips for pages other people run.
+
+It binds to localhost only. It holds your Instagram tokens and can post, so
+don't expose it to a network.
+
+---
+
 ## Setup
 
 ```bash
@@ -212,6 +240,30 @@ All of these are environment variables (see `.env.example`):
 - `REELS_SHOW_HOOK_CARD`, `REELS_HOOK_CARD_SECONDS`, `REELS_WATERMARK`
 - `REELS_POST_SLOTS` (default `09:30,13:15,19:45` IST), `REELS_MAX_PER_PAGE_PER_DAY`
 - `REELS_CROSS_PAGE_GAP_HOURS` — the same clip won't appear on two pages inside this window
+
+### Hinglish and Devanagari
+
+This show is mostly Hinglish, and YouTube returns those captions in
+Devanagari script. DejaVu Sans has no Devanagari glyphs, so the pipeline
+detects the script per clip and switches to `REELS_CAPTION_FONT_DEVANAGARI`
+(default `Noto Sans Devanagari`) for the whole caption track. It also
+tightens the line-length budget, because Devanagari sets wider per character
+than Latin at the same size.
+
+Install the font, or fontconfig will substitute whatever it likes and the
+result will differ between machines:
+
+```bash
+# macOS
+brew install --cask font-noto-sans-devanagari   # or download from Google Fonts
+
+# Debian / Ubuntu
+sudo apt install fonts-noto-devanagari
+```
+
+`python -m reels.run doctor` tells you whether it's present. Hooks are
+written in English even for Hindi clips, because they have to be legible at
+a glance.
 
 Without `ANTHROPIC_API_KEY` the pipeline still runs, but moment selection
 falls back to a keyword heuristic and captions fall back to a template. The

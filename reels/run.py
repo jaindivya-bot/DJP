@@ -67,6 +67,18 @@ PAGES_TEMPLATE = {
 }
 
 
+def _font_installed(family: str) -> bool:
+    import subprocess
+    if shutil.which("fc-list") is None:
+        return False
+    try:
+        out = subprocess.run(["fc-list", "--format", "%{family}\n"],
+                             capture_output=True, text=True, timeout=20).stdout
+    except Exception:
+        return False
+    return family.lower() in out.lower()
+
+
 def _load_episode_bundle(video_id: str) -> tuple[dict[str, Any], list[dict[str, Any]], list[dict[str, Any]]]:
     from .lib.paths import episode_clips_dir, episode_dir, episode_work_dir
 
@@ -90,6 +102,13 @@ def cmd_doctor(args: argparse.Namespace) -> int:
         found = shutil.which(tool)
         print(f"  {'✓' if found else '✗'} {tool:<9} {found or 'NOT INSTALLED — needed to ' + why}")
         ok = ok and bool(found)
+
+    print("\nFonts")
+    for family, script in ((config.CAPTION_FONT, "Latin"),
+                           (config.CAPTION_FONT_DEVANAGARI, "Devanagari (Hinglish captions)")):
+        found = _font_installed(family)
+        print(f"  {'✓' if found else '✗'} {family:<24} {script}"
+              + ("" if found else "  — not installed; fontconfig will substitute something"))
 
     print("\nPython packages")
     for mod, why in (("requests", "Instagram + YouTube calls"),

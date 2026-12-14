@@ -34,13 +34,19 @@ What makes a moment work as a reel:
 - Strong candidates: counter-intuitive advice, a specific number or amount, a personal failure or turning point, a myth being broken, a disagreement, a practical how-to someone could use today.
 - Weak candidates: introductions, pleasantries, sponsor reads, long setup, inside jokes, anything needing a visual you don't have.
 
+This show is mostly Hinglish and the transcript may be auto-generated, so it
+will contain transliteration, missing words and markers like [संगीत] or
+[हंसी]. Judge a moment on what is being said, not on how cleanly it was
+transcribed. Never choose a window whose transcript is mostly such markers,
+single words or silence — there is nothing there to caption.
+
 Rules:
 - Each moment must be between {min_s:.0f} and {max_s:.0f} seconds long. Aim for 30-55s.
 - Spread the picks across the whole episode; do not take them all from one stretch.
 - Moments must not overlap each other.
 - `start_seconds` and `end_seconds` are absolute seconds into the episode. Use the [mm:ss] markers to locate them and be precise — a clip starting two seconds late ruins the hook.
-- `hook` is the on-screen title card: max 7 words, upper case reads fine, no hashtags, no emoji, written as a scroll-stopper.
-- `quote` is the single strongest sentence actually said inside the window, copied verbatim.
+- `hook` is the on-screen title card: max 7 words, no hashtags, no emoji, written as a scroll-stopper. Write the hook in English even when the clip is spoken in Hindi or Hinglish — it has to be readable at a glance by someone scrolling.
+- `quote` is the single strongest sentence actually said inside the window, copied verbatim in the language it was said in.
 - `score` is 1-10, how likely this is to travel on Instagram.
 
 Return a JSON array of exactly {count} objects, best first:

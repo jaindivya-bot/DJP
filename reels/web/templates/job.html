@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}{{ job.label }}{% endblock %}
+{% block body %}
+<section class="panel">
+  <h1>{{ job.label }}</h1>
+  <p><span class="status" id="status">{{ job.status }}</span></p>
+  <pre id="log">{{ job.log|join('\n') }}</pre>
+  <p id="done" hidden><a href="{{ url_for('index') }}">← back to episodes</a></p>
+</section>
+
+<script>
+var id = {{ job.id|tojson }};
+var logEl = document.getElementById('log');
+var statusEl = document.getElementById('status');
+function poll() {
+  fetch('/job/' + id + '/log').then(function (r) { return r.json(); }).then(function (d) {
+    logEl.textContent = d.log.join('\n');
+    logEl.scrollTop = logEl.scrollHeight;
+    statusEl.textContent = d.status;
+    statusEl.className = 'status ' + d.status;
+    if (d.status === 'running') { setTimeout(poll, 1200); }
+    else { document.getElementById('done').hidden = false; }
+  }).catch(function () { setTimeout(poll, 3000); });
+}
+if (statusEl.textContent === 'running') { poll(); }
+else { document.getElementById('done').hidden = false; }
+</script>
+{% endblock %}
