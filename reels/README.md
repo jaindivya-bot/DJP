@@ -160,16 +160,59 @@ than failing half way.
 ### Where clips are served from
 
 Instagram does not accept a file upload. It fetches the reel from a public
-URL, so rendered clips must be reachable on the internet first. Pick a
-backend with `REELS_UPLOAD_BACKEND`:
+URL, so rendered clips must be reachable on the internet first. This only
+matters for pages set to `delivery: "api"` — handoff packs never need it.
+
+Pick a backend with `REELS_UPLOAD_BACKEND`:
 
 | backend | what to set |
 |---|---|
+| `supabase` | `SUPABASE_URL`, `SUPABASE_SERVICE_KEY`, `REELS_SUPABASE_BUCKET` |
 | `s3` | `REELS_S3_BUCKET`, AWS credentials |
 | `r2` | `REELS_S3_BUCKET`, `REELS_S3_ENDPOINT_URL`, `REELS_PUBLIC_BASE_URL` |
-| `supabase` | `SUPABASE_URL`, `SUPABASE_SERVICE_KEY`, `REELS_SUPABASE_BUCKET` |
 | `base_url` | `REELS_PUBLIC_BASE_URL` — you already serve the clips folder |
 | `none` | render only, never publish (the default) |
+
+#### Supabase
+
+The project to use is **Reel Hook Lab** (`guygzmvtqjhbwknidubh`, region
+`ap-south-1`). Put this in `.env`:
+
+```bash
+REELS_UPLOAD_BACKEND=supabase
+SUPABASE_URL=https://guygzmvtqjhbwknidubh.supabase.co
+SUPABASE_SERVICE_KEY=        # Project settings → API keys → service_role
+REELS_SUPABASE_BUCKET=reels
+```
+
+The `service_role` key bypasses row-level security. Keep it in `.env`
+(which is gitignored) and never commit it or put it in a browser.
+
+Then:
+
+```bash
+python -m reels.run hosting
+```
+
+That creates the `reels` bucket if it doesn't exist — public, 400 MB per
+file, mp4/mov/jpeg only — uploads a probe, fetches it back **with no
+credentials at all** (exactly what Instagram does), and deletes the probe. If
+the bucket exists but isn't public it says so and stops, rather than letting
+you find out during a publish.
+
+The bucket has to be public. Instagram fetches the video anonymously, so a
+signed or private URL will not work. Only rendered clips go in it.
+
+Instagram copies the video when it publishes, so the hosted file is dead
+weight afterwards. Clear the ones already live:
+
+```bash
+python -m reels.run hosting --prune
+```
+
+At eight reels an episode that's roughly 100 MB a week, which fills a
+free-tier gigabyte in about ten weeks — worth running on the same cron as
+`publish`.
 
 ---
 

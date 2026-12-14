@@ -127,7 +127,15 @@ def cmd_doctor(args: argparse.Namespace) -> int:
     print(f"  layout             {config.LAYOUT}")
     print(f"  clips per episode  {config.CLIPS_PER_EPISODE}")
     print(f"  timezone / slots   {config.TIMEZONE}  {', '.join(config.POST_SLOTS)}")
-    print(f"  upload backend     {config.UPLOAD_BACKEND}")
+    if config.UPLOAD_BACKEND == "supabase":
+        missing = [n for n, v in (("SUPABASE_URL", config.SUPABASE_URL),
+                                  ("SUPABASE_SERVICE_KEY", config.SUPABASE_SERVICE_KEY)) if not v]
+        detail = f"missing {', '.join(missing)}" if missing else f"bucket '{config.SUPABASE_BUCKET}'"
+        print(f"  upload backend     supabase — {detail}")
+    elif config.UPLOAD_BACKEND == "none":
+        print("  upload backend     none — renders only, cannot publish via the API")
+    else:
+        print(f"  upload backend     {config.UPLOAD_BACKEND}")
 
     pages = config.load_pages(enabled_only=False)
     print(f"\nPages ({PAGES_PATH})")
@@ -213,6 +221,79 @@ def cmd_build(args: argparse.Namespace) -> int:
         print("  python -m reels.run approve")
         print("  python -m reels.run publish --yes")
     return 0
+
+
+def cmd_hosting(args: argparse.Namespace) -> int:
+    """Set up and verify wherever rendered clips are served from."""
+    from .lib import hosting
+
+    backend = config.UPLOAD_BACKEND
+    print(f"backend: {backend}")
+    if backend == "none":
+        print("\nREELS_UPLOAD_BACKEND is 'none', so clips are rendered but never published.")
+        print("Instagram fetches a reel from a public URL rather than accepting an upload.")
+        print("Set REELS_UPLOAD_BACKEND=supabase (plus SUPABASE_URL and")
+        print("SUPABASE_SERVICE_KEY) and run this again.")
+        return 1
+
+    if backend == "supabase":
+        if not config.SUPABASE_URL:
+            print("SUPABASE_URL is not set")
+            return 1
+        if not config.SUPABASE_SERVICE_KEY:
+            print("SUPABASE_SERVICE_KEY is not set.")
+            print("Take the service_role key from your project's API settings —")
+            print("it bypasses row-level security, so keep it in .env and never commit it.")
+            return 1
+        print(f"project: {config.SUPABASE_URL}")
+        print(f"bucket:  {config.SUPABASE_BUCKET}\n")
+        try:
+            hosting.supabase_selftest(config.SUPABASE_URL, config.SUPABASE_SERVICE_KEY,
+                                      config.SUPABASE_BUCKET)
+        except hosting.HostingError as exc:
+            print(f"\n✗ {exc}")
+            return 1
+        if args.prune:
+            print()
+            _prune_hosted()
+        print("\nHosting is ready — publishing can fetch clips from here.")
+        return 0
+
+    print(f"\nNo self-test for backend '{backend}'. It will be exercised on the next publish.")
+    return 0
+
+
+def _prune_hosted() -> int:
+    """Delete clips from storage once their reel is live.
+
+    Instagram copies the video when it publishes, so the hosted file is only
+    needed during the handshake. Clearing them keeps a free-tier bucket from
+    filling up after a few months of episodes.
+    """
+    from urllib.parse import unquote, urlparse
+
+    from .lib import hosting
+
+    with ledger.connect() as conn:
+        rows = ledger.hosted_objects(conn)
+    if not rows:
+        print("  nothing to prune — no live reels have a hosted copy on record")
+        return 0
+
+    marker = f"/storage/v1/object/public/{config.SUPABASE_BUCKET}/"
+    removed = 0
+    for row in rows:
+        path = unquote(urlparse(row["video_url"]).path)
+        if marker not in path:
+            continue
+        key = path.split(marker, 1)[1]
+        if hosting.supabase_delete(config.SUPABASE_URL, config.SUPABASE_SERVICE_KEY,
+                                   config.SUPABASE_BUCKET, key):
+            with ledger.connect() as conn:
+                ledger.clear_hosted(conn, row["id"])
+            removed += 1
+    print(f"  pruned {removed} clip(s) already live on Instagram")
+    return removed
 
 
 def cmd_pack(args: argparse.Namespace) -> int:
@@ -309,6 +390,11 @@ def build_parser() -> argparse.ArgumentParser:
     b.add_argument("--no-pack", action="store_true", help="skip handoff packs")
     b.add_argument("--no-zip", action="store_true", help="leave handoff packs unzipped")
     b.set_defaults(func=cmd_build)
+
+    hs = sub.add_parser("hosting", help="set up and verify clip hosting")
+    hs.add_argument("--prune", action="store_true",
+                    help="also delete clips whose reel is already live")
+    hs.set_defaults(func=cmd_hosting)
 
     pk = sub.add_parser("pack", help="build ready-to-post packs for handoff pages")
     pk.add_argument("video_id")

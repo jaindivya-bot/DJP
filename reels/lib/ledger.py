@@ -64,6 +64,7 @@ CREATE TABLE IF NOT EXISTS posts (
     status        TEXT NOT NULL,           -- planned|approved|publishing|posted|failed|skipped
     ig_media_id   TEXT,
     permalink     TEXT,
+    video_url     TEXT,
     error         TEXT,
     created_at    REAL NOT NULL,
     posted_at     REAL,
@@ -75,6 +76,14 @@ CREATE INDEX IF NOT EXISTS idx_moments_video ON moments(video_id);
 """
 
 
+def _migrate(conn: sqlite3.Connection) -> None:
+    """Add columns that landed after a database was first created."""
+    have = {r["name"] for r in conn.execute("PRAGMA table_info(posts)")}
+    for column, ddl in (("video_url", "ALTER TABLE posts ADD COLUMN video_url TEXT"),):
+        if column not in have:
+            conn.execute(ddl)
+
+
 @contextmanager
 def connect(path: Path | None = None) -> Iterator[sqlite3.Connection]:
     target = Path(path or LEDGER_PATH)
@@ -83,6 +92,7 @@ def connect(path: Path | None = None) -> Iterator[sqlite3.Connection]:
     conn.row_factory = sqlite3.Row
     try:
         conn.executescript(SCHEMA)
+        _migrate(conn)
         yield conn
         conn.commit()
     finally:
@@ -146,7 +156,7 @@ def plan_post(conn: sqlite3.Connection, clip_id: str, page: str, caption: str,
 def mark_post(conn: sqlite3.Connection, post_id: int, status: str, **fields: Any) -> None:
     cols = ["status = ?"]
     vals: list[Any] = [status]
-    for key in ("ig_media_id", "permalink", "error", "caption"):
+    for key in ("ig_media_id", "permalink", "video_url", "error", "caption"):
         if key in fields:
             cols.append(f"{key} = ?")
             vals.append(fields[key])
@@ -202,6 +212,18 @@ def page_post_count(conn: sqlite3.Connection, page: str, day: str) -> int:
         (page, day),
     ).fetchone()
     return int(row["n"])
+
+
+def hosted_objects(conn: sqlite3.Connection) -> list[sqlite3.Row]:
+    """Posts that are live and still have a copy of the clip sitting in storage."""
+    return conn.execute(
+        """SELECT id, page, video_url FROM posts
+           WHERE status = 'posted' AND video_url IS NOT NULL AND video_url != ''"""
+    ).fetchall()
+
+
+def clear_hosted(conn: sqlite3.Connection, post_id: int) -> None:
+    conn.execute("UPDATE posts SET video_url = NULL WHERE id = ?", (post_id,))
 
 
 def stats(conn: sqlite3.Connection) -> dict[str, Any]:

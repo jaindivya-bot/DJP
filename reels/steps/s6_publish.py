@@ -45,11 +45,13 @@ def _public_url(clip_path: Path, video_id: str) -> str:
             "REELS_UPLOAD_BACKEND is 'none'. Instagram fetches reels from a public "
             "URL, so set it to s3, r2, supabase or base_url (see reels/README.md)."
         )
+    # the supabase bucket is already named for reels, so don't repeat it in the key
+    prefix = video_id if config.UPLOAD_BACKEND == "supabase" else f"{config.S3_PREFIX}/{video_id}"
     return hosting.upload(
         clip_path,
         backend=config.UPLOAD_BACKEND,
-        bucket=config.S3_BUCKET or config.SUPABASE_BUCKET,
-        prefix=f"{config.S3_PREFIX}/{video_id}",
+        bucket=config.SUPABASE_BUCKET if config.UPLOAD_BACKEND == "supabase" else config.S3_BUCKET,
+        prefix=prefix,
         endpoint_url=config.S3_ENDPOINT_URL,
         public_base_url=config.PUBLIC_BASE_URL,
         supabase_url=config.SUPABASE_URL,
@@ -138,7 +140,8 @@ def run(pages: list[Page], *, confirm: bool = False, due_only: bool = True,
         with ledger.connect() as conn:
             ledger.mark_post(conn, row["id"], "posted",
                              ig_media_id=result["media_id"],
-                             permalink=result["permalink"], error=None)
+                             permalink=result["permalink"],
+                             video_url=result["video_url"], error=None)
         summary["posted"] += 1
         summary["results"].append({"page": row["page"], **result})
         if verbose:
