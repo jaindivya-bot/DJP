@@ -21,7 +21,8 @@ from typing import Any
 from . import config
 from .lib import ledger
 from .lib.paths import PAGES_PATH, REVIEW_DIR, ensure_dirs
-from .steps import s1_source, s2_moments, s3_render, s4_captions, s5_plan, s6_publish
+from .steps import (s1_source, s2_moments, s3_render, s4_captions, s5_plan,
+                    s6_publish, s7_handoff)
 
 PAGES_TEMPLATE = {
     "_comment": [
@@ -29,6 +30,8 @@ PAGES_TEMPLATE = {
         "ig_user_id: the Instagram *Business/Creator* account id (not the handle).",
         "token_env: name of the environment variable holding that page's long-lived token.",
         "topics: used to match clips to the page. persona/cta/hashtags steer the caption.",
+        "delivery: 'api' if you hold a token for the page, 'handoff' if someone",
+        "  else runs it and you send them a ready-to-post pack instead.",
         "Set enabled=false to park a page without deleting its settings.",
     ],
     "pages": [
@@ -36,6 +39,7 @@ PAGES_TEMPLATE = {
             "handle": "thedivyajainpodcast",
             "label": "Main podcast page",
             "enabled": True,
+            "delivery": "api",
             "ig_user_id": "",
             "token_env": "IG_TOKEN_MAIN",
             "persona": "The show's own voice. Warm, direct, speaks to ambitious Indians in their 20s and 30s.",
@@ -47,8 +51,9 @@ PAGES_TEMPLATE = {
         },
         {
             "handle": "example.fanpage",
-            "label": "Fan page — motivation and discipline",
+            "label": "Fan page — motivation and discipline (run by someone else)",
             "enabled": False,
+            "delivery": "handoff",
             "ig_user_id": "",
             "token_env": "IG_TOKEN_FANPAGE",
             "persona": "Punchy motivational fan account. Short lines, no fluff, speaks to students and early-career hustlers.",
@@ -112,8 +117,14 @@ def cmd_doctor(args: argparse.Namespace) -> int:
         ok = False
     for p in pages:
         state = "enabled " if p.enabled else "disabled"
-        ready = "ready to publish" if p.can_publish_graph else "not publish-ready"
-        print(f"  {'✓' if p.can_publish_graph else '·'} @{p.handle:<24} {state}  {ready}")
+        if p.is_handoff:
+            mark, ready = "✓", "handoff pack (someone else posts it)"
+        elif p.can_publish_graph:
+            mark, ready = "✓", "ready to publish via API"
+        else:
+            mark, ready = "✗", "delivery=api but no ig_user_id/token"
+            ok = False
+        print(f"  {mark} @{p.handle:<24} {state}  {ready}")
     return 0 if ok else 1
 
 
@@ -168,11 +179,42 @@ def cmd_build(args: argparse.Namespace) -> int:
     captions = s4_captions.run(episode, clips, moments, pages, force=args.force)
 
     print("\n5/5  plan")
-    s5_plan.run(episode, clips, moments, pages, captions, per_page=args.per_page)
+    plan = s5_plan.run(episode, clips, moments, pages, captions, per_page=args.per_page)
+
+    handoff = [p for p in pages if p.is_handoff]
+    if handoff and not args.no_pack:
+        print("\n6/5  handoff packs")
+        s7_handoff.run(episode, clips, plan, handoff, make_zip=not args.no_zip)
 
     print(f"\nDone. Review {REVIEW_DIR}, then:")
-    print("  python -m reels.run approve")
-    print("  python -m reels.run publish --yes")
+    if handoff:
+        print(f"  send the zips in {s7_handoff.HANDOFF_DIR / episode['video_id']} "
+              "to whoever runs those pages")
+    if any(not p.is_handoff for p in pages):
+        print("  python -m reels.run approve")
+        print("  python -m reels.run publish --yes")
+    return 0
+
+
+def cmd_pack(args: argparse.Namespace) -> int:
+    """Rebuild the ready-to-post packs for pages run by other people."""
+    from .lib.paths import episode_work_dir
+
+    episode, moments, clips = _load_episode_bundle(args.video_id)
+    plan_path = episode_work_dir(args.video_id) / "plan.json"
+    if not plan_path.exists():
+        print(f"no plan for {args.video_id} — run `build` first")
+        return 1
+    plan = json.loads(plan_path.read_text(encoding="utf-8"))
+    pages = [p for p in config.load_pages() if p.is_handoff or args.page == p.handle]
+    if not pages:
+        print("no handoff pages in the roster")
+        return 1
+    packs = s7_handoff.run(episode, clips, plan, pages, make_zip=not args.no_zip,
+                           page_filter=args.page, mark=not args.keep_queued)
+    if not packs:
+        print("nothing to pack")
+        return 1
     return 0
 
 
@@ -205,9 +247,14 @@ def cmd_skip(args: argparse.Namespace) -> int:
 
 
 def cmd_publish(args: argparse.Namespace) -> int:
-    pages = config.load_pages()
+    all_pages = config.load_pages()
+    pages = [p for p in all_pages if not p.is_handoff]
     if not pages:
-        print(f"no enabled pages in {PAGES_PATH}")
+        if all_pages:
+            print("every enabled page is delivery=handoff — nothing to publish via the API.")
+            print("Use `python -m reels.run pack <video_id>` to build their packs instead.")
+        else:
+            print(f"no enabled pages in {PAGES_PATH}")
         return 1
     summary = s6_publish.run(pages, confirm=args.yes, due_only=not args.all,
                              limit=args.limit, page_filter=args.page)
@@ -240,7 +287,17 @@ def build_parser() -> argparse.ArgumentParser:
     b.add_argument("--no-download", action="store_true", help="transcript only, no video")
     b.add_argument("--no-render", action="store_true", help="stop after choosing moments")
     b.add_argument("--dry-run", action="store_true", help="print ffmpeg commands, render nothing")
+    b.add_argument("--no-pack", action="store_true", help="skip handoff packs")
+    b.add_argument("--no-zip", action="store_true", help="leave handoff packs unzipped")
     b.set_defaults(func=cmd_build)
+
+    pk = sub.add_parser("pack", help="build ready-to-post packs for handoff pages")
+    pk.add_argument("video_id")
+    pk.add_argument("--page", default="")
+    pk.add_argument("--no-zip", action="store_true")
+    pk.add_argument("--keep-queued", action="store_true",
+                    help="don't mark these posts as handed off")
+    pk.set_defaults(func=cmd_pack)
 
     st = sub.add_parser("status", help="ledger summary and queue")
     st.add_argument("--limit", type=int, default=25)

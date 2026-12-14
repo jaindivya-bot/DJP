@@ -22,6 +22,11 @@ class NotPublishable(RuntimeError):
 
 
 def _check_page(page: Page) -> None:
+    if page.is_handoff:
+        raise NotPublishable(
+            f"@{page.handle} is delivery=handoff — someone else runs it. "
+            "Build their pack with `reels.run pack` instead of posting."
+        )
     if not page.ig_user_id:
         raise NotPublishable(
             f"@{page.handle}: no ig_user_id in reels/pages.json. Connect the page "

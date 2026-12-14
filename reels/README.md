@@ -21,7 +21,14 @@ reels (.mp4)
 captions.json
    │  s5  assign clip → page → time slot (affinity, caps, stagger)
    ▼
-plan + review sheet  ──►  human approves  ──►  s6  publish to Instagram
+plan + review sheet  ──►  human approves
+                             │
+            ┌────────────────┴────────────────┐
+            ▼                                 ▼
+  s6  publish via the API          s7  build a handoff pack
+      (pages you hold a                  (pages someone else
+       token for)                         runs — you send them
+                                          the zip)
 ```
 
 Every stage is cached and re-runnable. A SQLite ledger (`reels-out/ledger.sqlite`)
@@ -70,10 +77,41 @@ Edit `reels/pages.json` — one entry per destination:
 | `topics` | used to match clips to pages; a money clip goes to the money page |
 | `hashtags`, `cta`, `credit_line` | appended to every caption for that page |
 | `max_per_day` | that page's own posting cap |
+| `delivery` | `api` if you hold a token for the page, `handoff` if someone else runs it |
 | `enabled` | set `false` to park a page without deleting its settings |
 
-Each page needs its own token in the environment, e.g.
-`IG_TOKEN_MAIN=...`, `IG_TOKEN_FANPAGE=...`.
+Pages with `delivery: "api"` need their own token in the environment, e.g.
+`IG_TOKEN_MAIN=...`. Pages with `delivery: "handoff"` need nothing — they
+never touch the Instagram API.
+
+### Pages you don't control
+
+Most fan pages are run by other people, and there is no way to post to an
+account you don't hold a token for. For those, set `delivery: "handoff"` and
+the pipeline stops one step earlier: it builds a bundle per page containing
+the reels, the caption to paste, the date to post on and the credit line
+they've agreed to use.
+
+```bash
+python -m reels.run pack VIDEO_ID              # one folder + zip per page
+python -m reels.run pack VIDEO_ID --page some.fanpage
+```
+
+`build` does this automatically for every handoff page; pass `--no-pack` to
+skip it. The result looks like:
+
+```
+reels-out/handoff/<video_id>/
+├── some.fanpage/
+│   ├── README.md                 what to post, when, in what order
+│   ├── 01_<clip>.mp4             the reel, ready to upload as-is
+│   ├── 01_<clip>.txt             post card: date, caption, credit, notes
+│   ├── 01_<clip>.jpg             poster frame
+│   └── captions.json             captions alone, for anyone scripting it
+└── some.fanpage_<video_id>.zip   send them this
+```
+
+Send the zip. Nothing in the pack needs editing before it goes up.
 
 ### Instagram access
 
@@ -132,7 +170,12 @@ python -m reels.run skip VIDEO_ID-05  # drop one
 
 python -m reels.run publish           # dry run — prints what would go out
 python -m reels.run publish --yes     # actually post what is due now
+
+python -m reels.run pack VIDEO_ID     # zips for the pages others run
 ```
+
+`publish` only ever touches `delivery: "api"` pages. A handoff page is
+refused with a message pointing at `pack`, so the two paths can't cross.
 
 **`publish` never posts without `--yes`.** Without it, it is a dry run.
 By default it only posts items whose scheduled time has passed, so you can
@@ -153,6 +196,8 @@ leave it on a cron and it will drip the queue out on schedule:
 | `--no-download` | transcript only — useful to preview moment picks cheaply |
 | `--no-render` | stop after choosing moments |
 | `--dry-run` | print the ffmpeg commands instead of rendering |
+| `--no-pack` | skip building handoff packs |
+| `--no-zip` | leave handoff packs as folders |
 
 ---
 
@@ -192,7 +237,8 @@ reels-out/
 │   ├── <clip_id>_<slug>.mp4       the reels
 │   ├── <clip_id>.jpg              poster frame
 │   └── clips.json                 manifest
-└── review/<video_id>_plan.md      the approval sheet
+├── review/<video_id>_plan.md      the approval sheet
+└── handoff/<video_id>/<page>/     ready-to-post packs (+ a zip each)
 ```
 
 `reels-out/` is gitignored — it holds large media.

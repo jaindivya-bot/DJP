@@ -137,6 +137,9 @@ class Page:
     token_env: str = ""
     # vidIQ publishing (alternative to Graph API)
     vidiq_account_id: str = ""
+    # "api"     — we hold a token and post directly
+    # "handoff" — someone else runs the page; we hand them a ready-to-post pack
+    delivery: str = "handoff"
     # editorial
     persona: str = ""
     topics: list[str] = field(default_factory=list)
@@ -151,7 +154,11 @@ class Page:
 
     @property
     def can_publish_graph(self) -> bool:
-        return bool(self.ig_user_id and self.token)
+        return self.delivery == "api" and bool(self.ig_user_id and self.token)
+
+    @property
+    def is_handoff(self) -> bool:
+        return self.delivery != "api"
 
     def to_dict(self) -> dict[str, Any]:
         d = self.__dict__.copy()

@@ -4,6 +4,8 @@
     "ig_user_id: the Instagram *Business/Creator* account id (not the handle).",
     "token_env: name of the environment variable holding that page's long-lived token.",
     "topics: used to match clips to the page. persona/cta/hashtags steer the caption.",
+    "delivery: 'api' if you hold a token for the page, 'handoff' if someone",
+    "  else runs it and you send them a ready-to-post pack instead.",
     "Set enabled=false to park a page without deleting its settings."
   ],
   "pages": [
@@ -11,6 +13,7 @@
       "handle": "thedivyajainpodcast",
       "label": "Main podcast page",
       "enabled": true,
+      "delivery": "api",
       "ig_user_id": "",
       "token_env": "IG_TOKEN_MAIN",
       "persona": "The show's own voice. Warm, direct, speaks to ambitious Indians in their 20s and 30s.",
@@ -33,8 +36,9 @@
     },
     {
       "handle": "example.fanpage",
-      "label": "Fan page \u2014 motivation and discipline",
+      "label": "Fan page \u2014 motivation and discipline (run by someone else)",
       "enabled": false,
+      "delivery": "handoff",
       "ig_user_id": "",
       "token_env": "IG_TOKEN_FANPAGE",
       "persona": "Punchy motivational fan account. Short lines, no fluff, speaks to students and early-career hustlers.",

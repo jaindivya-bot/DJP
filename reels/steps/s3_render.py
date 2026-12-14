@@ -103,9 +103,11 @@ def run(episode: dict[str, Any], moments: list[dict[str, Any]], *,
     segments = tx.load(Path(episode["transcript_path"]))
 
     manifest_path = out_dir / "clips.json"
-    existing = {}
-    if manifest_path.exists() and not force:
-        existing = {c["id"]: c for c in json.loads(manifest_path.read_text(encoding="utf-8"))}
+    # always read the manifest: `force` means re-render, not forget the rest
+    on_disk: dict[str, dict[str, Any]] = {}
+    if manifest_path.exists():
+        on_disk = {c["id"]: c for c in json.loads(manifest_path.read_text(encoding="utf-8"))}
+    existing = {} if force else dict(on_disk)
 
     clips: list[dict[str, Any]] = []
     for moment in moments:
@@ -122,8 +124,13 @@ def run(episode: dict[str, Any], moments: list[dict[str, Any]], *,
             print(f"    ✗ {moment['id']}: {exc}")
 
     if not dry_run:
-        manifest_path.write_text(json.dumps(clips, indent=2), encoding="utf-8")
+        merged = dict(on_disk)
+        merged.update({c["id"]: c for c in clips})
+        merged = {k: v for k, v in merged.items() if Path(v["path"]).exists()}
+        manifest_path.write_text(
+            json.dumps(sorted(merged.values(), key=lambda c: c["id"]), indent=2),
+            encoding="utf-8")
         with ledger.connect() as conn:
-            for clip in clips:
+            for clip in merged.values():
                 ledger.record_clip(conn, clip)
     return clips
