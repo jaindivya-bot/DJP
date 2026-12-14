@@ -1,0 +1,198 @@
+# Podcast → Reels → Instagram fan pages
+
+Takes a published episode of **The Divya Jain Podcast** from YouTube, cuts it
+into multiple vertical reels with burned-in captions, writes a different
+caption for each fan page, schedules them so the pages don't look like bots,
+and publishes them to Instagram.
+
+```
+YouTube episode
+   │  s1  download + transcript
+   ▼
+timestamped transcript
+   │  s2  Claude picks the 6-10 moments that work standalone
+   ▼
+moments.json
+   │  s3  ffmpeg → 1080×1920, captions, hook card, watermark, loudness
+   ▼
+reels (.mp4)
+   │  s4  Claude writes a caption per page, in that page's voice
+   ▼
+captions.json
+   │  s5  assign clip → page → time slot (affinity, caps, stagger)
+   ▼
+plan + review sheet  ──►  human approves  ──►  s6  publish to Instagram
+```
+
+Every stage is cached and re-runnable. A SQLite ledger (`reels-out/ledger.sqlite`)
+remembers every moment cut and every reel posted, so re-running never
+double-posts and never re-cuts the same moment.
+
+---
+
+## Setup
+
+```bash
+pip install -r requirements.txt
+```
+
+You also need two system tools:
+
+```bash
+# macOS
+brew install ffmpeg yt-dlp
+
+# Debian / Ubuntu
+sudo apt install ffmpeg && pip install yt-dlp
+```
+
+Copy `.env.example` to `.env` and fill in at least `ANTHROPIC_API_KEY`.
+Then check everything is wired up:
+
+```bash
+python -m reels.run doctor
+```
+
+### Set up the fan pages
+
+```bash
+python -m reels.run init-pages        # writes reels/pages.json
+```
+
+Edit `reels/pages.json` — one entry per destination:
+
+| field | what it does |
+|---|---|
+| `handle` | the page's Instagram handle, without `@` |
+| `ig_user_id` | the Instagram **Business/Creator account id** (not the handle) |
+| `token_env` | name of the env var holding that page's long-lived access token |
+| `persona` | how the page talks — this is what makes each caption different |
+| `topics` | used to match clips to pages; a money clip goes to the money page |
+| `hashtags`, `cta`, `credit_line` | appended to every caption for that page |
+| `max_per_day` | that page's own posting cap |
+| `enabled` | set `false` to park a page without deleting its settings |
+
+Each page needs its own token in the environment, e.g.
+`IG_TOKEN_MAIN=...`, `IG_TOKEN_FANPAGE=...`.
+
+### Instagram access
+
+Publishing uses the Instagram Graph API, which needs, **per page**:
+
+1. The page is an Instagram **professional** account (Business or Creator).
+2. It is linked to a Facebook Page.
+3. A Meta app with `instagram_basic`, `instagram_content_publish` and
+   `pages_show_list`, and a long-lived token for that page.
+
+Instagram allows **50 API-published posts per account per rolling 24 hours**.
+The pipeline checks the remaining quota before each post and stops rather
+than failing half way.
+
+> If a fan page is run by someone else, they have to grant this access
+> themselves — there is no way to post to an account you don't control.
+
+### Where clips are served from
+
+Instagram does not accept a file upload. It fetches the reel from a public
+URL, so rendered clips must be reachable on the internet first. Pick a
+backend with `REELS_UPLOAD_BACKEND`:
+
+| backend | what to set |
+|---|---|
+| `s3` | `REELS_S3_BUCKET`, AWS credentials |
+| `r2` | `REELS_S3_BUCKET`, `REELS_S3_ENDPOINT_URL`, `REELS_PUBLIC_BASE_URL` |
+| `supabase` | `SUPABASE_URL`, `SUPABASE_SERVICE_KEY`, `REELS_SUPABASE_BUCKET` |
+| `base_url` | `REELS_PUBLIC_BASE_URL` — you already serve the clips folder |
+| `none` | render only, never publish (the default) |
+
+---
+
+## Running it
+
+```bash
+# what's new on the channel
+python -m reels.run episodes
+
+# newest episode → reels → captions → schedule
+python -m reels.run build
+
+# or a specific episode
+python -m reels.run build https://www.youtube.com/watch?v=VIDEO_ID
+python -m reels.run build VIDEO_ID --clips 10 --layout crop
+```
+
+`build` leaves an approval sheet in `reels-out/review/<video_id>_plan.md`
+(and a `.csv`). Watch the clips, read the captions, then:
+
+```bash
+python -m reels.run status            # the queue
+python -m reels.run approve           # approve everything planned
+python -m reels.run approve VIDEO_ID-03 --page hustle.fanpage
+python -m reels.run skip VIDEO_ID-05  # drop one
+
+python -m reels.run publish           # dry run — prints what would go out
+python -m reels.run publish --yes     # actually post what is due now
+```
+
+**`publish` never posts without `--yes`.** Without it, it is a dry run.
+By default it only posts items whose scheduled time has passed, so you can
+leave it on a cron and it will drip the queue out on schedule:
+
+```cron
+*/15 * * * * cd /path/to/DJP && /usr/bin/python3 -m reels.run publish --yes >> reels-out/logs/publish.log 2>&1
+```
+
+### Useful flags
+
+| flag | effect |
+|---|---|
+| `--clips N` | how many reels to cut from the episode |
+| `--per-page N` | cap how many of those each page gets |
+| `--layout blur\|crop\|card` | framing: blurred fill, centre crop, or brand panel |
+| `--force` | redo a cached stage |
+| `--no-download` | transcript only — useful to preview moment picks cheaply |
+| `--no-render` | stop after choosing moments |
+| `--dry-run` | print the ffmpeg commands instead of rendering |
+
+---
+
+## Tuning the output
+
+All of these are environment variables (see `.env.example`):
+
+- `REELS_CLIPS_PER_EPISODE` (default 8), `REELS_CLIP_MIN_SECONDS` / `_MAX_SECONDS` (22-75s)
+- `REELS_LAYOUT` — `blur` (default), `crop`, `card`
+- `REELS_CAPTION_FONT_SIZE`, `REELS_CAPTION_MAX_CHARS`, `REELS_CAPTION_MARGIN_V`
+  — captions sit above Instagram's bottom overlay; raise `MARGIN_V` to lift them further
+- `REELS_SHOW_HOOK_CARD`, `REELS_HOOK_CARD_SECONDS`, `REELS_WATERMARK`
+- `REELS_POST_SLOTS` (default `09:30,13:15,19:45` IST), `REELS_MAX_PER_PAGE_PER_DAY`
+- `REELS_CROSS_PAGE_GAP_HOURS` — the same clip won't appear on two pages inside this window
+
+Without `ANTHROPIC_API_KEY` the pipeline still runs, but moment selection
+falls back to a keyword heuristic and captions fall back to a template. The
+clips are fine; the picks and the writing are much weaker. Set the key.
+
+---
+
+## Layout of the output
+
+```
+reels-out/
+├── ledger.sqlite                  what has been cut and posted
+├── source/<video_id>/
+│   ├── episode.mp4                the downloaded episode
+│   ├── episode.json               metadata
+│   └── transcript.json            timestamped segments
+├── work/<video_id>/
+│   ├── moments.json               the chosen moments
+│   ├── captions.json              caption per clip per page
+│   ├── plan.json                  clip → page → time
+│   └── <clip_id>.ass              burned-in caption track
+├── clips/<video_id>/
+│   ├── <clip_id>_<slug>.mp4       the reels
+│   ├── <clip_id>.jpg              poster frame
+│   └── clips.json                 manifest
+└── review/<video_id>_plan.md      the approval sheet
+```
+
+`reels-out/` is gitignored — it holds large media.

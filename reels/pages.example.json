@@ -1,0 +1,58 @@
+{
+  "_comment": [
+    "One entry per Instagram destination.",
+    "ig_user_id: the Instagram *Business/Creator* account id (not the handle).",
+    "token_env: name of the environment variable holding that page's long-lived token.",
+    "topics: used to match clips to the page. persona/cta/hashtags steer the caption.",
+    "Set enabled=false to park a page without deleting its settings."
+  ],
+  "pages": [
+    {
+      "handle": "thedivyajainpodcast",
+      "label": "Main podcast page",
+      "enabled": true,
+      "ig_user_id": "",
+      "token_env": "IG_TOKEN_MAIN",
+      "persona": "The show's own voice. Warm, direct, speaks to ambitious Indians in their 20s and 30s.",
+      "topics": [
+        "business",
+        "money",
+        "career",
+        "mental health",
+        "relationships"
+      ],
+      "hashtags": [
+        "divyajainpodcast",
+        "divyajain",
+        "podcastclips",
+        "indianpodcast"
+      ],
+      "cta": "Full episode on YouTube \u2014 search The Divya Jain Podcast.",
+      "credit_line": "",
+      "max_per_day": 2
+    },
+    {
+      "handle": "example.fanpage",
+      "label": "Fan page \u2014 motivation and discipline",
+      "enabled": false,
+      "ig_user_id": "",
+      "token_env": "IG_TOKEN_FANPAGE",
+      "persona": "Punchy motivational fan account. Short lines, no fluff, speaks to students and early-career hustlers.",
+      "topics": [
+        "discipline",
+        "career",
+        "money",
+        "mindset"
+      ],
+      "hashtags": [
+        "motivation",
+        "discipline",
+        "indianyouth",
+        "divyajainpodcast"
+      ],
+      "cta": "Follow for a clip like this every day.",
+      "credit_line": "\ud83c\udf99 @thedivyajainpodcast",
+      "max_per_day": 3
+    }
+  ]
+}

@@ -1,4 +1,20 @@
-# The Divya Jain Podcast — Content Audit & pSEO Pipeline
+# The Divya Jain Podcast — Content Tooling
+
+Two pipelines over the same catalogue:
+
+| | what it does | docs |
+|---|---|---|
+| **Content audit & pSEO** | extract, analyse and audit every YouTube + Instagram post into structured data for a pSEO site | this file |
+| **Reels distribution** | turn a published episode into multiple vertical reels and post them across Instagram fan pages | [`reels/README.md`](reels/README.md) |
+
+```bash
+python -m reels.run doctor     # check the reels pipeline is wired up
+python -m reels.run build      # newest episode → reels → captions → schedule
+```
+
+---
+
+## Content Audit & pSEO Pipeline
 
 A complete pipeline to extract, analyze, and audit all content from **The Divya Jain Podcast** across YouTube and Instagram, producing structured data for a programmatic SEO (pSEO) website.
 

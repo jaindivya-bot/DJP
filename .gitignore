@@ -7,3 +7,7 @@ node_modules/
 *.egg-info/
 dist/
 build/
+
+# reels pipeline output (large media) and per-page secrets
+reels-out/
+reels/pages.json
