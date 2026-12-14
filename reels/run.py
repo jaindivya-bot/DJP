@@ -144,7 +144,9 @@ def cmd_doctor(args: argparse.Namespace) -> int:
         ok = False
     for p in pages:
         state = "enabled " if p.enabled else "disabled"
-        if p.is_handoff:
+        if p.placeholder:
+            mark, ready = "·", "placeholder — plans and packs, never posts"
+        elif p.is_handoff:
             mark, ready = "✓", "handoff pack (someone else posts it)"
         elif p.can_publish_graph:
             mark, ready = "✓", "ready to publish via API"

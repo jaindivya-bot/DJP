@@ -106,7 +106,24 @@ Edit `reels/pages.json` — one entry per destination:
 | `hashtags`, `cta`, `credit_line` | appended to every caption for that page |
 | `max_per_day` | that page's own posting cap |
 | `delivery` | `api` if you hold a token for the page, `handoff` if someone else runs it |
+| `placeholder` | `true` while you don't know the real handle yet — see below |
 | `enabled` | set `false` to park a page without deleting its settings |
+
+### Placeholder pages
+
+You usually know what kind of fan pages you want before you have their
+handles. Set `"placeholder": true` and the entry behaves like a real page
+everywhere that is useful — it gets clips routed to it, a caption in its own
+voice, a slot in the schedule and its own handoff pack — but it is refused
+at publish time whatever the rest of its settings say. It cannot post, so a
+made-up handle can never reach a stranger's account.
+
+The handle on a placeholder is only a label and a folder name. Nothing is
+ever sent to it.
+
+When the real handle arrives: change `handle`, delete the `placeholder`
+line, and set `delivery` to `handoff` or `api` depending on who runs it.
+Nothing else changes.
 
 Pages with `delivery: "api"` need their own token in the environment, e.g.
 `IG_TOKEN_MAIN=...`. Pages with `delivery: "handoff"` need nothing — they

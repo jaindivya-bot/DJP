@@ -145,6 +145,11 @@ class Page:
     # "api"     — we hold a token and post directly
     # "handoff" — someone else runs the page; we hand them a ready-to-post pack
     delivery: str = "handoff"
+    # A stand-in for a page whose real handle isn't known yet. It plans,
+    # gets captions and gets a pack like any other page, so the whole system
+    # can be exercised — but it can never be published to, whatever the rest
+    # of its settings say. Swap in the real handle and drop this flag.
+    placeholder: bool = False
     # editorial
     persona: str = ""
     topics: list[str] = field(default_factory=list)
@@ -159,11 +164,14 @@ class Page:
 
     @property
     def can_publish_graph(self) -> bool:
+        if self.placeholder:
+            return False
         return self.delivery == "api" and bool(self.ig_user_id and self.token)
 
     @property
     def is_handoff(self) -> bool:
-        return self.delivery != "api"
+        # a placeholder is always handoff-only, so nothing can reach Instagram
+        return self.placeholder or self.delivery != "api"
 
     def to_dict(self) -> dict[str, Any]:
         d = self.__dict__.copy()

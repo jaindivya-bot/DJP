@@ -3,20 +3,21 @@
     "The roster of Instagram destinations. Copy to reels/pages.json and edit:",
     "  cp reels/pages.example.json reels/pages.json",
     "",
-    "delivery  'api' means we hold a token and the pipeline posts directly.",
-    "          'handoff' means someone else runs the page, so the pipeline builds",
-    "          them a zip of reels + captions to post themselves.",
+    "delivery     'api' means we hold a token and the pipeline posts directly.",
+    "             'handoff' means someone else runs the page, so the pipeline",
+    "             builds them a zip of reels + captions to post themselves.",
+    "placeholder  true means the real handle isn't known yet. The entry still",
+    "             plans, gets captions and gets a handoff pack, so the whole",
+    "             system can be exercised — but it is refused at publish time",
+    "             whatever else it says. Swap in the real handle, delete this",
+    "             flag, and it becomes a live destination.",
     "ig_user_id   the Instagram Business/Creator account id, NOT the handle.",
     "token_env    name of the env var holding that page's long-lived token.",
     "             The name lives here; the token itself lives in .env.",
-    "persona      what makes each page sound like itself. This is the field that",
-    "             stops every page posting the same caption in different words.",
-    "topics       used to route clips to pages. A money clip goes to a money page.",
-    "",
-    "The disabled entries below are archetypes keyed to the topics that actually",
-    "travel on this channel. Fill in a real handle and set enabled to true."
+    "persona      what makes each page sound like itself. This is the field",
+    "             that stops every page posting the same caption reworded.",
+    "topics       used to route clips to pages. A money clip goes to a money page."
   ],
-
   "pages": [
     {
       "handle": "thedivyajainpodcast",
@@ -26,8 +27,23 @@
       "ig_user_id": "",
       "token_env": "IG_TOKEN_PODCAST",
       "persona": "The show's own voice. Warm and direct, like Divya turning to camera right after the guest said something good. Introduces the moment, names the guest, then gets out of the way. Speaks to ambitious Indians in their 20s and 30s across business, education, health and spirituality. Never oversells — the clip carries itself.",
-      "topics": ["business", "money", "career", "education", "upsc", "relationships", "mental health", "wellness", "spirituality"],
-      "hashtags": ["divyajainpodcast", "divyajain", "podcastclips", "indianpodcast"],
+      "topics": [
+        "business",
+        "money",
+        "career",
+        "education",
+        "upsc",
+        "relationships",
+        "mental health",
+        "wellness",
+        "spirituality"
+      ],
+      "hashtags": [
+        "divyajainpodcast",
+        "divyajain",
+        "podcastclips",
+        "indianpodcast"
+      ],
       "cta": "Full episode is up on YouTube — link in bio.",
       "credit_line": "",
       "max_per_day": 2
@@ -40,8 +56,20 @@
       "ig_user_id": "",
       "token_env": "IG_TOKEN_DIVSJAIN",
       "persona": "Divya in the first person, off the record. Shorter and more opinionated than the show page: reacts to the clip rather than introducing it, and will happily disagree with her own guest. Unapologetically real, life-maxxing register, no corporate polish. Talks about the problems every 20-something actually has.",
-      "topics": ["career", "money", "relationships", "mental health", "wellness", "business"],
-      "hashtags": ["divyajain", "lifemaxxing", "20s", "careeradvice"],
+      "topics": [
+        "career",
+        "money",
+        "relationships",
+        "mental health",
+        "wellness",
+        "business"
+      ],
+      "hashtags": [
+        "divyajain",
+        "lifemaxxing",
+        "20s",
+        "careeradvice"
+      ],
       "cta": "Agree or not? Tell me in the comments.",
       "credit_line": "",
       "max_per_day": 1
@@ -54,68 +82,136 @@
       "ig_user_id": "29529692659994806",
       "token_env": "IG_TOKEN_GSD",
       "persona": "A discipline page, not a podcast page. One idea per post, imperative mood, written in second person. Leads with the instruction, never with the podcast — the credit goes at the end. Reads like a note from a coach who is slightly out of patience with you. Short lines. No hype, no emoji in the hook.",
-      "topics": ["discipline", "habits", "career", "mindset", "money"],
-      "hashtags": ["getshitdone", "discipline", "habits", "selfimprovement"],
+      "topics": [
+        "discipline",
+        "habits",
+        "career",
+        "mindset",
+        "money"
+      ],
+      "hashtags": [
+        "getshitdone",
+        "discipline",
+        "habits",
+        "selfimprovement"
+      ],
       "cta": "Day 1 is pinned. Start there.",
       "credit_line": "🎙 @thedivyajainpodcast",
       "max_per_day": 1
     },
-
     {
-      "handle": "REPLACE-upsc-fan-page",
-      "label": "Archetype — UPSC & competitive exams (the channel's biggest driver)",
-      "enabled": false,
+      "handle": "dummy.upsc.page",
+      "label": "Placeholder — UPSC & competitive exams (the channel's biggest driver)",
+      "enabled": true,
       "delivery": "handoff",
       "ig_user_id": "",
       "token_env": "",
       "persona": "Speaks to aspirants mid-preparation, who are tired and comparing themselves to everyone. Takes the exam seriously but refuses to romanticise the grind. Plain Hinglish, no motivational-poster language. Where a clip is critical of the system, it says so rather than softening it.",
-      "topics": ["upsc", "education", "career", "government job", "exam pressure", "student mental health"],
-      "hashtags": ["upsc", "upscmotivation", "upscaspirants", "ias", "studentlife", "divyajainpodcast"],
+      "topics": [
+        "upsc",
+        "education",
+        "career",
+        "government job",
+        "exam pressure",
+        "student mental health"
+      ],
+      "hashtags": [
+        "upsc",
+        "upscmotivation",
+        "upscaspirants",
+        "ias",
+        "studentlife",
+        "divyajainpodcast"
+      ],
       "cta": "Follow for the parts of the UPSC conversation nobody puts on a poster.",
       "credit_line": "🎙 @thedivyajainpodcast",
-      "max_per_day": 2
+      "max_per_day": 2,
+      "placeholder": true
     },
     {
-      "handle": "REPLACE-money-fan-page",
-      "label": "Archetype — money, founders and side income",
-      "enabled": false,
+      "handle": "dummy.money.page",
+      "label": "Placeholder — money, founders and side income",
+      "enabled": true,
       "delivery": "handoff",
       "ig_user_id": "",
       "token_env": "",
       "persona": "Numbers first. Opens on the rupee figure or the specific tactic, never on a feeling. Treats the viewer as someone who will actually try the thing this week. Allergic to 'mindset' language unless the clip earns it.",
-      "topics": ["money", "business", "entrepreneurship", "side hustle", "personal finance", "d2c", "branding"],
-      "hashtags": ["moneymindset", "indianstartups", "entrepreneurship", "sidehustle", "divyajainpodcast"],
+      "topics": [
+        "money",
+        "business",
+        "entrepreneurship",
+        "side hustle",
+        "personal finance",
+        "d2c",
+        "branding"
+      ],
+      "hashtags": [
+        "moneymindset",
+        "indianstartups",
+        "entrepreneurship",
+        "sidehustle",
+        "divyajainpodcast"
+      ],
       "cta": "Follow — one usable money idea a day.",
       "credit_line": "🎙 @thedivyajainpodcast",
-      "max_per_day": 2
+      "max_per_day": 2,
+      "placeholder": true
     },
     {
-      "handle": "REPLACE-relationships-fan-page",
-      "label": "Archetype — relationships, dating and marriage",
-      "enabled": false,
+      "handle": "dummy.relationships.page",
+      "label": "Placeholder — relationships, dating and marriage",
+      "enabled": true,
       "delivery": "handoff",
       "ig_user_id": "",
       "token_env": "",
       "persona": "Conversational and a little gossipy, the way this gets discussed between friends rather than on a panel. Comfortable with arranged marriage, dating apps and family pressure in the same breath. Asks the audience a real question at the end, not a rhetorical one.",
-      "topics": ["relationships", "dating", "marriage", "arranged marriage", "situationships", "family pressure"],
-      "hashtags": ["relationships", "indiandating", "arrangedmarriage", "genz", "divyajainpodcast"],
+      "topics": [
+        "relationships",
+        "dating",
+        "marriage",
+        "arranged marriage",
+        "situationships",
+        "family pressure"
+      ],
+      "hashtags": [
+        "relationships",
+        "indiandating",
+        "arrangedmarriage",
+        "genz",
+        "divyajainpodcast"
+      ],
       "cta": "What would you have done? Comments are open.",
       "credit_line": "🎙 @thedivyajainpodcast",
-      "max_per_day": 2
+      "max_per_day": 2,
+      "placeholder": true
     },
     {
-      "handle": "REPLACE-wellness-fan-page",
-      "label": "Archetype — mental health, burnout and women's health",
-      "enabled": false,
+      "handle": "dummy.wellness.page",
+      "label": "Placeholder — mental health, burnout and women's health",
+      "enabled": true,
       "delivery": "handoff",
       "ig_user_id": "",
       "token_env": "",
       "persona": "Calm and unsensational. Treats health as practical and specific — a supplement, a test, a boundary — not as self-care aesthetics. Never diagnoses, never promises outcomes, and says plainly when something is one person's experience rather than advice.",
-      "topics": ["mental health", "wellness", "burnout", "womens health", "habits", "therapy"],
-      "hashtags": ["mentalhealth", "burnout", "womenshealth", "wellnessindia", "divyajainpodcast"],
+      "topics": [
+        "mental health",
+        "wellness",
+        "burnout",
+        "womens health",
+        "habits",
+        "therapy"
+      ],
+      "hashtags": [
+        "mentalhealth",
+        "burnout",
+        "womenshealth",
+        "wellnessindia",
+        "divyajainpodcast"
+      ],
       "cta": "Follow for the health conversations we skip.",
       "credit_line": "🎙 @thedivyajainpodcast",
-      "max_per_day": 1
+      "max_per_day": 1,
+      "placeholder": true
     }
   ]
 }

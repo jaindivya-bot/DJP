@@ -22,6 +22,12 @@ class NotPublishable(RuntimeError):
 
 
 def _check_page(page: Page) -> None:
+    if page.placeholder:
+        raise NotPublishable(
+            f"@{page.handle} is a placeholder for a page whose real handle isn't "
+            "known yet. Replace the handle and remove \"placeholder\": true before "
+            "anything can be posted to it."
+        )
     if page.is_handoff:
         raise NotPublishable(
             f"@{page.handle} is delivery=handoff — someone else runs it. "
