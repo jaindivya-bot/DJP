@@ -291,7 +291,7 @@ Before printing: spot-check the famous quotes against a published source, and ch
 ## September: Love is a daily choice
 
 - **1 Wed**: You need someone you still want beside you when love requires a little more patience.
-- **2 Thu**: Love isn't something you fall into once. It's a choice you make every morning.
+- **2 Thu**: Choose the person, then keep choosing the habits that protect them: patience, kindness, a little time.
 - **3 Fri**: Anyone can enjoy a relationship when everything feels easy.
 - **4 Sat**: Let there be spaces in your togetherness. — Kahlil Gibran, The Prophet
 - **5 Sun**: Love gives naught but itself and takes naught but from itself. — Kahlil Gibran, The Prophet
