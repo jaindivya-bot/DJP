@@ -103,6 +103,17 @@ def cmd_doctor(args: argparse.Namespace) -> int:
         print(f"  {'✓' if found else '✗'} {tool:<9} {found or 'NOT INSTALLED — needed to ' + why}")
         ok = ok and bool(found)
 
+    # yt-dlp now needs a JavaScript runtime to solve YouTube's player
+    # challenge. Without one it falls back to a path that returns 403.
+    runtime = next((r for r in ("deno", "node", "bun", "qjs") if shutil.which(r)), "")
+    if runtime:
+        print(f"  ✓ {runtime:<9} {shutil.which(runtime)}  (yt-dlp JS runtime)")
+    else:
+        print("  ✗ deno      NOT INSTALLED — yt-dlp needs a JS runtime for "
+              "YouTube, or downloads fail with 403")
+        print("              macOS: brew install deno    Ubuntu: snap install deno")
+        ok = False
+
     print("\nFonts")
     for family, script in ((config.CAPTION_FONT, "Latin"),
                            (config.CAPTION_FONT_DEVANAGARI, "Devanagari (Hinglish captions)")):

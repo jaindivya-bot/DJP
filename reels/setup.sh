@@ -101,6 +101,18 @@ else
 fi
 "$PY" -m pip show yt-dlp >/dev/null 2>&1 && good "yt-dlp installed" || warn "yt-dlp missing — episodes cannot be downloaded"
 
+# yt-dlp needs a JS runtime for YouTube; without one, downloads 403.
+if command -v deno >/dev/null 2>&1 || command -v node >/dev/null 2>&1; then
+  good "JavaScript runtime for yt-dlp"
+elif command -v brew >/dev/null 2>&1; then
+  say "  installing deno (yt-dlp needs it for YouTube) ..."
+  brew install deno >/dev/null 2>&1 && good "deno installed" \
+    || warn "could not install deno — run: brew install deno"
+else
+  warn "no JavaScript runtime — YouTube downloads will fail with 403"
+  say "    macOS: brew install deno    Ubuntu: snap install deno"
+fi
+
 # ── config files ──────────────────────────────────────────────────────
 say
 say "${BOLD}Config${OFF}"

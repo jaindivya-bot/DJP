@@ -150,7 +150,19 @@ def download_episode(video_url: str, out_dir: Path, max_height: int = 1080) -> P
         capture_output=True, text=True,
     )
     if proc.returncode != 0:
-        raise FFmpegError(f"yt-dlp failed for {video_url}:\n{proc.stderr.strip()[-2000:]}")
+        err = proc.stderr.strip()
+        hint = ""
+        if "JavaScript runtime" in err or "js runtime" in err.lower():
+            hint = ("\n\nyt-dlp needs a JavaScript runtime to get past YouTube's "
+                    "player challenge.\n  macOS:  brew install deno"
+                    "\n  Ubuntu: snap install deno"
+                    "\nThen:    pip install -U yt-dlp")
+        elif "403" in err or "Forbidden" in err:
+            hint = ("\n\nYouTube refused the download. Usually this means yt-dlp is "
+                    "out of date:\n  pip install -U yt-dlp"
+                    "\nIf it persists, the host IP may be blocked — cloud servers "
+                    "and VPNs often are.")
+        raise FFmpegError(f"yt-dlp failed for {video_url}:\n{err[-2000:]}{hint}")
     files = sorted(out_dir.glob("episode.*"), key=lambda p: p.stat().st_size, reverse=True)
     files = [f for f in files if f.suffix.lower() in {".mp4", ".mkv", ".webm", ".mov"}]
     if not files:
