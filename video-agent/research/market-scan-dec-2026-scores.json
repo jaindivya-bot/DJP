@@ -1,0 +1,98 @@
+[
+ {
+  "topic": "Father and son (he saw Papa cry)",
+  "on": 11,
+  "medK": 2400,
+  "medx": 23.1,
+  "million": 9,
+  "th": 0.18
+ },
+ {
+  "topic": "Best friend who drifted after the wedding",
+  "on": 10.5,
+  "medK": 1300,
+  "medx": 25.3,
+  "million": 7,
+  "th": 0.73
+ },
+ {
+  "topic": "Eldest son, man of the house",
+  "on": 9.5,
+  "medK": 1097.4,
+  "medx": 6.2,
+  "million": 5,
+  "th": 0.5
+ },
+ {
+  "topic": "Salary as identity",
+  "on": 9.5,
+  "medK": 945.1,
+  "medx": 15.7,
+  "million": 5,
+  "th": 0.82
+ },
+ {
+  "topic": "Brother at his sister's wedding",
+  "on": 7.0,
+  "medK": 1300,
+  "medx": 19,
+  "million": 7,
+  "th": 0.11
+ },
+ {
+  "topic": "Respect, a home where he doesn't perform",
+  "on": 6.5,
+  "medK": 1700,
+  "medx": 26.6,
+  "million": 6,
+  "th": 0.29
+ },
+ {
+  "topic": "Her father: \"take care of my daughter\"",
+  "on": 10.5,
+  "medK": 1300,
+  "medx": 40.1,
+  "million": 7,
+  "th": 0.0
+ },
+ {
+  "topic": "He only talks to his one friend",
+  "on": 11.0,
+  "medK": 436.5,
+  "medx": 4.35,
+  "million": 5,
+  "th": 0.75
+ },
+ {
+  "topic": "Her best friend after marriage",
+  "on": 8.5,
+  "medK": 443.4,
+  "medx": 17.5,
+  "million": 5,
+  "th": 0.82
+ },
+ {
+  "topic": "\"Adjust kar lena\" (bahu)",
+  "on": 11.0,
+  "medK": 1050.0,
+  "medx": 11.95,
+  "million": 7,
+  "th": 0.25
+ },
+ {
+  "topic": "Eldest daughter",
+  "on": 4.0,
+  "medK": 600.7,
+  "medx": 9.7,
+  "million": 2,
+  "th": 0.8
+ },
+ {
+  "topic": "Father getting old",
+  "on": 10.5,
+  "medK": 1000,
+  "medx": 11.4,
+  "million": 6,
+  "th": 0.36
+ }
+]
