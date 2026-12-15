@@ -135,3 +135,18 @@ pre#log {
 
 .jobs { list-style: none; padding: 0; margin: 8px 0 0; font-size: 13px; }
 .jobs li { padding: 3px 0; }
+
+/* ── "More options", folded away so the first screen stays simple ── */
+details.more { margin-top: .9rem; width: 100%; }
+details.more > summary {
+  cursor: pointer; color: var(--dim, #8b93a7); font-size: .9rem;
+  list-style: none; user-select: none; padding: .2rem 0;
+}
+details.more > summary::-webkit-details-marker { display: none; }
+details.more > summary::before { content: "▸ "; display: inline-block; transition: transform .15s; }
+details.more[open] > summary::before { content: "▾ "; }
+details.more > summary:hover { color: var(--fg, #e7e9ee); }
+.morebody {
+  display: flex; flex-wrap: wrap; gap: 1rem; align-items: flex-end;
+  padding: .9rem 0 .2rem;
+}

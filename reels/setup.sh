@@ -101,6 +101,18 @@ else
 fi
 "$PY" -m pip show yt-dlp >/dev/null 2>&1 && good "yt-dlp installed" || warn "yt-dlp missing — episodes cannot be downloaded"
 
+# A double-clickable launcher, so daily use needs no Terminal.
+if [ -f "$REPO/Reels.command" ]; then
+  chmod +x "$REPO/Reels.command" 2>/dev/null
+  if [ -d "$HOME/Desktop" ] && [ ! -e "$HOME/Desktop/Reels.command" ]; then
+    ln -s "$REPO/Reels.command" "$HOME/Desktop/Reels.command" 2>/dev/null \
+      && good "put Reels on your Desktop — double-click it to start" \
+      || warn "could not add the Desktop shortcut; double-click $REPO/Reels.command"
+  else
+    good "launcher ready — double-click Reels.command in $REPO"
+  fi
+fi
+
 # yt-dlp needs a JS runtime for YouTube; without one, downloads 403.
 if command -v deno >/dev/null 2>&1 || command -v node >/dev/null 2>&1; then
   good "JavaScript runtime for yt-dlp"

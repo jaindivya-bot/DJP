@@ -74,6 +74,17 @@ def queue_rows(video_id: str = "") -> list[dict[str, Any]]:
     return [r for r in rows if not video_id or r["video_id"] == video_id]
 
 
+# The ledger's own words, said the way a person would say them.
+PLAIN_STATUS = {
+    "planned": "waiting for you",
+    "approved": "approved",
+    "posted": "posted",
+    "handed_off": "in a folder to send",
+    "skipped": "skipped",
+    "failed": "failed",
+}
+
+
 @app.context_processor
 def inject() -> dict[str, Any]:
     return {
@@ -81,6 +92,7 @@ def inject() -> dict[str, Any]:
         "job_running": jobs.running(),
         "recent_jobs": jobs.recent(5),
         "pages": config.load_pages(enabled_only=False),
+        "PLAIN_STATUS": PLAIN_STATUS,
     }
 
 
