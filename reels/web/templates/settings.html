@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block title %}Settings{% endblock %}
+{% block body %}
+
+<section class="panel">
+  <h1>Settings</h1>
+  <p class="hint">These are saved on this computer only, in a file called
+    <code>{{ env_path }}</code>. They are never uploaded and never go into
+    the shared code. Keys are shown with only their last four characters.</p>
+
+  <form method="post" class="settings">
+    {% for f in fields %}
+      <div class="setting">
+        <label>
+          <span>{{ f.label }}
+            {% if f.set %}<em class="ok">already set</em>{% endif %}</span>
+          <input type="password" name="{{ f.key }}" autocomplete="off"
+                 placeholder="{{ f.masked if f.set else 'paste the key here' }}">
+        </label>
+        <p class="why">{{ f.why }}</p>
+      </div>
+    {% endfor %}
+    <button type="submit">Save</button>
+    <p class="hint">Leave a box empty to keep what&rsquo;s already there.
+      After saving, close the black window and double-click Reels again.</p>
+  </form>
+</section>
+
+<section class="panel">
+  <h2>Where to get an Anthropic key</h2>
+  <ol class="steps">
+    <li>Go to <strong>console.anthropic.com</strong> and sign in (or sign up).</li>
+    <li>Click <strong>Billing</strong> and add a payment method. Choosing
+      credits is enough &mdash; a few dollars covers many episodes.</li>
+    <li>Click <strong>API keys</strong>, then <strong>Create key</strong>.
+      Name it anything, like &ldquo;reels&rdquo;.</li>
+    <li>Copy the key &mdash; it starts with <code>sk-ant-</code> &mdash; and
+      paste it in the box above. You can only see it once, so if you lose it
+      just make another.</li>
+  </ol>
+  <p class="hint">Cost is roughly a few cents per episode: it reads the
+    transcript once and writes a handful of captions.</p>
+</section>
+{% endblock %}

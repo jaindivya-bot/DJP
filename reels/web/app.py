@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import webbrowser
 from pathlib import Path
 from typing import Any
@@ -245,6 +246,82 @@ def publish() -> Any:
 
     job_id = jobs.start("Publish" + ("" if confirm else " (dry run)"), work)
     return redirect(url_for("job_view", job_id=job_id))
+
+
+# ── settings ──────────────────────────────────────────────────────────
+# Keys live in .env, which is gitignored. This screen exists so nobody has
+# to open a dotfile in a text editor. A key is never sent back to the
+# browser: only whether one is set, and its last four characters.
+
+ENV_PATH = Path(config.__file__).resolve().parent.parent / ".env"
+
+SETTINGS = [
+    ("ANTHROPIC_API_KEY", "Anthropic API key",
+     "Lets the system read the transcript and choose moments properly, "
+     "and write captions in each page's voice. Without it, clips are "
+     "picked by keyword, which is much worse."),
+    ("YOUTUBE_API_KEY", "YouTube API key",
+     "Optional. Only speeds up finding your newest episode."),
+]
+
+
+def _read_env() -> dict[str, str]:
+    values: dict[str, str] = {}
+    if ENV_PATH.exists():
+        for line in ENV_PATH.read_text(encoding="utf-8").splitlines():
+            line = line.strip()
+            if not line or line.startswith("#") or "=" not in line:
+                continue
+            k, _, v = line.partition("=")
+            values[k.strip()] = v.strip()
+    return values
+
+
+def _write_env(updates: dict[str, str]) -> None:
+    """Set these keys in .env, leaving every other line as it was."""
+    lines = ENV_PATH.read_text(encoding="utf-8").splitlines() if ENV_PATH.exists() else []
+    seen: set[str] = set()
+    for i, line in enumerate(lines):
+        stripped = line.strip()
+        if not stripped or stripped.startswith("#") or "=" not in stripped:
+            continue
+        key = stripped.partition("=")[0].strip()
+        if key in updates:
+            lines[i] = f"{key}={updates[key]}"
+            seen.add(key)
+    for key, value in updates.items():
+        if key not in seen:
+            lines.append(f"{key}={value}")
+    ENV_PATH.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    ENV_PATH.chmod(0o600)   # the file holds secrets: owner only
+
+
+@app.route("/settings", methods=["GET", "POST"])
+def settings_view() -> Any:
+    if request.method == "POST":
+        updates = {}
+        for key, label, _ in SETTINGS:
+            value = request.form.get(key, "").strip()
+            if value and not value.startswith("\u2022"):   # ignore the mask
+                updates[key] = value
+                os.environ[key] = value                      # live, this session
+        if updates:
+            _write_env(updates)
+            flash(f"saved {', '.join(updates)} — restart Reels to use it everywhere")
+        else:
+            flash("nothing changed")
+        return redirect(url_for("settings_view"))
+
+    current = _read_env()
+    fields = []
+    for key, label, why in SETTINGS:
+        value = current.get(key, "") or os.getenv(key, "")
+        fields.append({
+            "key": key, "label": label, "why": why,
+            "set": bool(value),
+            "masked": ("\u2022" * 8 + value[-4:]) if len(value) > 4 else "",
+        })
+    return render_template("settings.html", fields=fields, env_path=ENV_PATH)
 
 
 @app.route("/pages", methods=["GET", "POST"])
