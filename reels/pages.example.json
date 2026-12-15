@@ -8,7 +8,7 @@
     "             builds them a zip of reels + captions to post themselves.",
     "placeholder  true means the real handle isn't known yet. The entry still",
     "             plans, gets captions and gets a handoff pack, so the whole",
-    "             system can be exercised — but it is refused at publish time",
+    "             system can be exercised \u2014 but it is refused at publish time",
     "             whatever else it says. Swap in the real handle, delete this",
     "             flag, and it becomes a live destination.",
     "ig_user_id   the Instagram Business/Creator account id, NOT the handle.",
@@ -21,12 +21,12 @@
   "pages": [
     {
       "handle": "thedivyajainpodcast",
-      "label": "The show's own page — 85.5K followers",
+      "label": "The show's own page \u2014 85.5K followers",
       "enabled": true,
       "delivery": "api",
       "ig_user_id": "",
       "token_env": "IG_TOKEN_PODCAST",
-      "persona": "The show's own voice. Warm and direct, like Divya turning to camera right after the guest said something good. Introduces the moment, names the guest, then gets out of the way. Speaks to ambitious Indians in their 20s and 30s across business, education, health and spirituality. Never oversells — the clip carries itself.",
+      "persona": "The show's own voice. Warm and direct, like Divya turning to camera right after the guest said something good. Introduces the moment, names the guest, then gets out of the way. Speaks to ambitious Indians in their 20s and 30s across business, education, health and spirituality. Never oversells \u2014 the clip carries itself.",
       "topics": [
         "business",
         "money",
@@ -44,13 +44,13 @@
         "podcastclips",
         "indianpodcast"
       ],
-      "cta": "Full episode is up on YouTube — link in bio.",
+      "cta": "Full episode is up on YouTube \u2014 link in bio.",
       "credit_line": "",
       "max_per_day": 2
     },
     {
       "handle": "divsjain",
-      "label": "Divya's personal page — 269.7K followers",
+      "label": "Divya's personal page \u2014 269.7K followers",
       "enabled": false,
       "delivery": "api",
       "ig_user_id": "",
@@ -76,12 +76,12 @@
     },
     {
       "handle": "getshitdone.daily",
-      "label": "Owned discipline page — already connected to vidIQ",
+      "label": "Owned discipline page \u2014 already connected to vidIQ",
       "enabled": false,
       "delivery": "api",
       "ig_user_id": "29529692659994806",
       "token_env": "IG_TOKEN_GSD",
-      "persona": "A discipline page, not a podcast page. One idea per post, imperative mood, written in second person. Leads with the instruction, never with the podcast — the credit goes at the end. Reads like a note from a coach who is slightly out of patience with you. Short lines. No hype, no emoji in the hook.",
+      "persona": "A discipline page, not a podcast page. One idea per post, imperative mood, written in second person. Leads with the instruction, never with the podcast \u2014 the credit goes at the end. Reads like a note from a coach who is slightly out of patience with you. Short lines. No hype, no emoji in the hook.",
       "topics": [
         "discipline",
         "habits",
@@ -96,12 +96,12 @@
         "selfimprovement"
       ],
       "cta": "Day 1 is pinned. Start there.",
-      "credit_line": "🎙 @thedivyajainpodcast",
+      "credit_line": "\ud83c\udf99 @thedivyajainpodcast",
       "max_per_day": 1
     },
     {
       "handle": "dummy.upsc.page",
-      "label": "Placeholder — UPSC & competitive exams (the channel's biggest driver)",
+      "label": "Placeholder \u2014 UPSC & competitive exams (the channel's biggest driver)",
       "enabled": true,
       "delivery": "handoff",
       "ig_user_id": "",
@@ -124,13 +124,13 @@
         "divyajainpodcast"
       ],
       "cta": "Follow for the parts of the UPSC conversation nobody puts on a poster.",
-      "credit_line": "🎙 @thedivyajainpodcast",
+      "credit_line": "\ud83c\udf99 @thedivyajainpodcast",
       "max_per_day": 2,
       "placeholder": true
     },
     {
       "handle": "dummy.money.page",
-      "label": "Placeholder — money, founders and side income",
+      "label": "Placeholder \u2014 money, founders and side income",
       "enabled": true,
       "delivery": "handoff",
       "ig_user_id": "",
@@ -152,18 +152,18 @@
         "sidehustle",
         "divyajainpodcast"
       ],
-      "cta": "Follow — one usable money idea a day.",
-      "credit_line": "🎙 @thedivyajainpodcast",
+      "cta": "Follow \u2014 one usable money idea a day.",
+      "credit_line": "\ud83c\udf99 @thedivyajainpodcast",
       "max_per_day": 2,
       "placeholder": true
     },
     {
-      "handle": "dummy.relationships.page",
-      "label": "Placeholder — relationships, dating and marriage",
+      "handle": "djp.relationships",
+      "label": "Relationships fan page",
       "enabled": true,
       "delivery": "handoff",
       "ig_user_id": "",
-      "token_env": "",
+      "token_env": "IG_TOKEN_DJP_RELATIONSHIPS",
       "persona": "Conversational and a little gossipy, the way this gets discussed between friends rather than on a panel. Comfortable with arranged marriage, dating apps and family pressure in the same breath. Asks the audience a real question at the end, not a rhetorical one.",
       "topics": [
         "relationships",
@@ -181,25 +181,24 @@
         "divyajainpodcast"
       ],
       "cta": "What would you have done? Comments are open.",
-      "credit_line": "🎙 @thedivyajainpodcast",
+      "credit_line": "\ud83c\udf99 @thedivyajainpodcast",
       "max_per_day": 2,
-      "placeholder": true
+      "placeholder": false
     },
     {
-      "handle": "dummy.wellness.page",
-      "label": "Placeholder — mental health, burnout and women's health",
+      "handle": "divyajain.emotions",
+      "label": "Emotions / mental health fan page",
       "enabled": true,
       "delivery": "handoff",
       "ig_user_id": "",
-      "token_env": "",
-      "persona": "Calm and unsensational. Treats health as practical and specific — a supplement, a test, a boundary — not as self-care aesthetics. Never diagnoses, never promises outcomes, and says plainly when something is one person's experience rather than advice.",
+      "token_env": "IG_TOKEN_DIVYAJAIN_EMOTIONS",
+      "persona": "Emotional honesty, not advice. Sits with the hard feeling rather than resolving it. Never clinical, never preachy.",
       "topics": [
+        "emotions",
         "mental health",
-        "wellness",
         "burnout",
-        "womens health",
-        "habits",
-        "therapy"
+        "loneliness",
+        "healing"
       ],
       "hashtags": [
         "mentalhealth",
@@ -209,9 +208,9 @@
         "divyajainpodcast"
       ],
       "cta": "Follow for the health conversations we skip.",
-      "credit_line": "🎙 @thedivyajainpodcast",
+      "credit_line": "\ud83c\udf99 @thedivyajainpodcast",
       "max_per_day": 1,
-      "placeholder": true
+      "placeholder": false
     }
   ]
 }
