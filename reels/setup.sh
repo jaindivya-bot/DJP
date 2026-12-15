@@ -22,15 +22,25 @@ say
 
 # ── python ────────────────────────────────────────────────────────────
 PY=""
-for candidate in python3 python; do
-  if command -v "$candidate" >/dev/null 2>&1; then
-    if "$candidate" -c 'import sys; raise SystemExit(0 if sys.version_info >= (3, 10) else 1)' 2>/dev/null; then
-      PY="$candidate"; break
-    fi
+FOUND=""   # remember what we did see, so the error can name it
+# Homebrew's pythons are listed first: macOS ships a 3.9 that is too old,
+# and it shadows a newer one on PATH.
+for candidate in python3.13 python3.12 python3.11 python3.10 python3 python; do
+  command -v "$candidate" >/dev/null 2>&1 || continue
+  ver=$("$candidate" -c 'import sys; print("%d.%d" % sys.version_info[:2])' 2>/dev/null) || continue
+  [ -n "$ver" ] || continue
+  if "$candidate" -c 'import sys; raise SystemExit(0 if sys.version_info >= (3, 10) else 1)' 2>/dev/null; then
+    PY="$candidate"; break
   fi
+  [ -n "$FOUND" ] || FOUND="$candidate $ver"
 done
 if [ -z "$PY" ]; then
-  bad "Python 3.10 or newer is required and was not found."
+  if [ -n "$FOUND" ]; then
+    bad "Python 3.10 or newer is required. Found only ${FOUND% *} ${FOUND#* }."
+    say "    The Python that ships with macOS is 3.9, which is too old."
+  else
+    bad "Python 3.10 or newer is required and was not found."
+  fi
   say "    macOS:  brew install python"
   say "    Ubuntu: sudo apt install python3 python3-pip python3-venv"
   exit 1
