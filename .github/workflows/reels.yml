@@ -1,0 +1,98 @@
+# Opt-in automation for the podcast → reels pipeline.
+#
+# Caveat worth knowing before you enable this: GitHub-hosted runners share IP
+# ranges that YouTube frequently rate-limits or blocks, so the download step
+# can fail here even though it works fine on a laptop or a VPS. If that
+# happens, run the same two commands from a cron job on a machine you control
+# (see reels/README.md) — the pipeline is identical either way.
+
+name: Reels
+
+on:
+  schedule:
+    - cron: "40 3 * * 1"     # Mondays 09:10 IST — build reels from the newest episode
+    - cron: "*/30 * * * *"   # drip the approved queue out on schedule
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "YouTube URL or video id (blank = newest episode)"
+        required: false
+      clips:
+        description: "How many reels to cut"
+        required: false
+        default: "8"
+
+jobs:
+  build:
+    if: github.event.schedule != '*/30 * * * *'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: pip install -r requirements.txt
+      - name: Restore the ledger
+        uses: actions/cache@v4
+        with:
+          path: reels-out/ledger.sqlite
+          key: reels-ledger-${{ github.run_id }}
+          restore-keys: reels-ledger-
+      - name: Write the page roster
+        run: printf '%s' "$REELS_PAGES_JSON" > reels/pages.json
+        env:
+          REELS_PAGES_JSON: ${{ secrets.REELS_PAGES_JSON }}
+      - name: Build reels
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          REELS_UPLOAD_BACKEND: ${{ vars.REELS_UPLOAD_BACKEND }}
+          REELS_PUBLIC_BASE_URL: ${{ vars.REELS_PUBLIC_BASE_URL }}
+          REELS_S3_BUCKET: ${{ vars.REELS_S3_BUCKET }}
+          REELS_S3_ENDPOINT_URL: ${{ vars.REELS_S3_ENDPOINT_URL }}
+          AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+        run: |
+          python -m reels.run build ${{ github.event.inputs.episode }} \
+            --clips ${{ github.event.inputs.clips || 8 }}
+      - name: Upload the approval sheet and the reels
+        uses: actions/upload-artifact@v4
+        with:
+          name: reels-${{ github.run_number }}
+          path: |
+            reels-out/review/
+            reels-out/clips/
+          retention-days: 14
+
+  publish:
+    # Only posts what a human has already approved, and only what is due.
+    if: github.event.schedule == '*/30 * * * *'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: reels-out
+          key: reels-state-${{ github.run_id }}
+          restore-keys: reels-state-
+      - run: printf '%s' "$REELS_PAGES_JSON" > reels/pages.json
+        env:
+          REELS_PAGES_JSON: ${{ secrets.REELS_PAGES_JSON }}
+      - name: Publish what is due
+        env:
+          IG_TOKEN_MAIN: ${{ secrets.IG_TOKEN_MAIN }}
+          IG_TOKEN_FANPAGE: ${{ secrets.IG_TOKEN_FANPAGE }}
+          REELS_UPLOAD_BACKEND: ${{ vars.REELS_UPLOAD_BACKEND }}
+          REELS_PUBLIC_BASE_URL: ${{ vars.REELS_PUBLIC_BASE_URL }}
+          REELS_S3_BUCKET: ${{ vars.REELS_S3_BUCKET }}
+          AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+        run: python -m reels.run publish --yes

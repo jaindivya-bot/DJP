@@ -7,3 +7,9 @@ scikit-learn>=1.3.0
 numpy>=1.25.0
 tqdm>=4.66.0
 python-dotenv>=1.0.0
+
+# reels pipeline
+yt-dlp>=2024.8.6
+requests>=2.31.0
+flask>=3.0.0           # the reels console (python -m reels.web)
+# boto3>=1.34.0        # only if REELS_UPLOAD_BACKEND=s3 or r2

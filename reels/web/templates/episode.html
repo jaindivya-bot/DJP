@@ -1,0 +1,91 @@
+{% extends "base.html" %}
+{% block title %}{{ episode.title }}{% endblock %}
+{% block body %}
+
+<section class="panel">
+  <h1>{{ episode.title }}</h1>
+  <p class="meta">
+    <a href="{{ episode.url }}" target="_blank" rel="noopener">watch the episode</a>
+    · {{ clips|length }} reel(s)
+    {% if episode.guest %} · guest: {{ episode.guest }}{% endif %}
+  </p>
+  <form method="post" action="{{ url_for('pack', video_id=video_id) }}" class="inline">
+    <button>Rebuild handoff packs</button>
+  </form>
+</section>
+
+{# Declared once; the checkboxes below attach to it with form="queueform",
+   which lets each clip card hold its own caption forms without nesting. #}
+<form id="queueform" method="post"
+      action="{{ url_for('queue_action', video_id=video_id) }}" class="bulk panel">
+  <strong>With selected:</strong>
+  <button name="action" value="approve">Approve</button>
+  <button name="action" value="skip">Skip</button>
+  <button name="action" value="unskip">Put back</button>
+</form>
+
+{% for clip in clips %}
+  {% set m = moments.get(clip.id) %}
+  <section class="clip panel" id="clip-{{ clip.id }}">
+    <div class="clipvideo">
+      <video controls preload="metadata"
+             {% if clip.poster %}poster="{{ url_for('clip_file', video_id=video_id, filename=clip.poster.split('/')[-1]) }}"{% endif %}
+             src="{{ url_for('clip_file', video_id=video_id, filename=clip.path.split('/')[-1]) }}"></video>
+    </div>
+
+    <div class="clipbody">
+      <h3>{{ m.hook if m else clip.id }}</h3>
+      <p class="meta">
+        {{ clip.duration_s }}s · {{ clip.width }}×{{ clip.height }}
+        {% if m %} · score {{ "%.1f"|format(m.score) }} · starts at
+          {{ '%02d:%02d'|format((m.start_s//60)|int, (m.start_s%60)|int) }}{% endif %}
+        · <code>{{ clip.id }}</code>
+      </p>
+      {% if m and m.rationale %}<p class="rationale">{{ m.rationale }}</p>{% endif %}
+
+      {% for post in posts_by_clip.get(clip.id, []) %}
+        <div class="post">
+          <div class="posthead">
+            <label>
+              <input type="checkbox" form="queueform" name="post_id" value="{{ post.id }}"
+                     {% if post.status in ('posted', 'handed_off') %}disabled{% endif %}>
+              <strong>@{{ post.page }}</strong>
+            </label>
+            <span class="status {{ post.status }}">{{ post.status }}</span>
+            <span class="meta">{{ (post.scheduled_for or '')[:16]|replace('T',' ') }}</span>
+            {% if post.permalink %}
+              <a href="{{ post.permalink }}" target="_blank" rel="noopener">live ↗</a>{% endif %}
+          </div>
+          {% if post.error %}<p class="error">{{ post.error }}</p>{% endif %}
+
+          <form method="post" action="{{ url_for('save_caption', video_id=video_id) }}">
+            <input type="hidden" name="clip_id" value="{{ clip.id }}">
+            <input type="hidden" name="page" value="{{ post.page }}">
+            <textarea name="caption" rows="8"
+                      spellcheck="false">{{ (captions.get(clip.id) or {}).get(post.page, post.caption or '') }}</textarea>
+            <div class="row">
+              <button>Save</button>
+              <button type="button" class="ghost"
+                      onclick="navigator.clipboard.writeText(this.closest('form').caption.value)">Copy</button>
+              <span class="meta counter"></span>
+            </div>
+          </form>
+        </div>
+      {% else %}
+        <p class="empty">Not assigned to any page yet — add pages, then rebuild.</p>
+      {% endfor %}
+    </div>
+  </section>
+{% endfor %}
+
+<script>
+document.querySelectorAll('textarea[name=caption]').forEach(function (ta) {
+  var out = ta.closest('form').querySelector('.counter');
+  function tick() {
+    out.textContent = ta.value.length + ' / 2200';
+    out.classList.toggle('over', ta.value.length > 2200);
+  }
+  ta.addEventListener('input', tick); tick();
+});
+</script>
+{% endblock %}

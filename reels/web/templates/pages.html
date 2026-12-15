@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Pages{% endblock %}
+{% block body %}
+<section class="panel">
+  <h1>Instagram pages</h1>
+  <p class="hint">
+    <code>delivery: "api"</code> — you hold a token for the page and the console posts to it.<br>
+    <code>delivery: "handoff"</code> — someone else runs it, so the console builds them a
+    zip of reels and captions to post themselves.
+  </p>
+  <p class="meta">Saved to <code>{{ path }}</code></p>
+  <form method="post">
+    <textarea name="roster" rows="30" spellcheck="false">{{ roster }}</textarea>
+    <button>Save roster</button>
+  </form>
+</section>
+{% endblock %}
