@@ -42,7 +42,7 @@ Before printing: spot-check the famous quotes against a published source, and ch
 - **17 Sun**: Take up one idea. Make that one idea your life; think of it, dream of it, live on that idea. — Swami Vivekananda, Raja Yoga
 - **18 Mon**: Stop asking 'what if it fails?' Start asking 'what if it works?'
 - **19 Tue**: Sometimes, one small ritual is enough to begin a bigger change.
-- **20 Wed**: Kaal kare so aaj kar, aaj kare so ab. — Kabir
+- **20 Wed**: Courage is the most important of all the virtues because without courage, you can't practice any other virtue consistently. — Maya Angelou
 - **21 Thu**: Some people wait for Monday. Some wait for years. Start today.
 - **22 Fri**: What you repeat, you slowly become.
 - **23 Sat**: If one advances confidently in the direction of his dreams, and endeavors to live the life which he has imagined, he will meet with a success unexpected in common hours. — Henry David Thoreau, Walden
@@ -74,7 +74,7 @@ Before printing: spot-check the famous quotes against a published source, and ch
 - **15 Mon**: Your career, your friends, your opinions, your space. A good man does not want you smaller.
 - **16 Tue**: Don't keep explaining your worth to people committed to misunderstanding you.
 - **17 Wed**: Their actions start making you doubt your own value, when the real issue is not your worth.
-- **18 Thu**: Jaise til mein tel hai, jyon chakmak mein aag. Tera sain tujh mein hai, tu jaag sake to jaag. — Kabir
+- **18 Thu**: When someone shows you who they are, believe them the first time. — Maya Angelou
 - **19 Fri**: Settling feels safe. Then it feels like a slow goodbye to yourself.
 - **20 Sat**: You keep explaining their behaviour to protect the version of them you created in your mind.
 - **21 Sun**: You may not control all the events that happen to you, but you can decide not to be reduced by them. — Maya Angelou, Letter to My Daughter
@@ -126,9 +126,9 @@ Before printing: spot-check the famous quotes against a published source, and ch
 - **2 Fri**: Some seasons are for growing roots, not flowers.
 - **3 Sat**: The path may look unclear. The timing may feel slow.
 - **4 Sun**: Don't dig up the seed every day to check if it's growing.
-- **5 Mon**: Dheere dheere re mana, dheere sab kuch hoye. Maali seenche sau ghada, ritu aaye phal hoye. — Kabir
+- **5 Mon**: The strongest of all warriors are these two: Time and Patience. — Leo Tolstoy, War and Peace
 - **6 Tue**: No man was ever wise by chance. — Seneca, Letters to Lucilius
-- **7 Wed**: The right things will come at the right time.
+- **7 Wed**: Not everything that's late is lost. Some of it is still on its way.
 - **8 Thu**: Everyone posts their results. Nobody posts their years of waiting.
 - **9 Fri**: The appraisal doesn't measure everything you learned this year.
 - **10 Sat**: Some people aren't wrong. They just arrive at the wrong time.
@@ -164,7 +164,7 @@ Before printing: spot-check the famous quotes against a published source, and ch
 - **7 Fri** · Tagore's birthday: If you shut your door to all errors truth will be shut out. — Rabindranath Tagore, Stray Birds
 - **8 Sat**: Unlearn that marks decide your future.
 - **9 Sun** · Mother's Day: The dreams she put aside. The challenges she carried quietly. The sacrifices that happened without any announcement.
-- **10 Mon**: Bura jo dekhan main chala, bura na milya koye. Jo dil khoja aapna, mujhse bura na koye. — Kabir
+- **10 Mon**: Do the best you can until you know better. Then when you know better, do better. — Maya Angelou
 - **11 Tue**: Parents can only give good advice or put them on the right paths, but the final forming of a person's character lies in their own hands. — Anne Frank, Diary, 15 July 1944
 - **12 Wed**: Unlearn that love means never saying no.
 - **13 Thu**: Maturity begins when judgment turns into understanding.
@@ -174,7 +174,7 @@ Before printing: spot-check the famous quotes against a published source, and ch
 - **17 Mon**: Silence isn't always maturity. Ignoring hurt isn't strength.
 - **18 Tue**: Unlearn that anger is the only feeling men are allowed.
 - **19 Wed**: Unlearn that busy means important.
-- **20 Thu**: Unlearn 'log kya kahenge'. People will talk anyway.
+- **20 Thu**: Unlearn that your first plan has to be your final one.
 - **21 Fri**: Growing up changes the way you see your mother.
 - **22 Sat**: Unlearn that you must be liked by everyone.
 - **23 Sun**: Unlearn that therapy is only for 'serious problems'.
@@ -203,7 +203,7 @@ Before printing: spot-check the famous quotes against a published source, and ch
 - **12 Sat**: Walking away from a fight is strength too.
 - **13 Sun**: Some of the strongest men you know have never been asked how they feel.
 - **14 Mon**: He also needs reassurance. He also needs rest.
-- **15 Tue**: Strength is saying 'I was wrong' out loud.
+- **15 Tue**: Just like moons and like suns, with the certainty of tides, just like hopes springing high, still I'll rise. — Maya Angelou, Still I Rise
 - **16 Wed**: Some men don't show their pain the way we expect them to. They become quieter.
 - **17 Thu**: Holding a family together rarely looks heroic. It looks tired.
 - **18 Fri**: Real strength is gentle with people who can't fight back.
@@ -238,7 +238,7 @@ Before printing: spot-check the famous quotes against a published source, and ch
 - **14 Wed**: Talk about it. Even to one person. Even badly.
 - **15 Thu**: Men feel everything. Most were just taught to keep it quiet.
 - **16 Fri**: By morning the mask is back on, and nobody notices it was ever off.
-- **17 Sat**: Distracting yourself is a break, not a cure.
+- **17 Sat**: There is no greater agony than bearing an untold story inside you. — Maya Angelou, I Know Why the Caged Bird Sings
 - **18 Sun**: You're allowed a bad week without calling your whole life bad.
 - **19 Mon**: Maybe men don't need advice. Maybe they just need to be heard without judgement.
 - **20 Tue**: Feel it fully once, so you don't carry it halfway forever.
@@ -301,22 +301,22 @@ Before printing: spot-check the famous quotes against a published source, and ch
 - **9 Thu**: A healthy relationship isn't just about love. It's also about knowing what should never be compromised.
 - **10 Fri**: Sometimes, one honest fight is better than months of fake peace.
 - **11 Sat**: The course of true love never did run smooth. — William Shakespeare, A Midsummer Night's Dream
-- **12 Sun**: Rahiman dhaaga prem ka, mat todo chatkaay. Toote se phir na jude, jude gaanth pad jaay. — Rahim
+- **12 Sun**: Love is not love which alters when it alteration finds. — William Shakespeare, Sonnet 116
 - **13 Mon**: The healthiest couples aren't the ones who never fight. They're the ones who don't leave things unsaid.
 - **14 Tue**: A good marriage is two people deciding, again and again, to stay kind.
 - **15 Wed**: You're loving in your language, and they're expecting it in theirs.
 - **16 Thu**: Men don't want silent love. They don't want to guess how you feel.
 - **17 Fri**: Small daily care beats one grand anniversary.
 - **18 Sat**: Real connection isn't just about spending time together. It's about slowly shaping each other's world.
-- **19 Sun**: Pothi padh padh jag mua, pandit bhaya na koye. Dhai aakhar prem ka, padhe so pandit hoye. — Kabir
-- **20 Mon**: Tulsi meethe bachan te sukh upjat chahun or. Vashikaran ek mantra hai, parihar bachan kathor. — Tulsidas
+- **19 Sun**: For one human being to love another: that is perhaps the most difficult of all our tasks. — Rainer Maria Rilke, Letters to a Young Poet
+- **20 Mon**: Love does not consist in gazing at each other, but in looking outward together in the same direction. — Antoine de Saint-Exupéry, Wind, Sand and Stars
 - **21 Tue**: You can love someone and still have your own opinions, choices, and boundaries.
 - **22 Wed**: A man doesn't leave because someone better came along. He leaves because he is looking for peace.
 - **23 Thu**: Love grows where it's noticed. Notice each other.
 - **24 Fri**: He doesn't need perfection. He just needs to feel wanted.
 - **25 Sat**: Sometimes love looks like concern. Sometimes it looks like reminders.
 - **26 Sun**: Love's gift cannot be given, it waits to be accepted. — Rabindranath Tagore, Fireflies
-- **27 Mon**: Hate cannot drive out hate; only love can do that. — Martin Luther King Jr., Strength to Love
+- **27 Mon**: It is the time you have wasted for your rose that makes your rose so important. — Antoine de Saint-Exupéry, The Little Prince
 - **28 Tue**: In a relationship, you don't operate as two.
 - **29 Wed**: Marriage needs boundaries too. Not walls. Agreements.
 - **30 Thu**: Become the calm place that reminds him he is not building alone.
@@ -338,7 +338,7 @@ Before printing: spot-check the famous quotes against a published source, and ch
 - **13 Wed**: We are what our thoughts have made us; so take care about what you think. — Swami Vivekananda
 - **14 Thu**: Switch off the news for one evening. Notice how you feel.
 - **15 Fri**: Sometimes it's simply a drive alone. A rare moment without demands, expectations, or constant problem-solving.
-- **16 Sat**: Your mind needs a weekend too.
+- **16 Sat**: If you don't like something, change it. If you can't change it, change your attitude. — Maya Angelou, Wouldn't Take Nothing for My Journey Now
 - **17 Sun**: Nothing can bring you peace but yourself. — Ralph Waldo Emerson, Self-Reliance
 - **18 Mon**: Maybe the problem isn't how much time we have, but where we're spending it.
 - **19 Tue**: Walk without your phone. Let your mind catch up with you.
@@ -360,14 +360,14 @@ Before printing: spot-check the famous quotes against a published source, and ch
 - **1 Mon**: When was the last time you actually sat with something you achieved? Not posted it. Sat with it.
 - **2 Tue**: Enough isn't a number. It's a feeling you decide to have.
 - **3 Wed**: The win becomes the new baseline, and the baseline never gets celebrated.
-- **4 Thu**: Saain itna deejiye, ja mein kutumb samaye. Main bhi bhookha na rahoon, saadhu na bhookha jaaye. — Kabir
+- **4 Thu**: A man is rich in proportion to the number of things which he can afford to let alone. — Henry David Thoreau, Walden
 - **5 Fri**: Whoever is happy will make others happy too. — Anne Frank, Diary
 - **6 Sat**: Some men achieve something they've worked toward for months and barely stop to acknowledge it.
 - **7 Sun**: Gratitude doesn't mean settling. It means noticing.
 - **8 Mon**: Sometimes you need to stop long enough to recognise the person you had to become to reach this one.
 - **9 Tue**: Thank the people who never ask to be thanked.
 - **10 Wed**: Gratitude may look small, but practised daily, it can shift your mindset.
-- **11 Thu**: Rahiman dekhi badein ko, laghu na dijiye daari. Jahan kaam aave sui, kaha kare talwaari. — Rahim
+- **11 Thu**: He is a wise man who does not grieve for the things which he has not, but rejoices for those which he has. — Epictetus
 - **12 Fri**: The words you repeat every day slowly shape the way you think.
 - **13 Sat**: Your parents are still a phone call away. That's wealth.
 - **14 Sun**: The older you get, the more grateful you become.
