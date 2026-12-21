@@ -1,0 +1,61 @@
+{
+  "source": "raw/hqBPZAFme4A.mp4",
+  "transcript": "transcripts/hqBPZAFme4A.hi.json",
+  "episode": "Delimitation Bill, Political Pressure & Corruption: Inside Indian System",
+  "guest": "Vijender Chauhan",
+  "host": "Divya Jain",
+  "youtube_url": "https://youtu.be/hqBPZAFme4A",
+
+  "geometry": {
+    "_comment": "Source is 3840x2160 with the picture letterboxed to 3840x1728 at y=216 (2.22:1). Channel logos sit inside the black bars and get cropped away. crop_x is the left edge of the 972px 9:16 window, tuned onto the guest and verified across all five clips.",
+    "letterbox_crop": "3840:1728:0:216",
+    "window_w": 972,
+    "window_h": 1728,
+    "crop_x": 2100,
+    "out_w": 1080,
+    "out_h": 1920
+  },
+
+  "clips": [
+    {
+      "slug": "01-bachche-ka-sapna-ias",
+      "title": "एक बच्चे का सपना IAS कैसे हो सकता है?",
+      "start": 1635.89,
+      "end": 1694.93,
+      "caption": "A 6-year-old's dream cannot be \"IAS\".\n\nThink about what that dream actually looks like: a big desk, a dirty white towel on the chair, a man sitting there from morning to evening.\n\nWhere is the action in that? Where is the superhero?\n\nIt was never their dream. Someone planted it. And that someone — is us.\n\n🎙️ Vijender Chauhan on The Divya Jain Podcast",
+      "hashtags": "#upsc #iasaspirants #parenting #indianparents #divyajainpodcast #careeradvice #upscmotivation #genz"
+    },
+    {
+      "slug": "02-tap-water-promise",
+      "title": "बस इतना promise कर दीजिए",
+      "start": 967.60,
+      "end": 1018.86,
+      "caption": "My daughter was studying in Australia. Like any parent, we wanted her home.\n\nShe opened the tap, filled a glass of water, took a sip, and said:\n\n\"Just promise me I can open a tap anywhere in India, fill a glass, and drink it. Assure me this much and I'll come back.\"\n\nThe fact is — I cannot assure her this much.\n\n🎙️ Vijender Chauhan on The Divya Jain Podcast",
+      "hashtags": "#india #cleanwater #civicsense #nri #publicinfrastructure #divyajainpodcast #parenting"
+    },
+    {
+      "slug": "03-dar-nahi-lalach",
+      "title": "लोग डर से नहीं, लालच से चुप रहते हैं",
+      "start": 1458.15,
+      "end": 1510.19,
+      "caption": "We like to believe people stay silent out of fear.\n\nThe truth is, most of the time, they stay silent out of greed — not fear of losing what they have, but fear of not getting what they still want.\n\nA citizenry unwilling to pay the price of democracy cannot keep its democracy.\n\nYou want the fruits of democracy. You don't want to pay the price of it.\n\n🎙️ Vijender Chauhan on The Divya Jain Podcast",
+      "hashtags": "#democracy #india #freespeech #accountability #divyajainpodcast #citizenship"
+    },
+    {
+      "slug": "04-850-sansad-30-minute",
+      "title": "850 सांसद = साल में 30 मिनट",
+      "start": 3002.82,
+      "end": 3058.96,
+      "caption": "Why are the seats being increased to 850?\n\nRun the maths. Even assuming every MP got equal time on the floor — they don't — each one would get about 30 minutes a year.\n\nThirty minutes. For Zero Hour, for questions, for an entire constituency.\n\nEffectively, it will mute your representatives. No representative parliament in the world has 850 seats.\n\n🎙️ Vijender Chauhan on The Divya Jain Podcast",
+      "hashtags": "#delimitation #indianpolitics #parliament #democracy #loksabha #divyajainpodcast"
+    },
+    {
+      "slug": "05-algorithms-agency",
+      "title": "Algorithms को अपनी agency मत दीजिए",
+      "start": 3350.29,
+      "end": 3390.00,
+      "caption": "To Gen Z: do not hand your agency to an algorithm.\n\nDon't let it decide what you'll eat, what you'll wear, who you'll date, who you'll vote for.\n\nThey'll feel like your decisions. They'll even be claimed as your decisions. But the algorithm will have extracted them from you.\n\nThis has to consciously be your call.\n\n🎙️ Vijender Chauhan on The Divya Jain Podcast",
+      "hashtags": "#genz #algorithm #socialmedia #digitalwellbeing #criticalthinking #divyajainpodcast"
+    }
+  ]
+}
