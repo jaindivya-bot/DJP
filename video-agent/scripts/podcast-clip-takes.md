@@ -130,3 +130,41 @@ Source episode: Matchmaker Reveals The TRUTH About Love vs Arrange Marriage, ft.
 > Par jo sirf convenience hai, use pyaar kehna band kar sakte ho.
 > Clarity zyada maangna nahi hai. Ye minimum hai.
 > Ye us insaan ko bhejo jo bahut time se "dekhte hain" mein atka hai.
+
+---
+
+Source episode: Why F*ck Boys Win (And How to Become a High Value Man) ft. Kshitij Sehrawat (24 Jul 2026), https://www.youtube.com/watch?v=CNWV-a-h0X8
+
+## From cute baby to 'kya karte ho'
+
+- Why: Men's life stages (evidence: Men's life stages: 38.3x median on 10 reels, her second-best theme. Same story → line → take format as the Shivinder Kanwar reel (3.9x). Source: 'Why F*ck Boys Win (And How to Become a High Value Man) ft. Kshitij Sehrawat', 24 Jul 2026, 300K views. Guest lines come from YouTube's auto-generated Hindi captions, so check the wording against the clip.)
+- About 52 s · Other hooks: A dating coach described a boy's whole life to me in thirty seconds. · Nobody asks him how he is. Only what he does.
+- Clip: Optional: cut to Kshitij saying his line himself, from the episode at 10:55–11:59 (value is what you've done; cute baby, shaitaan bachcha, career or shaadi) (https://www.youtube.com/watch?v=CNWV-a-h0X8&t=655s). Lower-third: 'Kshitij Sehrawat · The Divya Jain Podcast'. Then back to Divya, straight to camera, for 'my take'.
+
+**English**
+
+> Dating coach Kshitij Sehrawat described a boy's whole life to me in about thirty seconds.
+> Till six or seven, he's the cute baby. Everyone's kissing him, picking him up.
+> In his teens, suddenly he's the "shaitaan bachcha."
+> At 18, 19, 20, there are only two conversations about him. Career, or shaadi.
+> And after that, every single time: "What do you do? What have you done?"
+> He said boys are always taught that their value is what they've done in life. Not simply that they exist.
+> My take?
+> Somewhere between the cute baby and the salary package, nobody asks him how he is.
+> To the family, he stopped being a person and became a report card.
+> So ask him today. Not what he earns. How he is.
+> Send this to a man who only gets asked what he does.
+
+**Hinglish**
+
+> Dating coach Kshitij Sehrawat ne mujhe ek ladke ki poori zindagi bas aadhe minute mein samjha di.
+> Chhe-saat saal tak woh cute baby hai. Sab use kiss kar rahe hain, utha rahe hain.
+> Teenage mein achanak: "Ye toh shaitaan bachcha ho gaya hai."
+> 18, 19, 20 pe uske baare mein sirf do baatein hoti hain. Career ki, ya shaadi ki.
+> Aur phir har baar: "Kya kaam karte ho? Aapne kya kara hai?"
+> Unhone kaha, ladkon ko hamesha sikhaya jaata hai ki unki value is pe hai ki life mein kya kara. Bas exist karne pe nahi.
+> Meri baat?
+> Cute baby aur salary package ke beech, koi usse ye nahi poochhta ki woh kaisa hai.
+> Ghar ke liye woh insaan nahi raha, report card ban gaya.
+> Toh aaj usse poochho. Kitna kamata hai, ye nahi. Kaisa hai.
+> Ye us ladke ko bhejo jisse sirf ye poochha jaata hai ki woh kya karta hai.
